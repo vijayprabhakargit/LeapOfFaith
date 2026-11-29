@@ -1,0 +1,298 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T02:41:33.938Z",
+  "title": "Mountain Building and the Rock Cycle",
+  "subtitle": "Why the Himalaya floats, why the Narmada runs straight, and why no rock is ever finished",
+  "readMinutes": 13,
+  "hook": "Push the two ends of a tablecloth towards each other and it will not stay flat — it ruckles. Push harder and the ruckles topple over one another. Now imagine doing that to fifty kilometres of rock, for fifty million years, and you have the Himalaya. Mountains are not decorations on the Earth's surface; they are what happens when the crust is squeezed, stretched or punctured. And the rocks that build them are not permanent either — they are in transit, cycling endlessly between three great families.",
+  "sections": [
+    {
+      "heading": "Orogeny: how a mountain is born",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Orogeny is the geologist's word for mountain building, from the Greek oros, a mountain. But notice the first thing: not every mountain is an orogeny. A mountain is simply a piece of the Earth's surface standing conspicuously above its surroundings, and there are at least four quite different ways to make one. Geographers group them into fold mountains, block (or fault) mountains, volcanic mountains and residual mountains. Each family carries the fingerprint of the process that built it, and once you can read that fingerprint, a mountain range stops being scenery and becomes evidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fold mountains are the grand ones. They form where two plates converge and the crust between them is squeezed horizontally. The Himalaya, the Alps, the Andes, the Rockies and the Appalachians all belong here. Their rocks are mostly sedimentary — sandstone, limestone, shale — laid down flat on an ancient sea floor and then crumpled like a rug pushed against a wall. The Himalaya is young: peaks sharp, valleys deep, still rising. The Appalachians are old: worn to rounded ridges, a fold mountain that has almost finished being a mountain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Block mountains form where the crust breaks rather than bends. A block of rock is lifted along faults, or a neighbouring block drops, and the result is a steep-sided, flat-topped mass. The Vindhya and Satpura ranges of central India are standard examples, and so are the Vosges and the Black Forest on either side of the Rhine. Volcanic mountains are simply piles of erupted material — Mount Fuji, Kilimanjaro, and our own Barren Island in the Andaman Sea. Residual mountains are the survivors: ancient ranges that erosion has whittled down to low, rounded stumps. The Aravalli is the Indian example — once a mighty fold belt, now a line of low hills."
+        },
+        {
+          "type": "paragraph",
+          "text": "Height, then, is a race. Uplift pushes rock up; weathering and erosion pull it down. A young range like the Himalaya is winning the race; an old range like the Aravalli has lost it. Hold on to that race — it returns when we come to isostasy."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Folds: the crust's slow crumple",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine you are standing in a road cutting in the outer Himalaya, looking at a wall of rock. You see bands of sandstone and shale, each a few centimetres thick, all of them bent into gentle waves. Those bands were once horizontal. They were deposited on the floor of the Tethys Sea, layer upon layer, the oldest at the bottom. Then India arrived, and the layers were compressed. Rock, given enough time and pressure, does not shatter — it flows. The waves you are looking at are folds."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two names do most of the work. An anticline is an upfold — an arch. A syncline is a downfold — a trough. The two are always joined: every anticline has a syncline on either side, and the sloping sides are called limbs. Here is the trick for reading them. In an anticline, the rock layers dip away from the crest, and the oldest layer sits in the core. In a syncline, the layers dip towards the trough, and the youngest layer sits in the core. If you can see which way the beds are leaning, you can tell upfold from downfold even when the top of the fold has been planed off by erosion."
+        },
+        {
+          "type": "callout",
+          "title": "The rule of the core",
+          "text": "Anticline = arch = oldest rocks in the middle. Syncline = sag = youngest rocks in the middle. Say it once as a pair and you will not mix them up in the exam hall. And remember the dip: beds lean away from an anticline's axis, towards a syncline's axis.",
+          "tone": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "When compression is severe, folds do not stay upright. They lean, then topple, then lie almost flat — a recumbent fold. Push further and the whole flattened sheet may be driven many kilometres over younger rocks along a low-angle fracture. That sheet is a nappe, and the fracture it rides on is a thrust fault. The Alps are famous for their nappes; the Himalaya has its own great thrusts, of which the Main Central Thrust is the one most often named in Indian textbooks. The proof that all this happened is written in the rock itself: marine limestone and the fossils of sea creatures are found high on Himalayan peaks. The sea floor is now the roof of the world."
+        },
+        {
+          "type": "figure",
+          "figureId": "fold-fault"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Faults and rift valleys: when rock snaps instead of bending",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rock has a breaking point. Push it slowly enough and it bends; push it fast, or cold, or hard enough, and it snaps. A fault is a fracture along which the two sides have moved. Geologists sort faults by the direction of that movement. A normal fault is one where the hanging wall — the block above the sloping fault plane — has slid down. That happens when the crust is being stretched. A reverse fault is the opposite: the hanging wall has been pushed up, which means compression. A strike-slip fault is one where the two blocks slide past each other horizontally, like the San Andreas in California."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now put two normal faults side by side, facing each other, and let the block between them drop. You get a graben — a long, flat-floored trough with steep walls. The blocks left standing on either side are horsts. When a graben is wide and long enough to be a landform in its own right, we call it a rift valley. East Africa has the greatest of them, the East African Rift, where a continent is slowly splitting. The Rhine has one; so does Lake Baikal in Siberia."
+        },
+        {
+          "type": "paragraph",
+          "text": "India has its own. The Narmada and the Tapti do not meander like the Ganga; they run almost straight west through long, narrow troughs. That is because they are flowing along rift valleys — the Narmada in particular follows a great fault zone that has been a line of weakness in the Indian crust for a very long time. The Vindhya and Satpura ranges flank it as fault blocks. Rift valleys matter for more than scenery: they collect thick sediments, they often hold lakes, and their faults can slip again, which is why the Narmada lineament is watched closely by seismologists."
+        },
+        {
+          "type": "paragraph",
+          "text": "One more thing to notice. A rift valley is what a new ocean looks like at the very beginning. The Red Sea is a rift that has already flooded. But that is a story for another day — for now, hold on to the picture: crust that is pulled apart breaks into blocks, and the dropped block becomes a valley."
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "heading": "The Himalaya: a collision mountain with a root",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Himalaya is not a fold mountain in the ordinary sense. It is a collision mountain. Some fifty million years ago the Tethys Ocean, which lay between India and Asia, was squeezed shut. India — a continent riding on its own plate — did not subduct, because continental rock is too light to sink. Instead it jammed into Asia, and the sediments of the Tethys, together with slices of ocean floor, were scraped up and piled into a mountain range. The suture line where the two continents are welded together runs along the Indus and Tsangpo valleys. India is still moving north at roughly five centimetres a year, and the Himalaya is still rising — though only a fraction of that motion becomes height. The rest becomes earthquakes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the puzzle. A mountain range is a huge extra load of rock. Why does it not simply sink into the mantle beneath it? The answer is isostasy — the idea that the crust floats in gravitational balance on the denser mantle below, exactly as an iceberg floats in water. An iceberg shows only about a tenth of itself above the surface; the rest is a submerged root. Mountains do the same. Under the Himalaya and the Tibetan Plateau the continental crust is roughly twice its normal thickness — around seventy kilometres instead of thirty-five to forty. That thickened crust is the mountain's root, and it is made of relatively light rock. The mountain floats on its root."
+        },
+        {
+          "type": "callout",
+          "title": "Airy and Pratt: two ways to float",
+          "text": "Airy's model says mountains stand high because they have a thick, low-density root — a deeper keel. Pratt's model says they stand high because different columns of crust have different densities, all resting at the same depth. Both explain the same observation; the Himalaya is usually taught with Airy's iceberg picture.",
+          "tone": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "Isostasy is not a static idea; it is a balance that keeps adjusting. Erode the top of a mountain and you remove weight, so the root rises to compensate. Load a continent with a kilometre of ice and it sinks; melt the ice and it slowly rebounds. Scandinavia is still rising today, thousands of years after its ice sheet disappeared. The same logic works in reverse for the Himalaya: as rivers and glaciers strip away the range, the root pushes back up, which is one reason the peaks stay high even while they are being worn down."
+        },
+        {
+          "type": "figure",
+          "figureId": "himalaya-isostasy"
+        }
+      ],
+      "refs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "heading": "The rock cycle: three families, one system",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now step back from the mountains and look at the material they are made of. Every rock in the crust belongs to one of three families. Igneous rocks solidify from molten material — magma underground or lava on the surface. Sedimentary rocks are built from the debris of other rocks, or from the shells and skeletons of living things, or from chemical precipitates; they are laid down in layers. Metamorphic rocks are rocks that have been cooked and squeezed in the solid state, without melting, until their minerals reorganise. The Deccan basalt is igneous; the Vindhyan sandstone is sedimentary; the marble of Makrana, the stone of the Taj Mahal, is metamorphosed limestone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the important move. These three families are not three separate creations. They are three states of the same material, and material moves between them. Weather a granite and you get sand and clay; rivers carry that debris to a basin; it is buried, compacted and cemented into sandstone — a sedimentary rock. Bury that sandstone deep enough and heat and pressure turn it into quartzite — a metamorphic rock. Push it deeper still, or let it be caught in a mountain root, and it melts into magma; the magma cools and crystallises into granite again — igneous. That circuit is the rock cycle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why call it a cycle, and why call it a system? Because it has all the parts of a system. It has reservoirs — the crust's store of igneous, sedimentary and metamorphic rock, plus the magma beneath. It has fluxes — erosion, deposition, burial, metamorphism, melting, crystallisation. It has two energy sources driving it: the Earth's internal heat, which powers melting and metamorphism, and the Sun, which powers weathering and the water that carries sediment. And it has no beginning and no end. Any rock can become any other rock, given the right conditions and enough time. Matter is conserved; only its form changes."
+        },
+        {
+          "type": "callout",
+          "title": "Exam angle: the cycle has no start line",
+          "text": "Do not draw the rock cycle as a one-way ladder from igneous to sedimentary to metamorphic. Draw it as a triangle with arrows on every side, plus a magma box in the middle. Examiners reward the answer that says any rock can melt, any rock can be weathered, and any rock can be metamorphosed.",
+          "tone": "exam"
+        },
+        {
+          "type": "paragraph",
+          "text": "The rock cycle also explains something about the planet as a whole. Repeated cycles of melting, crystallisation and reworking concentrate the light, silica-rich material at the top of the crust and leave the denser, iron- and magnesium-rich material below. That is why the continents are broadly granitic and the ocean floors broadly basaltic — the density contrast we met in the plate-tectonics lessons is, in part, a product of the rock cycle. And the cycle is not chemically closed: it leaks. Carbon locked in limestone is released when that limestone is metamorphosed, which is one of the slow, long-term controls on the planet's climate."
+        },
+        {
+          "type": "figure",
+          "figureId": "rock-cycle"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fold-fault",
+      "kind": "diagram",
+      "title": "Folding and faulting: two ways the crust responds",
+      "caption": "Panel A: horizontal sedimentary layers compressed into an anticline and a syncline, cut by a low-angle thrust fault (accent line, with teeth on the hanging wall). Panel B: two normal faults facing each other drop the central block, producing a graben — a rift valley — between two uplifted horsts. Notice that folding and faulting are not opposites; a single mountain belt usually shows both.",
+      "alt": "Two-panel schematic. Left panel shows layered rock folded into an anticline and a syncline and cut by a thrust fault. Right panel shows a rift valley formed by two normal faults dropping a central block between two uplifted blocks.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Two-panel schematic. Panel A shows layered rock folded into an anticline and a syncline, cut by a thrust fault. Panel B shows a rift valley: two normal faults drop a central block between two uplifted blocks.\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\" opacity=\"0.3\"/><text x=\"30\" y=\"32\" font-size=\"16\" font-weight=\"600\" fill=\"var(--ink)\">A. Folding</text><text x=\"430\" y=\"32\" font-size=\"16\" font-weight=\"600\" fill=\"var(--ink)\">B. Faulting</text><path d=\"M 40 220 C 80 160 120 160 160 220 C 200 280 240 280 280 220 C 320 160 360 160 380 190\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/><path d=\"M 40 248 C 80 188 120 188 160 248 C 200 308 240 308 280 248 C 320 188 360 188 380 218\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\" opacity=\"0.7\"/><path d=\"M 40 276 C 80 216 120 216 160 276 C 200 336 240 336 280 276 C 320 216 360 216 380 246\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\" opacity=\"0.5\"/><path d=\"M 40 304 C 80 244 120 244 160 304 C 200 364 240 364 280 304 C 320 244 360 244 380 274\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\" opacity=\"0.35\"/><path d=\"M 40 360 L 380 296\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"/><polygon points=\"100,349 92,337 110,341\" fill=\"var(--accent)\"/><polygon points=\"200,328 192,316 210,320\" fill=\"var(--accent)\"/><polygon points=\"300,307 292,295 310,299\" fill=\"var(--accent)\"/><text x=\"46\" y=\"392\" font-size=\"13\" fill=\"var(--accent)\">Thrust fault</text><text x=\"95\" y=\"118\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Anticline</text><line x1=\"95\" y1=\"126\" x2=\"95\" y2=\"170\" stroke=\"var(--muted)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"250\" y=\"404\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Syncline</text><line x1=\"250\" y1=\"396\" x2=\"250\" y2=\"306\" stroke=\"var(--muted)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polygon points=\"420,200 560,200 580,300 580,360 420,360\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><polygon points=\"680,200 780,200 780,360 660,360 660,300\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><polygon points=\"580,300 660,300 660,360 580,360\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"560\" y1=\"200\" x2=\"580\" y2=\"300\" stroke=\"var(--accent)\" stroke-width=\"3\"/><line x1=\"680\" y1=\"200\" x2=\"660\" y2=\"300\" stroke=\"var(--accent)\" stroke-width=\"3\"/><line x1=\"470\" y1=\"180\" x2=\"410\" y2=\"180\" stroke=\"var(--ink)\" stroke-width=\"2\"/><polygon points=\"404,180 416,174 416,186\" fill=\"var(--ink)\"/><line x1=\"730\" y1=\"180\" x2=\"790\" y2=\"180\" stroke=\"var(--ink)\" stroke-width=\"2\"/><polygon points=\"796,180 784,174 784,186\" fill=\"var(--ink)\"/><text x=\"600\" y=\"160\" font-size=\"13\" fill=\"var(--muted)\" text-anchor=\"middle\">Extension (tension)</text><text x=\"490\" y=\"240\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Horst</text><text x=\"490\" y=\"258\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">(uplifted block)</text><text x=\"620\" y=\"245\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Rift valley</text><text x=\"620\" y=\"335\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Dropped block</text><text x=\"730\" y=\"240\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Normal</text><text x=\"730\" y=\"258\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">fault</text><line x1=\"700\" y1=\"250\" x2=\"674\" y2=\"250\" stroke=\"var(--muted)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"790\" y=\"410\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"end\">Not to scale</text></svg>"
+    },
+    {
+      "id": "himalaya-isostasy",
+      "kind": "diagram",
+      "title": "The Himalaya and its crustal root",
+      "caption": "The dashed accent line is the Moho, the base of the crust. Under the Indo-Gangetic Plain the crust is of normal thickness; under the Himalaya and Tibet it bulges downward into a deep root, roughly twice as thick. That light, thick root is what buoys the range up — the iceberg principle applied to a continent. The arrow marks India's continuing northward push.",
+      "alt": "Cross-section of the Himalaya and Tibetan Plateau showing a thickened continental crust with a deep root projecting into the mantle, and the Indian plate moving north.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Cross-section of the Himalaya and Tibetan Plateau showing a thickened continental crust with a deep root projecting into the mantle, and the Indian plate moving north.\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\" opacity=\"0.3\"/><rect x=\"0\" y=\"270\" width=\"800\" height=\"150\" fill=\"var(--muted)\" fill-opacity=\"0.3\"/><path d=\"M 40 200 L 270 200 L 290 170 L 310 115 L 330 160 L 350 100 L 370 155 L 390 130 L 410 140 L 780 140 L 780 335 L 700 348 C 620 365 500 375 420 335 C 360 300 320 272 260 270 L 40 270 Z\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M 40 270 L 260 270 C 320 272 360 300 420 335 C 500 375 620 365 700 348 L 780 335\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\" stroke-dasharray=\"8 4\"/><text x=\"400\" y=\"28\" font-size=\"13\" fill=\"var(--muted)\" text-anchor=\"middle\">The mountain floats: a thick, light root holds it up</text><text x=\"150\" y=\"185\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Indo-Gangetic Plain</text><text x=\"340\" y=\"85\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Himalaya</text><text x=\"600\" y=\"125\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Tibetan Plateau</text><text x=\"255\" y=\"248\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Crust</text><text x=\"120\" y=\"330\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Mantle</text><text x=\"200\" y=\"292\" font-size=\"12\" fill=\"var(--accent)\" text-anchor=\"middle\">Moho</text><line x1=\"60\" y1=\"240\" x2=\"170\" y2=\"240\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><polygon points=\"176,240 164,234 164,246\" fill=\"var(--ink)\"/><text x=\"115\" y=\"228\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"middle\">Indian plate</text><text x=\"560\" y=\"400\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Crustal root</text><line x1=\"560\" y1=\"392\" x2=\"560\" y2=\"372\" stroke=\"var(--muted)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"790\" y=\"410\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"end\">Not to scale</text></svg>"
+    },
+    {
+      "id": "rock-cycle",
+      "kind": "diagram",
+      "title": "The rock cycle as a system",
+      "caption": "Three reservoirs — igneous, sedimentary, metamorphic — with a flux on every side. Weathering and deposition build sedimentary rock; heat and pressure build metamorphic rock; melting and cooling rebuild igneous rock. There is no starting point and no finishing point: any rock can take any route, given time.",
+      "alt": "Circular diagram of the rock cycle showing igneous rock becoming sedimentary through weathering and deposition, sedimentary becoming metamorphic through heat and pressure, and metamorphic becoming igneous through melting and cooling.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Circular diagram of the rock cycle: igneous rock becomes sedimentary through weathering and deposition, sedimentary becomes metamorphic through heat and pressure, and metamorphic becomes igneous through melting and cooling.\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\" opacity=\"0.3\"/><path d=\"M 340 90 Q 180 200 230 320\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"/><polygon points=\"230,320 216.4,308.3 231.2,302.1\" fill=\"var(--accent)\"/><path d=\"M 280 345 Q 400 400 520 345\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"/><polygon points=\"520,345 508.8,359 502.2,344.4\" fill=\"var(--accent)\"/><path d=\"M 570 320 Q 620 200 460 90\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"/><polygon points=\"460,90 477.7,92.5 468.7,105.7\" fill=\"var(--accent)\"/><rect x=\"310\" y=\"40\" width=\"180\" height=\"55\" rx=\"8\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"400\" y=\"73\" font-size=\"15\" font-weight=\"600\" fill=\"var(--ink)\" text-anchor=\"middle\">IGNEOUS</text><rect x=\"90\" y=\"320\" width=\"200\" height=\"55\" rx=\"8\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"190\" y=\"353\" font-size=\"15\" font-weight=\"600\" fill=\"var(--ink)\" text-anchor=\"middle\">SEDIMENTARY</text><rect x=\"510\" y=\"320\" width=\"200\" height=\"55\" rx=\"8\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"610\" y=\"353\" font-size=\"15\" font-weight=\"600\" fill=\"var(--ink)\" text-anchor=\"middle\">METAMORPHIC</text><text x=\"150\" y=\"190\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"end\">Weathering, erosion,</text><text x=\"150\" y=\"210\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"end\">deposition, cementation</text><text x=\"400\" y=\"398\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\">Heat and pressure</text><text x=\"640\" y=\"190\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"start\">Melting, then</text><text x=\"640\" y=\"210\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"start\">cooling</text><text x=\"400\" y=\"195\" font-size=\"13\" fill=\"var(--muted)\" text-anchor=\"middle\">Any rock can melt.</text><text x=\"400\" y=\"215\" font-size=\"13\" fill=\"var(--muted)\" text-anchor=\"middle\">Any rock can be weathered.</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The plumb line that would not hang straight",
+    "body": "In the nineteenth century the Great Trigonometrical Survey of India was mapping the subcontinent with extraordinary precision, using triangulation and plumb lines. Near the Himalaya, surveyors noticed something odd. A plumb line ought to be pulled sideways by the enormous mass of the mountains, and that deflection could be calculated. But the observed deflection was smaller than the calculation predicted. The mountains were pulling less than they should. The explanation, worked out independently in the 1850s by George Airy and John Henry Pratt, was that the Himalaya is not a lump of rock sitting on a rigid floor. It has a deep, light root that buoys it up — and that root's deficit of mass cancels much of the visible mountain's pull. Isostasy was born from a surveying discrepancy that turned out not to be an error at all."
+  },
+  "exam": {
+    "prelims": [
+      "Classify the mountain: Himalaya (young fold), Vindhya–Satpura (block/fault), Aravalli (residual), Barren Island (volcanic). Fold mountains form by compression at convergent boundaries; block mountains by faulting, often under tension.",
+      "In an anticline the oldest beds lie in the core and the beds dip away from the axis; in a syncline the youngest beds lie in the core and the beds dip towards the axis.",
+      "A nappe is a large recumbent fold sheet transported far over younger rocks along a low-angle thrust fault — a hallmark of the Alps and the Himalaya.",
+      "Isostasy: Airy's model explains high mountains by a thick, low-density root; Pratt's model explains them by lateral density differences. The Himalaya–Tibet crust is roughly twice normal continental thickness.",
+      "The rock cycle has no fixed starting point: igneous to sedimentary (weathering, deposition, compaction, cementation); sedimentary to metamorphic (heat and pressure); metamorphic to igneous (melting, then cooling and crystallisation). Any rock can take any route."
+    ],
+    "mains": [
+      "\"The Himalaya is not merely a mountain range but a geodynamic system.\" Examine this statement with reference to continental collision, crustal thickening and the principle of isostasy.",
+      "Explain the rock cycle as a system, identifying its reservoirs, fluxes and energy sources, and show how it links endogenic and exogenic processes."
+    ],
+    "keyTerms": [
+      {
+        "term": "Orogeny",
+        "meaning": "The process of mountain building, typically by horizontal compression at a convergent plate boundary."
+      },
+      {
+        "term": "Anticline",
+        "meaning": "An upfold of rock layers in which the oldest beds lie in the core and the beds dip away from the axis."
+      },
+      {
+        "term": "Syncline",
+        "meaning": "A downfold of rock layers in which the youngest beds lie in the core and the beds dip towards the axis."
+      },
+      {
+        "term": "Nappe",
+        "meaning": "A large sheet of rock that has been moved many kilometres over younger rocks along a low-angle thrust fault."
+      },
+      {
+        "term": "Horst and graben",
+        "meaning": "An uplifted fault block and the dropped block between two facing normal faults; a wide graben is a rift valley."
+      },
+      {
+        "term": "Isostasy",
+        "meaning": "The gravitational balance in which the crust floats on the denser mantle, so that thick, light crust stands high and has a deep root."
+      },
+      {
+        "term": "Rock cycle",
+        "meaning": "The continuous transformation of crustal material among igneous, sedimentary and metamorphic rocks, driven by internal heat and solar energy."
+      },
+      {
+        "term": "Residual mountain",
+        "meaning": "An ancient range reduced by prolonged erosion to low, rounded hills, such as the Aravalli."
+      }
+    ]
+  },
+  "recap": [
+    "Orogeny is mountain building, and mountains come in four families — fold, block, volcanic and residual — each recording a different process.",
+    "Folds are the crust's response to compression: anticlines arch up with the oldest rocks in the core, synclines sag down with the youngest in the core; extreme compression produces recumbent folds and nappes.",
+    "Faulting is the crust's response to breaking: normal faults under tension, reverse faults under compression, strike-slip faults under shear; two facing normal faults create a graben, and a large graben is a rift valley.",
+    "The Himalaya is a collision mountain: continental crust would not subduct, so India and Asia jammed together, thickening the crust to roughly twice its normal depth.",
+    "Isostasy explains why the range stands so high — it floats on a deep, light root, and the balance keeps adjusting as erosion removes mass from the top.",
+    "The rock cycle links igneous, sedimentary and metamorphic rocks into a single system driven by the Earth's internal heat and the Sun, with no beginning and no end."
+  ],
+  "nextUp": "Next time we open the box. We have been treating 'rock' as a single substance; the next lesson takes it apart into minerals — the crust's alphabet. We will ask what a mineral actually is, why silicates dominate the crust, how geologists identify a mineral by hardness, cleavage, lustre and streak, and how the three rock families we met today look under the hand lens: the coarse crystals of a slowly cooled granite, the fine layers of a shale, the aligned flakes of a schist. We will also map India's mineral belts — the iron of Odisha and Jharkhand, the coal of the Damodar valley, the mica of Koderma. Bring the rock cycle with you; it is the frame on which everything else hangs.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "USGS — Plate Tectonics",
+      "href": "https://www.usgs.gov/programs/earthquake-hazards/plate-tectonics",
+      "kind": "official"
+    },
+    {
+      "label": "Plate tectonics",
+      "href": "https://en.wikipedia.org/wiki/Plate_tectonics",
+      "kind": "wiki"
+    },
+    {
+      "label": "Earthquake",
+      "href": "https://en.wikipedia.org/wiki/Earthquake",
+      "kind": "wiki"
+    },
+    {
+      "label": "Volcano",
+      "href": "https://en.wikipedia.org/wiki/Volcano",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-tectonics",
+    "unitTitle": "The Restless Earth: Tectonics and Its Consequences",
+    "lessonId": "geo-tectonics-4",
+    "lessonNumber": 4,
+    "lessonCount": 4,
+    "seriesLessonNumber": 9,
+    "syllabusNode": "Geography — Plate tectonics, earthquakes, volcanoes and mountain building"
+  },
+  "handoff": {
+    "covered": [
+      "Orogeny defined; the four mountain families — fold, block/fault, volcanic and residual — with Indian examples (Himalaya, Vindhya–Satpura, Barren Island, Aravalli) and the uplift-versus-erosion race.",
+      "Fold structures: anticline, syncline, limbs, the dip rule and the 'oldest in the core' rule; recumbent folds, nappes and thrust faults; the Main Central Thrust; marine fossils high in the Himalaya as proof of uplift.",
+      "Faulting: normal, reverse and strike-slip faults; horst and graben; rift valleys (East African Rift, Rhine, Baikal); India's Narmada and Tapti rift valleys and the Narmada lineament; one sentence only on rifts widening into oceans.",
+      "The Himalaya as a collision mountain: closure of the Tethys, the Indus–Tsangpo suture, continental crust refusing to subduct, ~5 cm/yr convergence, and the partition of that motion into height and earthquakes.",
+      "Isostasy: the iceberg analogy, Airy versus Pratt, the ~70 km crustal root under Himalaya–Tibet, post-glacial rebound in Scandinavia, and erosion-driven rebound.",
+      "The rock cycle: the three families, the pathways between them, and the argument for treating the cycle as a system — reservoirs, fluxes, two energy sources, conservation of matter, no start or end; the granitic-continent/basaltic-ocean consequence and the metamorphic CO2 leak."
+    ],
+    "next": "Minerals and Rocks: The Crust's Alphabet — what a mineral is; silicate and non-silicate minerals; physical properties used for identification; the three rock families; igneous textures (intrusive vs extrusive); sedimentary structures and fossils; metamorphism and foliation; economic minerals; India's major mineral belts.",
+    "notes": "The promised isostasy callback to the oceanic-versus-continental density contrast from the interior and plate-tectonics lessons was paid explicitly in Section 5, and the 'india-seismic-zones' figure was reused verbally once more for the Narmada lineament — keep it for any disaster-management or hazard-mapping question. Three new figures were created: 'fold-fault' (two-panel, folds plus rift valley — the master figure for any question on fold versus block mountains), 'himalaya-isostasy' (the cross-section to reuse for collision mountains, crustal roots and Airy versus Pratt), and 'rock-cycle' (the triangular cycle diagram; reuse it whenever the exam asks about the three rock families or the cycle as a system). Deliberately NOT done: metamorphic grades and facies, foliation and textures (all reserved for the next lesson), the later stages of the Wilson cycle beyond a single sentence, quantitative isostasy, and any detailed seismic-hazard or volcano-monitoring material. The next teacher must NOT re-teach the rock cycle from scratch — assume it and move straight into minerals, using the cycle diagram as a recap slide only. The Lehmann-to-Tharp women-in-science thread is still unpaid and is now overdue; it belongs either in a revision piece or in the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and still belongs to atmospheric circulation."
+  }
+}

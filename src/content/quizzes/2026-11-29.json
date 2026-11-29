@@ -1,0 +1,204 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T02:43:53.008Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-23",
+  "windowEnd": "2026-11-29",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the appointment of the Chief Election Commissioner and other Election Commissioners:\n1. They are appointed by the President of India.\n2. Under the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023, the Selection Committee consists of the Prime Minister, the Leader of the Opposition in the Lok Sabha and the Chief Justice of India.\n3. The Chief Election Commissioner can be removed from office in the same manner and on the same grounds as a judge of the Supreme Court.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 3 are correct. The 2023 Act's Selection Committee comprises the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the Prime Minister — the Chief Justice of India was part of the committee only under the ordinance route struck down in Anoop Baranwal v. Union of India, so statement 2 is wrong.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the Monetary Policy Committee (MPC) of the Reserve Bank of India:\n1. It has six members — three from the RBI, including the Governor, and three external members appointed by the Central Government.\n2. The Governor of the RBI is the Chairperson of the Committee and exercises a casting vote in the event of a tie.\n3. The inflation target of 4 per cent with a tolerance band of 2 to 6 per cent is fixed by the Reserve Bank of India on its own.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct. The inflation target is notified by the Central Government in consultation with the RBI under the RBI Act, 1934 (as amended in 2016), not by the RBI unilaterally; the Finance Ministry's monthly economic review is diagnostic only, as the recent review flagging inflation risks shows.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. Short-lived climate pollutants include methane, black carbon, tropospheric ozone and some hydrofluorocarbons.\n2. The Kigali Amendment, which provides for the phase-down of hydrofluorocarbons, is an amendment to the Kyoto Protocol.\n3. Black carbon stays in the atmosphere for only days to weeks, which is why it is classified as a short-lived climate pollutant.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 3 are correct. The Kigali Amendment (2016) amends the Montreal Protocol, not the Kyoto Protocol — a standard entity swap — and it is the instrument under which HFCs, a super pollutant pushed at COP31, are being phased down.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Nizhyn, recently in the news after a Russian drone strike, lies in Ukraine's Chernihiv region. The Chernihiv region shares its borders with which one of the following pairs of countries?",
+      "options": [
+        "Poland and Belarus",
+        "Russia and Moldova",
+        "Belarus and Russia",
+        "Slovakia and Hungary"
+      ],
+      "answer": 2,
+      "explanation": "Chernihiv lies in northern Ukraine and borders Belarus to the north and Russia (Bryansk region) to the east. Poland, Moldova, Slovakia and Hungary lie further west or south-west and do not touch the Chernihiv region.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Madurai — Meenakshi Amman Temple\n2. Karthigai Deepam — celebrated in the Tamil month of Margazhi\n3. Thirupparankundram — a rock-cut temple located in Kerala\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Only pair 1 is correctly matched. Karthigai Deepam is observed in the Tamil month of Karthigai (roughly November–December), and Thirupparankundram, the site of the Deepathoon dispute, is near Madurai in Tamil Nadu and not in Kerala.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: Iran is reported to have used Starlink satellite internet terminals in operations directed at United States forces.\nStatement-II: Starlink is not licensed to operate in Iran.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 1,
+      "explanation": "Both statements are correct: Starlink is a low-earth-orbit constellation that operates only where licensed, and it is not licensed in Iran. However, the absence of a licence does not explain why the terminals were reportedly used; the two facts are independent, so Statement-II does not explain Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The case alleging genocide against Myanmar before the International Court of Justice was brought by which one of the following countries?",
+      "options": [
+        "South Africa",
+        "Bangladesh",
+        "Malaysia",
+        "The Gambia"
+      ],
+      "answer": 3,
+      "explanation": "The Gambia invoked the Genocide Convention against Myanmar at the ICJ in 2019, acting with the backing of the Organisation of Islamic Cooperation; provisional measures were ordered in January 2020, and Rohingya refugees in Bangladesh have welcomed the recent verdict.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Representation of the People Act, 1950:\n1. It provides for the conduct of elections and the resolution of disputes arising out of elections.\n2. It provides for the preparation of electoral rolls and the qualification of voters.\n3. It provides for the registration and recognition of political parties.\nWhich of the statements given above is/are NOT correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 3 are NOT correct. Conduct of elections, dispute resolution and registration of political parties are dealt with by the Representation of the People Act, 1951; the 1950 Act governs seat allocation, electoral rolls and voter qualification, which is the statutory basis for the Special Intensive Revision litigation.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "A non-banking financial company uses AI-based facial recognition to profile individuals for targeted marketing without their consent, and a court restrains it. Which one of the following is the most appropriate statement of the legal position in India?",
+      "options": [
+        "Processing of personal data requires the consent of the data principal under the Digital Personal Data Protection Act, 2023, subject to specified exceptions.",
+        "Biometric data may be processed without consent if it is publicly available.",
+        "The right to privacy in India is a statutory right created by the Digital Personal Data Protection Act, 2023.",
+        "The Digital Personal Data Protection Act, 2023 applies only to the Union Government and its agencies."
+      ],
+      "answer": 0,
+      "explanation": "The Digital Personal Data Protection Act, 2023 makes consent the primary basis for processing personal data, with only limited legitimate uses; this is the ground on which the Delhi High Court recently restrained AI-based facial-recognition profiling. The right to privacy is a fundamental right recognised under Article 21 in K.S. Puttaswamy, not a creation of the statute.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "The International North–South Transport Corridor, relevant to India's connectivity to Russia and to the Chabahar project, passes primarily through which one of the following pairs of countries?",
+      "options": [
+        "Iran and Azerbaijan",
+        "Pakistan and Afghanistan",
+        "Iraq and Türkiye",
+        "Kazakhstan and Turkmenistan"
+      ],
+      "answer": 0,
+      "explanation": "The INSTC runs from India through Iran (Bandar Abbas and Chabahar) to Azerbaijan and onward to Russia across the Caspian. Chabahar lies on the Gulf of Oman, outside the Strait of Hormuz, which is why it figures in discussions on sanctions and connectivity.",
+      "topic": "Geography"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Rajya Sabha:\n1. It is a permanent House and is not subject to dissolution.\n2. One-third of its members retire on the expiration of every second year.\n3. The Vice-President of India is the ex-officio Chairman of the Rajya Sabha.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The Rajya Sabha is a continuing chamber under Article 83, a third of its members retire every second year, and the Vice-President is its ex-officio Chairman under Article 64 — relevant as Parliament meets in a special session with the Rajya Sabha convening separately.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding the dispute settlement mechanism of the World Trade Organization:\n1. The Appellate Body is the standing body that hears appeals against panel reports in WTO disputes.\n2. The Dispute Settlement Body consists only of the permanent members of the United Nations Security Council.\n3. Appointments to the Appellate Body have been blocked by the United States, leaving it non-functional since 2019.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 3 are correct. The Dispute Settlement Body is open to all WTO members and is not restricted to the P5, so statement 2 is wrong; the paralysis of the Appellate Body since 2019 is precisely why unilateral tariff actions such as the fresh US duties face no effective multilateral challenge.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The India–European Union free trade negotiations, expected to conclude with an agreement signed during the Prime Minister's visit to Brussels, are formally known as which one of the following?",
+      "options": [
+        "Comprehensive Economic Partnership Agreement",
+        "Trade and Technology Council",
+        "Early Harvest Scheme",
+        "Broad-based Trade and Investment Agreement"
+      ],
+      "answer": 3,
+      "explanation": "The India–EU FTA talks, begun in 2007, suspended in 2013 and relaunched in 2022, are known as the Broad-based Trade and Investment Agreement (BTIA). The Trade and Technology Council is a separate India–EU forum, not the trade agreement itself.",
+      "topic": "Economy"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the international climate change regime:\n1. The Doha Amendment to the Kyoto Protocol established a second commitment period running from 2020 to 2030.\n2. The rulebook for implementing the Paris Agreement is known as the Katowice Climate Package.\n3. The principle of Common But Differentiated Responsibilities and Respective Capabilities finds expression in the Paris Agreement.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statements 2 and 3 are correct. The Doha Amendment's second commitment period ran from 2013 to 2020, so statement 1 is wrong. CBDR-RC appears in Article 2(2) of the Paris Agreement, and India invoked it at COP31 in Antalya to press historical responsibility in the climate finance debate.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "With reference to the term 'shadow banking' as used in the context of recent US sanctions on Iran, which one of the following best describes it?",
+      "options": [
+        "Lending by non-bank financial companies regulated by a central bank",
+        "Banking conducted exclusively through cryptocurrencies",
+        "The practice of banks maintaining nostro accounts abroad",
+        "Opaque channels of exchange houses, front companies and intermediaries used to move oil revenue outside the formal banking system"
+      ],
+      "answer": 3,
+      "explanation": "OFAC's designations target Iran's 'shadow banking' networks — exchange houses, front companies and intermediaries used to move oil revenue and settle trade after Iranian banks were disconnected from SWIFT in 2012 and again in 2018. Option (a) is the conventional domestic-finance meaning of shadow banking, which is not the sense used here.",
+      "topic": "International Relations"
+    }
+  ]
+}

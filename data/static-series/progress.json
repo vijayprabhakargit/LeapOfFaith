@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-11-28T02:54:22.828Z",
+  "updatedAt": "2026-11-29T02:41:33.940Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -42,26 +42,29 @@
       "lessonId": "geo-tectonics-3",
       "unitId": "geo-tectonics",
       "date": "2026-11-28"
+    },
+    {
+      "lessonId": "geo-tectonics-4",
+      "unitId": "geo-tectonics",
+      "date": "2026-11-29"
     }
   ],
   "current": {
-    "unitId": "geo-tectonics",
-    "lessonId": "geo-tectonics-4"
+    "unitId": "geo-rocks-weathering",
+    "lessonId": "geo-rocks-1"
   },
   "lastHandoff": {
-    "date": "2026-11-28",
-    "lessonId": "geo-tectonics-3",
+    "date": "2026-11-29",
+    "lessonId": "geo-tectonics-4",
     "covered": [
-      "Magma versus lava; the three ways magma is generated (decompression, added heat, added water); the Benioff-zone payoff promised at the end of Lesson 7 — slab dewatering lowers the melting point of the mantle wedge and generates arc magma.",
-      "Viscosity (silica content and temperature) and gas content as the two dials controlling effusive versus explosive eruption; the shaken-fizzy-bottle analogy.",
-      "Shield, composite and cinder-cone volcanoes derived from magma chemistry; the three-profile comparison figure.",
-      "Crater versus caldera; caldera examples (Yellowstone ~640 ka, Krakatoa 1883, Toba ~74 ka); fissure eruptions and flood basalt provinces; the origin of the word 'traps'; the mid-ocean ridge as the largest volcanic system.",
-      "The Ring of Fire (Pacific rim, ~40,000 km, majority of active volcanoes and earthquakes) and the mid-ocean ridge and Mediterranean belts.",
-      "Subduction-zone versus hotspot volcanism — setting, magma source and temperament; the 100–150 km depth rule for arcs; Hawaii's age-progressive chain and the Emperor seamount bend; Yellowstone as a continental hotspot.",
-      "Hazards: pyroclastic flows (Mount Pelée 1902), lahars (Nevado del Ruiz 1985), ash fall, sulphate aerosols and the 1816 'year without a summer' after Tambora 1815. Benefits: fertile volcanic soils, geothermal energy, minerals and building stone, outgassing and the early atmosphere.",
-      "India's volcanic legacy: the Deccan Traps (fissure-fed flood basalt, ~66 Ma, ~5 lakh km², up to ~2 km thick near the Western Ghats, K–Pg debate, Réunion plume link), regur/black cotton soil, Ajanta–Ellora carved in basalt, and Barren Island as India's only active volcano on the Andaman arc in seismic Zone V, with Narcondam dormant."
+      "Orogeny defined; the four mountain families — fold, block/fault, volcanic and residual — with Indian examples (Himalaya, Vindhya–Satpura, Barren Island, Aravalli) and the uplift-versus-erosion race.",
+      "Fold structures: anticline, syncline, limbs, the dip rule and the 'oldest in the core' rule; recumbent folds, nappes and thrust faults; the Main Central Thrust; marine fossils high in the Himalaya as proof of uplift.",
+      "Faulting: normal, reverse and strike-slip faults; horst and graben; rift valleys (East African Rift, Rhine, Baikal); India's Narmada and Tapti rift valleys and the Narmada lineament; one sentence only on rifts widening into oceans.",
+      "The Himalaya as a collision mountain: closure of the Tethys, the Indus–Tsangpo suture, continental crust refusing to subduct, ~5 cm/yr convergence, and the partition of that motion into height and earthquakes.",
+      "Isostasy: the iceberg analogy, Airy versus Pratt, the ~70 km crustal root under Himalaya–Tibet, post-glacial rebound in Scandinavia, and erosion-driven rebound.",
+      "The rock cycle: the three families, the pathways between them, and the argument for treating the cycle as a system — reservoirs, fluxes, two energy sources, conservation of matter, no start or end; the granitic-continent/basaltic-ocean consequence and the metamorphic CO2 leak."
     ],
-    "next": "Mountain Building and the Rock Cycle — Orogeny and mountain types (fold, fault-block, volcanic, residual); fold structures (anticline, syncline, nappe); faulting and rift valleys; the Himalayas as a collision mountain; isostasy and mountain roots; the rock cycle linking igneous, sedimentary and metamorphic rocks; why the rock cycle is a system.",
-    "notes": "The 'india-seismic-zones' figure was reused verbally for Barren Island (Andaman arc = Zone V) as planned; keep reusing it for any disaster-management or hazard-mapping question. The new 'volcano-profiles' figure is the master volcano figure — it can be reused for any question on volcano types or magma chemistry, and pairs naturally with 'plate-boundaries' from Lesson 6. The new 'subduction-vs-hotspot' cross-section is the figure to reuse whenever the exam asks to distinguish tectonic settings, and it also revives the Benioff zone visually. The new 'ring-of-fire' map deliberately extends the 'map as argument' stance from Lesson 1 and marks the Deccan Traps, so it can be reused in an Indian-geography or resource-geography context. Deliberately NOT done: any detailed treatment of volcano monitoring, prediction or early-warning systems (that belongs to a disaster-management lesson); the later stages of the Wilson cycle; and any quantitative treatment of eruption magnitude indices. The women-in-science thread (Inge Lehmann → Marie Tharp) was again NOT extended; a one-line nod was given in Section 4 to the shared logic of inferring hidden structure from seismic waves, but Lehmann's name is still unpaid and should be cashed in either in a revision piece or in the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 remains unpaid and still belongs to atmospheric circulation. The isostasy material next lesson should call back to the density contrast between oceanic and continental crust established in the interior and plate-tectonics lessons."
+    "next": "Minerals and Rocks: The Crust's Alphabet — what a mineral is; silicate and non-silicate minerals; physical properties used for identification; the three rock families; igneous textures (intrusive vs extrusive); sedimentary structures and fossils; metamorphism and foliation; economic minerals; India's major mineral belts.",
+    "notes": "The promised isostasy callback to the oceanic-versus-continental density contrast from the interior and plate-tectonics lessons was paid explicitly in Section 5, and the 'india-seismic-zones' figure was reused verbally once more for the Narmada lineament — keep it for any disaster-management or hazard-mapping question. Three new figures were created: 'fold-fault' (two-panel, folds plus rift valley — the master figure for any question on fold versus block mountains), 'himalaya-isostasy' (the cross-section to reuse for collision mountains, crustal roots and Airy versus Pratt), and 'rock-cycle' (the triangular cycle diagram; reuse it whenever the exam asks about the three rock families or the cycle as a system). Deliberately NOT done: metamorphic grades and facies, foliation and textures (all reserved for the next lesson), the later stages of the Wilson cycle beyond a single sentence, quantitative isostasy, and any detailed seismic-hazard or volcano-monitoring material. The next teacher must NOT re-teach the rock cycle from scratch — assume it and move straight into minerals, using the cycle diagram as a recap slide only. The Lehmann-to-Tharp women-in-science thread is still unpaid and is now overdue; it belongs either in a revision piece or in the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and still belongs to atmospheric circulation."
   }
 }
