@@ -1,0 +1,307 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T02:23:06.898Z",
+  "title": "Minerals and Rocks: The Crust's Alphabet",
+  "subtitle": "Before you can read the story of mountains, you must learn the letters it is written in.",
+  "readMinutes": 14,
+  "hook": "Pick up a piece of granite — the grey-pink stone of a thousand Indian railway platforms — and look at it closely. You will see glassy grey grains, opaque white or pink blocks, and shiny black flakes. You are not holding one substance. You are holding a sentence written in three letters. This lesson teaches you the alphabet, and then shows you how the planet uses it to write coal, marble, oil fields and mountain ranges.",
+  "sections": [
+    {
+      "heading": "What a Mineral Is — and What the Crust Is Made Of",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A mineral is a naturally occurring, inorganic solid with a definite chemical composition and an ordered internal arrangement of atoms. Every clause in that sentence is doing work. 'Naturally occurring' rules out the synthetic diamonds and laboratory-grown quartz in a jeweller's window. 'Inorganic' rules out coal and petroleum, which are altered plant and microbial matter. 'Definite chemical composition' means quartz is silicon dioxide and halite is sodium chloride, not a vague mixture. And 'ordered internal arrangement' is the clause that matters most: the atoms sit in a repeating three-dimensional lattice, which is why minerals have flat crystal faces and split along flat planes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the distinction you must never lose. A mineral is a single substance; a rock is an aggregate of one or more minerals, or of mineral-like material. Granite is a rock made of quartz, feldspar and mica. Basalt is a rock made of plagioclase feldspar, pyroxene and olivine. Limestone is a rock made almost entirely of one mineral, calcite — so a rock can be monomineralic. Obsidian is a rock that is essentially glass: it has no crystal lattice, so it contains no minerals at all in the strict sense. And coal is a rock, but not a mineral, because it is organic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a test of whether you have understood the definition rather than memorised it. Is ice a mineral? Yes. It occurs naturally, it is inorganic, it has a definite composition, and it has a crystal lattice. A glacier, therefore, is a monomineralic rock. This is not a trick — it is the standard position in geology, and it tells you that the definition is about structure and origin, not about being hard or valuable or rare."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why are most minerals silicates? Because the crust is overwhelmingly made of oxygen and silicon — together roughly three-quarters of its weight — with aluminium, iron, calcium, sodium, potassium and magnesium making up most of the rest. Silicon and oxygen combine into the silica tetrahedron: one silicon atom surrounded by four oxygen atoms, arranged like a tiny pyramid, carrying a net negative charge. That charge must be balanced by positive ions, and how the tetrahedra link to one another decides everything else. Feldspar and quartz, both three-dimensional frameworks of tetrahedra, dominate the continental crust. This is also the mineral reason behind a fact you already know from isostasy: granite is light and continental, basalt is dark and dense and oceanic, because the two rocks are built from different minerals."
+        },
+        {
+          "type": "callout",
+          "title": "Mineral or rock? The one-line test",
+          "text": "If it has a chemical formula and a crystal lattice, it is a mineral. If it is a mixture you could separate with a hammer and a lens, it is a rock. Limestone is monomineralic; coal is a rock but not a mineral; obsidian is a rock with no minerals in it.",
+          "tone": "exam"
+        }
+      ],
+      "refs": [
+        1
+      ]
+    },
+    {
+      "heading": "Reading a Mineral Without a Laboratory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Colour is the worst guide a beginner can use. Quartz can be colourless, pink, purple, yellow, brown or black, depending on trace impurities. Haematite can be steel-grey and shiny or dull red. So geologists lean on properties that come from the internal structure rather than from stray atoms. Streak — the colour of the powder left when the mineral is rubbed on unglazed porcelain — is far steadier: haematite always gives a reddish-brown streak, however metallic the specimen looks. Lustre describes how the surface reflects light: metallic, vitreous (glassy), pearly, silky or earthy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cleavage is the property that most directly reveals the atomic lattice. Where bonding is weakest, the crystal splits along flat, repeating planes. Mica splits into paper-thin sheets; calcite splits into little rhombohedra; halite splits into cubes. Quartz has no cleavage at all — it breaks instead in curved shells, a pattern called conchoidal fracture, exactly what you see when a glass bangle shatters. Crystal form, specific gravity, magnetism (magnetite), effervescence with dilute acid (calcite), taste (halite) and feel (talc is soapy) complete the field kit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hardness is measured on the Mohs scale, and the trick is to remember that it is ordinal, not arithmetic. A geologist in the field carries a penknife and a scrap of glass: a fingernail is about 2.5, a copper coin about 3.5, a steel knife about 5.5, window glass about 5.5. If your specimen scratches the glass, it is harder than 5.5 and you are probably holding quartz. If the knife scratches it easily, you are probably holding calcite or gypsum. Indian examples make this concrete: the mica of Koderma in Jharkhand peels into sheets, the diamonds of Panna in Madhya Pradesh scratch everything, and the soapstone of Rajasthan feels greasy because talc sits at the very bottom of the scale."
+        },
+        {
+          "type": "figure",
+          "figureId": "mohs-and-properties"
+        }
+      ],
+      "refs": [
+        1
+      ]
+    },
+    {
+      "heading": "The Three Families, and the Two Faces of Igneous Rock",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You have already met the rock cycle as a system — three reservoirs, two energy sources, no beginning and no end. We will not redraw it. What we will do now is open each reservoir and read the labels on the specimens inside. The first family, igneous rock, forms when molten material cools and solidifies. Everything else in the crust is ultimately derived from it, which is why igneous rocks are sometimes called primary rocks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Igneous rocks come in two faces, and the difference is entirely a matter of patience. Crystals need time to grow. Magma trapped kilometres below the surface loses heat slowly, over thousands to millions of years, and its atoms have time to arrange themselves into large interlocking crystals you can see with the naked eye. This is intrusive, or plutonic, rock — granite and gabbro are the classic examples. Lava that reaches the surface cools in days or years, so its crystals are microscopic; this is extrusive, or volcanic, rock, of which basalt is the type. Quench the melt almost instantly and you get glass, like obsidian. Trap dissolved gas in a quickly chilled lava and you get vesicles — the holes in pumice and scoria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Think of sugar. Cool a saturated sugar solution slowly and you get big rock-candy crystals; boil it down fast and you get a glassy toffee. Same molecules, different patience. This is why texture is a thermometer: a coarse-grained igneous rock is telling you it cooled at depth, and a fine-grained one is telling you it cooled at the surface. A porphyritic rock, with large crystals set in a fine matrix, records two stages of cooling — slow at depth, then fast on eruption."
+        },
+        {
+          "type": "paragraph",
+          "text": "India gives you both faces in abundance. The Deccan Traps of Maharashtra, Madhya Pradesh and Gujarat are one of the largest flood basalt provinces on Earth — extrusive, fine-grained, dark, and the parent material of the black cotton soil you will meet later. The granite of Karnataka, Tamil Nadu and the Chhotanagpur plateau is intrusive and coarse. Barren Island in the Andamans erupts andesite, a finer-grained rock of intermediate composition. And notice this: intrusive rocks are visible only because erosion has stripped away the cover that once buried them. That is precisely where the next lesson begins."
+        },
+        {
+          "type": "figure",
+          "figureId": "igneous-textures"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Sedimentary Rocks: The Crust's Diary",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sedimentary rocks are the only family whose raw material comes from the destruction of the other two. Weathering breaks rock down, water, wind and ice carry the debris away, it settles in layers, and then compaction and cementation — together called lithification — turn loose sediment into stone. Because they form at the surface, at low temperature and pressure, sedimentary rocks are the only family that preserves fossils in abundance. They are the crust's diary, and they are written in a language you can read."
+        },
+        {
+          "type": "paragraph",
+          "text": "Clastic sedimentary rocks are classified by grain size: conglomerate from pebbles, sandstone from sand, siltstone from silt, shale from mud. Chemical and organic varieties form differently — limestone from the calcite shells of marine organisms or by direct precipitation, rock salt and gypsum by evaporation of saline water, chert from silica. The structures matter as much as the rock. Bedding or strata record successive layers of deposition. Cross-bedding records a migrating sand dune or river bar. Ripple marks record shallow water moving to and fro. Mud cracks record a surface that dried out. Graded bedding, with coarse grains at the bottom fining upward, records a single sudden event such as a turbidity current."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fossils in sedimentary rock are the geologist's proof of history. You met the strongest Indian example in the last lesson: marine ammonite and foraminifer fossils high in the Tethyan Himalaya, thousands of metres above sea level, are direct evidence that those rocks were once on a sea floor and were lifted by collision. Nothing in the igneous or metamorphic families could have preserved that evidence so cleanly."
+        },
+        {
+          "type": "callout",
+          "title": "Where coal and oil actually sit",
+          "text": "Coal is a sedimentary rock — altered plant matter — and India's coal lies in the Gondwana basins of the Damodar, Son, Mahanadi, Godavari and Wardha valleys, formed in Permian swamps. Petroleum is not a rock at all. It is a fluid that migrated into a porous reservoir rock, usually sandstone or limestone, and was trapped beneath an impermeable cap rock, often in an anticline. India's oil therefore sits in young Tertiary basins: Assam, Gujarat's Cambay basin, Mumbai Offshore, Krishna–Godavari, Cauvery and Barmer. The fold you learned about last lesson is literally the shape of an oil field.",
+          "tone": "note"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Metamorphism: Change Without Melting",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Metamorphism is the recrystallisation of a rock in the solid state, in response to heat, pressure and chemically active fluids. The phrase 'in the solid state' is the whole definition. If the rock melts, it stops being metamorphic and becomes igneous. Metamorphism is change under protest: the rock is transformed, its minerals are rearranged and new minerals grow, but it never liquefies. Two settings produce it. Contact or thermal metamorphism occurs in a narrow aureole around an igneous intrusion, driven mostly by heat. Regional metamorphism occurs during mountain building, across vast belts, driven by heat plus directed pressure — and the Himalaya is a giant regional metamorphic belt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Directed pressure is what produces the most distinctive metamorphic feature: foliation. When a rock is squeezed harder in one direction than another, platy minerals such as mica and chlorite rotate until their flat faces lie perpendicular to that pressure. Picture a deck of cards pressed from the sides, or a crowd all turning to face the same threat. The result is a layered, banded appearance. Follow the sequence as pressure and temperature rise: shale becomes slate, which splits into thin roofing sheets; slate becomes phyllite with a silky sheen; phyllite becomes schist, rich in visible mica; and schist becomes gneiss, in which light and dark minerals have separated into distinct bands."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where heat acts without strong directed pressure, the rock recrystallises but does not foliate. Limestone becomes marble, sandstone becomes quartzite, and coal becomes anthracite. Anthracite is worth pausing on: it is metamorphosed coal, which is why it burns hotter and with less smoke than the bituminous coal of the same Gondwana basins. India's metamorphic map is rich — the Aravalli and Dharwar belts, the slate country of Kangra, Mandi and Chamba in Himachal Pradesh, the marble of Makrana and Rajsamand in Rajasthan, and the charnockites and khondalites of the Eastern Ghats and Kerala. The Makrana marble that faces the Taj Mahal is metamorphosed limestone, and it is still calcite: a drop of dilute acid will still make it fizz."
+        }
+      ],
+      "refs": [
+        1
+      ]
+    },
+    {
+      "heading": "Economic Minerals and India's Mineral Belts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An ore is a rock or mineral aggregate from which a metal or mineral can be extracted at a profit. The word 'profit' is doing the work here. A rock becomes an ore only when the concentration is high enough, the technology exists, and the price justifies the mining. Bauxite was not an ore before the aluminium industry existed; rare earths were not ores before magnets and batteries needed them. Minerals are classified as metallic (ferrous such as iron, manganese and chromite; non-ferrous such as copper, bauxite, lead and zinc; precious such as gold and silver; and rare earths), non-metallic (mica, limestone, gypsum, dolomite, barytes, kyanite), and energy minerals (coal, petroleum, natural gas, uranium and thorium)."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's mineral wealth is not scattered at random. It follows the geology. Peninsular India is an ancient, stable, deeply eroded shield, and erosion has stripped away the cover to expose its riches at the surface — which is why iron, manganese, chromite, mica and the Gondwana coal seams all sit in the Peninsula. The Himalaya is young, folded and still rising; its minerals are the ones that survive mountain building — limestone, slate, gypsum, magnesite, borax, graphite — and its hydrocarbons lie in the young Tertiary basins at its feet. Geologists therefore speak of five broad belts: the North-Eastern Peninsular belt of the Chhotanagpur plateau, Odisha and West Bengal; the Central belt of Chhattisgarh, Madhya Pradesh, Maharashtra and Telangana; the Southern belt of the Karnataka plateau and Tamil Nadu; the North-Western belt of Rajasthan and Gujarat; and the Himalayan belt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Place names make the belts memorable. Iron ore from Bailadila in Chhattisgarh and Kudremukh in Karnataka; bauxite from Panchpatmali in Odisha; copper from Malanjkhand in Madhya Pradesh; zinc and lead from Zawar in Rajasthan; uranium from Jaduguda in Jharkhand; thorium-bearing monazite in the beach sands of Kerala; diamonds from Panna; mica from Koderma. And the Kolar Gold Fields of Karnataka, among the deepest mines ever worked anywhere, were finally closed in 2001 — a reminder that an ore is a geological gift with an economic expiry date."
+        },
+        {
+          "type": "figure",
+          "figureId": "india-mineral-belts"
+        }
+      ],
+      "refs": [
+        2
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "mohs-and-properties",
+      "kind": "chart",
+      "title": "The Mohs scale and the four field tests",
+      "caption": "Notice that the scale is ordinal, not arithmetic — the numbers give an order, not a measurement. The four everyday objects below the ladder are what a field geologist actually carries. The four properties at the bottom are the ones that come from internal structure, and therefore the ones you can trust.",
+      "alt": "A ladder of ten minerals from talc at hardness 1 to diamond at hardness 10, with common field hardness tests and four diagnostic properties listed below.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Mohs hardness scale with ten minerals and common field hardness tests\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\"/><text x=\"24\" y=\"30\" font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\">Reading a mineral: the Mohs scale of hardness</text><text x=\"24\" y=\"50\" font-size=\"11.5\" fill=\"var(--muted)\">An ordinal scale: diamond (10) is not ten times harder than talc (1) — it simply scratches everything below it.</text><g><rect x=\"24\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"60\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">1</text><text x=\"60\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Talc</text></g><g><rect x=\"100\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"136\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">2</text><text x=\"136\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Gypsum</text></g><g><rect x=\"176\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"212\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">3</text><text x=\"212\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Calcite</text></g><g><rect x=\"252\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"288\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">4</text><text x=\"288\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Fluorite</text></g><g><rect x=\"328\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"364\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">5</text><text x=\"364\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Apatite</text></g><g><rect x=\"404\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"440\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">6</text><text x=\"440\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Feldspar</text></g><g><rect x=\"480\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"516\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">7</text><text x=\"516\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Quartz</text></g><g><rect x=\"556\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"592\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">8</text><text x=\"592\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Topaz</text></g><g><rect x=\"632\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"668\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">9</text><text x=\"668\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Corundum</text></g><g><rect x=\"708\" y=\"68\" width=\"72\" height=\"56\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"744\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--accent)\">10</text><text x=\"744\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Diamond</text></g><line x1=\"24\" y1=\"140\" x2=\"780\" y2=\"140\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"24\" y=\"158\" font-size=\"11\" fill=\"var(--muted)\">softer</text><text x=\"780\" y=\"158\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted)\">harder</text><g><rect x=\"24\" y=\"176\" width=\"180\" height=\"48\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"114\" y=\"196\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--ink)\">Fingernail</text><text x=\"114\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">about 2.5</text></g><g><rect x=\"216\" y=\"176\" width=\"180\" height=\"48\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"306\" y=\"196\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--ink)\">Copper coin</text><text x=\"306\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">about 3.5</text></g><g><rect x=\"408\" y=\"176\" width=\"180\" height=\"48\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"498\" y=\"196\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--ink)\">Steel knife</text><text x=\"498\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">about 5.5</text></g><g><rect x=\"600\" y=\"176\" width=\"180\" height=\"48\" rx=\"4\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"690\" y=\"196\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--ink)\">Window glass</text><text x=\"690\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">about 5.5</text></g><line x1=\"24\" y1=\"240\" x2=\"780\" y2=\"240\" stroke=\"var(--rule)\"/><text x=\"24\" y=\"268\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--accent)\">Lustre</text><text x=\"170\" y=\"268\" font-size=\"11.5\" fill=\"var(--ink)\">How it reflects light: metallic, vitreous (glassy), pearly, silky, earthy.</text><text x=\"24\" y=\"306\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--accent)\">Colour and streak</text><text x=\"170\" y=\"306\" font-size=\"11.5\" fill=\"var(--ink)\">Colour misleads; streak — the powder colour on unglazed porcelain — is steadier.</text><text x=\"24\" y=\"344\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--accent)\">Cleavage</text><text x=\"170\" y=\"344\" font-size=\"11.5\" fill=\"var(--ink)\">Breaks along flat planes of weak bonding. Mica: sheets. Calcite: rhombohedra.</text><text x=\"24\" y=\"382\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--accent)\">Fracture and form</text><text x=\"170\" y=\"382\" font-size=\"11.5\" fill=\"var(--ink)\">Quartz has no cleavage; it breaks in curved shells. Crystal shape helps too.</text></svg>"
+    },
+    {
+      "id": "igneous-textures",
+      "kind": "diagram",
+      "title": "Intrusive and extrusive igneous rock: a cross-section",
+      "caption": "Notice that the only difference between the two rock types is where the melt cooled. The pluton on the left cooled slowly at depth and grew large crystals; the lava on the right cooled in days and stayed fine-grained. The dashed arrow is the link to the next lesson: intrusive rock becomes visible only when erosion removes its cover.",
+      "alt": "Cross-section of the crust showing a slowly cooled pluton with large crystals on the left and a volcano with rapidly cooled lava on the right, above a shared magma chamber.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Cross-section showing intrusive and extrusive igneous rocks and their crystal sizes\"><defs><pattern id=\"finecrystals\" width=\"14\" height=\"14\" patternUnits=\"userSpaceOnUse\"><circle cx=\"4\" cy=\"4\" r=\"2\" fill=\"var(--ink)\"/></pattern></defs><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\"/><text x=\"24\" y=\"28\" font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\">Why the same magma makes two different rocks</text><text x=\"24\" y=\"46\" font-size=\"11.5\" fill=\"var(--muted)\">Cooling rate decides crystal size; crystal size decides the rock's name.</text><rect x=\"0\" y=\"200\" width=\"800\" height=\"220\" fill=\"var(--rule)\" opacity=\"0.22\"/><line x1=\"0\" y1=\"200\" x2=\"800\" y2=\"200\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"24\" y=\"194\" font-size=\"10.5\" fill=\"var(--muted)\">surface</text><rect x=\"40\" y=\"60\" width=\"100\" height=\"92\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\"/><polygon points=\"52,90 70,78 88,90 70,102\" fill=\"none\" stroke=\"var(--ink)\"/><polygon points=\"92,90 110,78 128,90 110,102\" fill=\"none\" stroke=\"var(--ink)\"/><polygon points=\"52,125 70,113 88,125 70,137\" fill=\"none\" stroke=\"var(--ink)\"/><polygon points=\"92,125 110,113 128,125 110,137\" fill=\"none\" stroke=\"var(--ink)\"/><rect x=\"157\" y=\"61\" width=\"98\" height=\"90\" fill=\"url(#finecrystals)\" stroke=\"var(--ink)\"/><text x=\"90\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Slow cooling</text><text x=\"90\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">large crystals</text><text x=\"206\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Fast cooling</text><text x=\"206\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">fine crystals</text><polygon points=\"560,200 622,92 684,200\" fill=\"var(--rule)\" opacity=\"0.6\" stroke=\"var(--ink)\"/><text x=\"622\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">volcano</text><line x1=\"622\" y1=\"100\" x2=\"606\" y2=\"300\" stroke=\"var(--accent)\" stroke-width=\"5\" opacity=\"0.45\"/><ellipse cx=\"600\" cy=\"340\" rx=\"115\" ry=\"48\" fill=\"var(--accent)\" opacity=\"0.25\" stroke=\"var(--accent)\"/><text x=\"600\" y=\"336\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--ink)\">Magma chamber</text><text x=\"600\" y=\"354\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">basaltic magma</text><ellipse cx=\"225\" cy=\"320\" rx=\"115\" ry=\"62\" fill=\"var(--accent)\" opacity=\"0.18\" stroke=\"var(--accent)\"/><text x=\"225\" y=\"312\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--ink)\">Pluton or batholith</text><text x=\"225\" y=\"330\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">granite — coarse crystals</text><line x1=\"225\" y1=\"256\" x2=\"225\" y2=\"212\" stroke=\"var(--accent)\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polygon points=\"225,204 219,216 231,216\" fill=\"var(--accent)\"/><text x=\"238\" y=\"238\" font-size=\"10.5\" fill=\"var(--muted)\">uplift and erosion expose it</text><text x=\"694\" y=\"120\" font-size=\"10.5\" fill=\"var(--ink)\">Lava cools in</text><text x=\"694\" y=\"134\" font-size=\"10.5\" fill=\"var(--ink)\">days to years</text></svg>"
+    },
+    {
+      "id": "india-mineral-belts",
+      "kind": "map",
+      "title": "India's five mineral belts",
+      "caption": "Notice the pattern: the four Peninsular belts carry metallic ores and coal because the ancient shield has been eroded down and its minerals lie exposed, while the Himalayan belt carries limestone, slate and gypsum because those are the minerals that survive folding and uplift. The belts are broad provinces, not sharp boundaries.",
+      "alt": "Schematic outline map of India with five shaded mineral belts numbered one to five, and a legend listing the minerals each belt yields.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Schematic map of India showing five major mineral belts\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\"/><text x=\"24\" y=\"28\" font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\">India's five mineral belts</text><text x=\"24\" y=\"46\" font-size=\"11.5\" fill=\"var(--muted)\">Schematic and not to scale — these are broad geological provinces, not sharp boundaries.</text><polygon points=\"190,62 240,52 290,66 340,78 390,92 430,112 452,138 438,162 404,172 424,196 414,232 390,272 360,316 326,358 292,392 262,404 238,384 214,344 190,300 166,256 146,216 126,180 112,150 122,116 156,86\" fill=\"var(--rule)\" opacity=\"0.18\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M 130,140 Q 250,58 448,138\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"16\" opacity=\"0.18\"/><path d=\"M 130,140 Q 250,58 448,138\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"185\" cy=\"200\" rx=\"44\" ry=\"38\" fill=\"var(--accent)\" opacity=\"0.16\" stroke=\"var(--accent)\" stroke-dasharray=\"4 3\"/><ellipse cx=\"300\" cy=\"240\" rx=\"66\" ry=\"46\" fill=\"var(--accent)\" opacity=\"0.16\" stroke=\"var(--accent)\" stroke-dasharray=\"4 3\"/><ellipse cx=\"378\" cy=\"165\" rx=\"46\" ry=\"34\" fill=\"var(--accent)\" opacity=\"0.16\" stroke=\"var(--accent)\" stroke-dasharray=\"4 3\"/><ellipse cx=\"275\" cy=\"340\" rx=\"50\" ry=\"42\" fill=\"var(--accent)\" opacity=\"0.16\" stroke=\"var(--accent)\" stroke-dasharray=\"4 3\"/><circle cx=\"270\" cy=\"98\" r=\"11\" fill=\"var(--paper-2)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"270\" y=\"103\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--accent)\">1</text><circle cx=\"185\" cy=\"200\" r=\"11\" fill=\"var(--paper-2)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"185\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--accent)\">2</text><circle cx=\"300\" cy=\"240\" r=\"11\" fill=\"var(--paper-2)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"300\" y=\"245\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--accent)\">3</text><circle cx=\"378\" cy=\"165\" r=\"11\" fill=\"var(--paper-2)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"378\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--accent)\">4</text><circle cx=\"275\" cy=\"340\" r=\"11\" fill=\"var(--paper-2)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"275\" y=\"345\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--accent)\">5</text><rect x=\"516\" y=\"56\" width=\"268\" height=\"344\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"528\" y=\"78\" font-size=\"12\" font-weight=\"700\" fill=\"var(--ink)\">The belts, and what they yield</text><circle cx=\"536\" cy=\"96\" r=\"9\" fill=\"var(--accent)\"/><text x=\"536\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--paper-2)\">1</text><text x=\"552\" y=\"100\" font-size=\"11\" font-weight=\"700\" fill=\"var(--ink)\">Himalayan belt</text><text x=\"528\" y=\"116\" font-size=\"10\" fill=\"var(--muted)\">Limestone, slate, gypsum, magnesite,</text><text x=\"528\" y=\"130\" font-size=\"10\" fill=\"var(--muted)\">borax, graphite; coal in Assam and Kashmir.</text><circle cx=\"536\" cy=\"158\" r=\"9\" fill=\"var(--accent)\"/><text x=\"536\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--paper-2)\">2</text><text x=\"552\" y=\"162\" font-size=\"11\" font-weight=\"700\" fill=\"var(--ink)\">North-Western belt</text><text x=\"528\" y=\"178\" font-size=\"10\" fill=\"var(--muted)\">Copper, zinc, marble, sandstone, gypsum,</text><text x=\"528\" y=\"192\" font-size=\"10\" fill=\"var(--muted)\">fuller's earth; oil in Gujarat.</text><circle cx=\"536\" cy=\"220\" r=\"9\" fill=\"var(--accent)\"/><text x=\"536\" y=\"224\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--paper-2)\">3</text><text x=\"552\" y=\"224\" font-size=\"11\" font-weight=\"700\" fill=\"var(--ink)\">Central belt</text><text x=\"528\" y=\"240\" font-size=\"10\" fill=\"var(--muted)\">Manganese, bauxite, limestone, marble,</text><text x=\"528\" y=\"254\" font-size=\"10\" fill=\"var(--muted)\">coal, uranium, gems.</text><circle cx=\"536\" cy=\"282\" r=\"9\" fill=\"var(--accent)\"/><text x=\"536\" y=\"286\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--paper-2)\">4</text><text x=\"552\" y=\"286\" font-size=\"11\" font-weight=\"700\" fill=\"var(--ink)\">North-Eastern Peninsular belt</text><text x=\"528\" y=\"302\" font-size=\"10\" fill=\"var(--muted)\">Coal, iron ore, manganese, mica,</text><text x=\"528\" y=\"316\" font-size=\"10\" fill=\"var(--muted)\">bauxite, copper.</text><circle cx=\"536\" cy=\"344\" r=\"9\" fill=\"var(--accent)\"/><text x=\"536\" y=\"348\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--paper-2)\">5</text><text x=\"552\" y=\"348\" font-size=\"11\" font-weight=\"700\" fill=\"var(--ink)\">Southern belt</text><text x=\"528\" y=\"364\" font-size=\"10\" fill=\"var(--muted)\">Iron ore, chromite, gold, manganese,</text><text x=\"528\" y=\"378\" font-size=\"10\" fill=\"var(--muted)\">bauxite, mica, limestone.</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The man who asked which stone scratches which",
+    "body": "In 1812 the Austrian mineralogist Friedrich Mohs, then working in Graz, published a small book with a large idea. Instead of measuring hardness with instruments, he said, simply ask which mineral scratches which. He chose ten, from talc to diamond, and arranged them in order. Two centuries later, a geologist in the Aravallis still carries a penknife and a scrap of glass and still uses Mohs' order. Notice what he did not claim: he never said diamond was ten times harder than talc. He knew he had built an ordinal scale, not a measuring tape — and that honesty is exactly why the scale has outlived every instrument of his time."
+  },
+  "exam": {
+    "prelims": [
+      "A mineral must be naturally occurring, inorganic, solid, with a definite chemical composition and an ordered internal structure. A rock is an aggregate of minerals or mineral-like matter — limestone is monomineralic, coal is a rock but not a mineral, obsidian is a rock with no minerals.",
+      "Mohs scale in order: 1 talc, 2 gypsum, 3 calcite, 4 fluorite, 5 apatite, 6 feldspar, 7 quartz, 8 topaz, 9 corundum, 10 diamond. It is ordinal, not arithmetic. Field tests: fingernail about 2.5, copper coin about 3.5, steel knife about 5.5.",
+      "Intrusive igneous rocks are coarse-grained (granite, gabbro, dolerite); extrusive rocks are fine-grained, glassy or vesicular (basalt, obsidian, pumice). Cooling rate is the single controlling factor.",
+      "Coal occurs in Gondwana sedimentary basins (Damodar, Son, Mahanadi, Godavari, Wardha); petroleum occurs in Tertiary sediments (Assam, Cambay in Gujarat, Mumbai Offshore, Krishna–Godavari, Cauvery, Barmer).",
+      "Foliated metamorphic rocks: slate from shale, then phyllite, schist and gneiss. Non-foliated: marble from limestone, quartzite from sandstone, anthracite from coal."
+    ],
+    "mains": [
+      "'The distribution of India's mineral wealth is a direct consequence of its geological history.' Examine this statement with reference to the Peninsular shield and the Himalayan belt. (150 words)",
+      "'Metamorphism is change without melting.' Explain the process of foliation and illustrate it with the shale–slate–schist–gneiss series. (150 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Mineral",
+        "meaning": "A naturally occurring, inorganic solid with a definite chemical composition and an ordered internal atomic lattice."
+      },
+      {
+        "term": "Rock",
+        "meaning": "An aggregate of one or more minerals, or of mineral-like material such as volcanic glass or organic matter."
+      },
+      {
+        "term": "Silica tetrahedron",
+        "meaning": "One silicon atom bonded to four oxygen atoms; the basic building block whose linking pattern defines every silicate mineral."
+      },
+      {
+        "term": "Mohs hardness scale",
+        "meaning": "An ordinal scale of ten minerals from talc (1) to diamond (10), ranked by which mineral scratches which."
+      },
+      {
+        "term": "Cleavage",
+        "meaning": "The tendency of a mineral to split along flat, repeating planes where atomic bonding is weakest."
+      },
+      {
+        "term": "Lithification",
+        "meaning": "The compaction and cementation of loose sediment into solid sedimentary rock."
+      },
+      {
+        "term": "Foliation",
+        "meaning": "The layered or banded texture produced when directed pressure aligns platy minerals perpendicular to the stress."
+      },
+      {
+        "term": "Ore",
+        "meaning": "A rock or mineral aggregate from which a metal or mineral can be extracted at a profit under current technology and prices."
+      }
+    ]
+  },
+  "recap": [
+    "A mineral is defined by five conditions — naturally occurring, inorganic, solid, definite composition, ordered lattice. A rock is an aggregate; limestone is monomineralic, coal is a rock but not a mineral.",
+    "Silicates dominate the crust because oxygen and silicon are its most abundant elements. How the silica tetrahedra link — isolated, chain, sheet or framework — decides a mineral's cleavage, hardness and crystal habit.",
+    "Igneous texture is a thermometer. Slow cooling at depth gives coarse crystals (granite, gabbro); fast cooling at the surface gives fine ones (basalt); quenching gives glass (obsidian); trapped gas gives vesicles (pumice).",
+    "Sedimentary rocks are the crust's diary — bedding, ripple marks, mud cracks and fossils record the surface. Coal sits in Gondwana basins; petroleum sits in Tertiary reservoir rocks trapped beneath cap rocks, often in anticlines.",
+    "Metamorphism recrystallises rock in the solid state. Directed pressure produces foliation (slate, schist, gneiss); heat alone produces non-foliated rocks (marble, quartzite, anthracite).",
+    "India's mineral belts follow its geology: the eroded Peninsular shield exposes metallic ores and coal, while the young Himalaya yields limestone, slate, gypsum and hydrocarbons in the Tertiary basins at its feet."
+  ],
+  "nextUp": "We have now named the letters and the words. Next time we ask how the words get erased. Weathering and Mass Wasting: The Slow Demolition takes the rocks we have just classified and shows what happens when rain, frost, salt, roots and gravity set to work on them. You will meet the difference between physical and chemical weathering, the regolith and saprolite that form at the surface, the angle of repose that decides when a slope fails, and the landslides of the Himalaya and the Western Ghats — the process that supplies the sediment which builds the sedimentary rocks we have just described.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy301.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "Rock cycle",
+      "href": "https://en.wikipedia.org/wiki/Rock_cycle",
+      "kind": "wiki"
+    },
+    {
+      "label": "Weathering",
+      "href": "https://en.wikipedia.org/wiki/Weathering",
+      "kind": "wiki"
+    },
+    {
+      "label": "Soil",
+      "href": "https://en.wikipedia.org/wiki/Soil",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-rocks-weathering",
+    "unitTitle": "Stone, Rain and Time: The Making of the Land",
+    "lessonId": "geo-rocks-1",
+    "lessonNumber": 1,
+    "lessonCount": 3,
+    "seriesLessonNumber": 10,
+    "syllabusNode": "Geography — Minerals, rocks, weathering, mass wasting and soil formation"
+  },
+  "handoff": {
+    "covered": [
+      "Definition of a mineral (naturally occurring, inorganic, solid, definite composition, ordered lattice) and the mineral-versus-rock distinction, including the edge cases: limestone as monomineralic, coal as a rock but not a mineral, obsidian as a rock with no minerals, ice as a mineral and a glacier as a monomineralic rock.",
+      "Crustal composition and the silica tetrahedron; the linking patterns (isolated, single chain, double chain, sheet, framework) and their consequences for cleavage and habit; ferromagnesian versus non-ferromagnesian minerals, tied back to the granite/basalt density contrast from the isostasy lesson.",
+      "Non-silicates: carbonates, oxides, sulphides, sulphates, halides, native elements; diamond and graphite as polymorphs of pure carbon, used to make the point that structure, not composition, decides properties.",
+      "Physical properties for identification: colour versus streak, lustre, cleavage versus fracture, crystal form, specific gravity, magnetism, effervescence, taste and feel; the Mohs scale as an ordinal scale with the standard field tests.",
+      "The three rock families, with the rock cycle assumed rather than re-taught. Igneous textures: intrusive versus extrusive, cooling rate and crystal size, porphyritic, glassy and vesicular varieties, with Deccan basalt, Peninsular granite and Barren Island andesite as Indian examples.",
+      "Sedimentary rocks: lithification, clastic versus chemical and organic types, sedimentary structures (bedding, cross-bedding, ripple marks, mud cracks, graded bedding) and fossils, with the Tethyan Himalaya marine fossils as the callback to the orogeny lesson.",
+      "Coal in Gondwana basins and petroleum in Tertiary basins, with the anticlinal trap explicitly linked back to the fold structures of the previous lesson.",
+      "Metamorphism: solid-state recrystallisation, contact versus regional, foliation and the shale–slate–phyllite–schist–gneiss series, non-foliated marble, quartzite and anthracite, with Indian examples (Aravalli, Dharwar, Kangra–Mandi–Chamba slate, Makrana marble, Eastern Ghats charnockites and khondalites).",
+      "Economic minerals: the definition of an ore, the metallic/non-metallic/energy classification, and India's five mineral belts with place names (Bailadila, Kudremukh, Panchpatmali, Malanjkhand, Zawar, Jaduguda, Kerala monazite sands, Panna, Koderma, Kolar)."
+    ],
+    "next": "Weathering and Mass Wasting: The Slow Demolition — physical weathering (frost, salt, exfoliation, thermal), chemical weathering (solution, oxidation, hydrolysis, carbonation), biological weathering, the role of climate, regolith and saprolite, mass wasting (creep, slump, landslide, mudflow, rockfall), the angle of repose, triggers and mitigation, and landslides in the Himalaya and the Western Ghats.",
+    "notes": "The rock cycle was deliberately NOT re-taught — it was recapped in a single sentence in the igneous section, exactly as the previous handoff instructed. The 'rock-cycle' figure from Lesson 9 was not reused because its SVG was not carried forward; if a future lesson needs it, rebuild it or reference it verbally. Three new figures were created: 'mohs-and-properties' (the Mohs ladder plus field tests plus the four diagnostic properties — reuse for any mineral-identification question), 'igneous-textures' (the pluton-versus-volcano cross-section — the master figure for intrusive versus extrusive, cooling rate and crystal size), and 'india-mineral-belts' (the schematic five-belt map with legend — reuse for any question on mineral distribution or the Peninsular-versus-Himalayan contrast). The isostasy callback was paid again briefly through the granite/basalt density contrast, and the fold-structure callback was paid through the anticlinal oil trap; both are worth keeping. Deliberately NOT done: metamorphic facies and grade nomenclature beyond the single shale-to-gneiss sequence, quantitative crystallography, any detailed treatment of mineral exploration or mining policy, and the full classification of sedimentary rocks beyond the clastic/chemical/organic division. The next teacher should open by taking the regolith as the direct product of the weathering of the rocks classified here, and should use the 'igneous-textures' figure's dashed uplift-and-erosion arrow as the visual bridge — that arrow was drawn precisely to hand over to the weathering lesson. The Lehmann-to-Tharp women-in-science thread remains unpaid and still belongs in a revision piece or the interior-of-the-Earth lesson; the Coriolis preview from Lesson 4 also remains unpaid and belongs to atmospheric circulation."
+  }
+}

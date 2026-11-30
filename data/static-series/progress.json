@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-11-29T02:41:33.940Z",
+  "updatedAt": "2026-11-30T02:23:06.900Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -47,24 +47,32 @@
       "lessonId": "geo-tectonics-4",
       "unitId": "geo-tectonics",
       "date": "2026-11-29"
+    },
+    {
+      "lessonId": "geo-rocks-1",
+      "unitId": "geo-rocks-weathering",
+      "date": "2026-11-30"
     }
   ],
   "current": {
     "unitId": "geo-rocks-weathering",
-    "lessonId": "geo-rocks-1"
+    "lessonId": "geo-rocks-2"
   },
   "lastHandoff": {
-    "date": "2026-11-29",
-    "lessonId": "geo-tectonics-4",
+    "date": "2026-11-30",
+    "lessonId": "geo-rocks-1",
     "covered": [
-      "Orogeny defined; the four mountain families — fold, block/fault, volcanic and residual — with Indian examples (Himalaya, Vindhya–Satpura, Barren Island, Aravalli) and the uplift-versus-erosion race.",
-      "Fold structures: anticline, syncline, limbs, the dip rule and the 'oldest in the core' rule; recumbent folds, nappes and thrust faults; the Main Central Thrust; marine fossils high in the Himalaya as proof of uplift.",
-      "Faulting: normal, reverse and strike-slip faults; horst and graben; rift valleys (East African Rift, Rhine, Baikal); India's Narmada and Tapti rift valleys and the Narmada lineament; one sentence only on rifts widening into oceans.",
-      "The Himalaya as a collision mountain: closure of the Tethys, the Indus–Tsangpo suture, continental crust refusing to subduct, ~5 cm/yr convergence, and the partition of that motion into height and earthquakes.",
-      "Isostasy: the iceberg analogy, Airy versus Pratt, the ~70 km crustal root under Himalaya–Tibet, post-glacial rebound in Scandinavia, and erosion-driven rebound.",
-      "The rock cycle: the three families, the pathways between them, and the argument for treating the cycle as a system — reservoirs, fluxes, two energy sources, conservation of matter, no start or end; the granitic-continent/basaltic-ocean consequence and the metamorphic CO2 leak."
+      "Definition of a mineral (naturally occurring, inorganic, solid, definite composition, ordered lattice) and the mineral-versus-rock distinction, including the edge cases: limestone as monomineralic, coal as a rock but not a mineral, obsidian as a rock with no minerals, ice as a mineral and a glacier as a monomineralic rock.",
+      "Crustal composition and the silica tetrahedron; the linking patterns (isolated, single chain, double chain, sheet, framework) and their consequences for cleavage and habit; ferromagnesian versus non-ferromagnesian minerals, tied back to the granite/basalt density contrast from the isostasy lesson.",
+      "Non-silicates: carbonates, oxides, sulphides, sulphates, halides, native elements; diamond and graphite as polymorphs of pure carbon, used to make the point that structure, not composition, decides properties.",
+      "Physical properties for identification: colour versus streak, lustre, cleavage versus fracture, crystal form, specific gravity, magnetism, effervescence, taste and feel; the Mohs scale as an ordinal scale with the standard field tests.",
+      "The three rock families, with the rock cycle assumed rather than re-taught. Igneous textures: intrusive versus extrusive, cooling rate and crystal size, porphyritic, glassy and vesicular varieties, with Deccan basalt, Peninsular granite and Barren Island andesite as Indian examples.",
+      "Sedimentary rocks: lithification, clastic versus chemical and organic types, sedimentary structures (bedding, cross-bedding, ripple marks, mud cracks, graded bedding) and fossils, with the Tethyan Himalaya marine fossils as the callback to the orogeny lesson.",
+      "Coal in Gondwana basins and petroleum in Tertiary basins, with the anticlinal trap explicitly linked back to the fold structures of the previous lesson.",
+      "Metamorphism: solid-state recrystallisation, contact versus regional, foliation and the shale–slate–phyllite–schist–gneiss series, non-foliated marble, quartzite and anthracite, with Indian examples (Aravalli, Dharwar, Kangra–Mandi–Chamba slate, Makrana marble, Eastern Ghats charnockites and khondalites).",
+      "Economic minerals: the definition of an ore, the metallic/non-metallic/energy classification, and India's five mineral belts with place names (Bailadila, Kudremukh, Panchpatmali, Malanjkhand, Zawar, Jaduguda, Kerala monazite sands, Panna, Koderma, Kolar)."
     ],
-    "next": "Minerals and Rocks: The Crust's Alphabet — what a mineral is; silicate and non-silicate minerals; physical properties used for identification; the three rock families; igneous textures (intrusive vs extrusive); sedimentary structures and fossils; metamorphism and foliation; economic minerals; India's major mineral belts.",
-    "notes": "The promised isostasy callback to the oceanic-versus-continental density contrast from the interior and plate-tectonics lessons was paid explicitly in Section 5, and the 'india-seismic-zones' figure was reused verbally once more for the Narmada lineament — keep it for any disaster-management or hazard-mapping question. Three new figures were created: 'fold-fault' (two-panel, folds plus rift valley — the master figure for any question on fold versus block mountains), 'himalaya-isostasy' (the cross-section to reuse for collision mountains, crustal roots and Airy versus Pratt), and 'rock-cycle' (the triangular cycle diagram; reuse it whenever the exam asks about the three rock families or the cycle as a system). Deliberately NOT done: metamorphic grades and facies, foliation and textures (all reserved for the next lesson), the later stages of the Wilson cycle beyond a single sentence, quantitative isostasy, and any detailed seismic-hazard or volcano-monitoring material. The next teacher must NOT re-teach the rock cycle from scratch — assume it and move straight into minerals, using the cycle diagram as a recap slide only. The Lehmann-to-Tharp women-in-science thread is still unpaid and is now overdue; it belongs either in a revision piece or in the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and still belongs to atmospheric circulation."
+    "next": "Weathering and Mass Wasting: The Slow Demolition — physical weathering (frost, salt, exfoliation, thermal), chemical weathering (solution, oxidation, hydrolysis, carbonation), biological weathering, the role of climate, regolith and saprolite, mass wasting (creep, slump, landslide, mudflow, rockfall), the angle of repose, triggers and mitigation, and landslides in the Himalaya and the Western Ghats.",
+    "notes": "The rock cycle was deliberately NOT re-taught — it was recapped in a single sentence in the igneous section, exactly as the previous handoff instructed. The 'rock-cycle' figure from Lesson 9 was not reused because its SVG was not carried forward; if a future lesson needs it, rebuild it or reference it verbally. Three new figures were created: 'mohs-and-properties' (the Mohs ladder plus field tests plus the four diagnostic properties — reuse for any mineral-identification question), 'igneous-textures' (the pluton-versus-volcano cross-section — the master figure for intrusive versus extrusive, cooling rate and crystal size), and 'india-mineral-belts' (the schematic five-belt map with legend — reuse for any question on mineral distribution or the Peninsular-versus-Himalayan contrast). The isostasy callback was paid again briefly through the granite/basalt density contrast, and the fold-structure callback was paid through the anticlinal oil trap; both are worth keeping. Deliberately NOT done: metamorphic facies and grade nomenclature beyond the single shale-to-gneiss sequence, quantitative crystallography, any detailed treatment of mineral exploration or mining policy, and the full classification of sedimentary rocks beyond the clastic/chemical/organic division. The next teacher should open by taking the regolith as the direct product of the weathering of the rocks classified here, and should use the 'igneous-textures' figure's dashed uplift-and-erosion arrow as the visual bridge — that arrow was drawn precisely to hand over to the weathering lesson. The Lehmann-to-Tharp women-in-science thread remains unpaid and still belongs in a revision piece or the interior-of-the-Earth lesson; the Coriolis preview from Lesson 4 also remains unpaid and belongs to atmospheric circulation."
   }
 }

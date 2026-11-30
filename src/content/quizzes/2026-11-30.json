@@ -1,0 +1,204 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T02:24:12.706Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-24",
+  "windowEnd": "2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding bail jurisprudence in India:\n1. The Supreme Court has issued notice to the Delhi Police on fresh bail pleas moved by Umar Khalid and Sharjeel Imam in the Delhi riots conspiracy case.\n2. Article 21 of the Constitution protects life and personal liberty.\n3. The principle that 'bail is the rule and jail is the exception' has been evolved by the Supreme Court.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The Supreme Court recently issued notice on fresh bail pleas in the Delhi riots conspiracy case, and bail jurisprudence in India is grounded in Article 21 and the principle that bail is the rule and jail the exception.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding OPEC+ and recent oil market developments:\n1. OPEC+ deferred key decisions on its 2027 production policy after Iraq contested a review of member production capacities.\n2. OPEC+ includes only countries from the Middle East.\n3. Rising crude oil prices can widen India's import bill and put pressure on the rupee.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 3 are correct. OPEC+ is not confined to the Middle East; it includes non-Middle Eastern producers such as Russia. Higher crude prices do raise India's import bill and can pressure the rupee.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding dam safety and reservoir monitoring in India:\n1. The Dam Safety Act was enacted in 2021.\n2. The Act provides for surveillance, inspection, operation and maintenance of specified dams.\n3. The Central Water Commission is an attached office of the Ministry of Jal Shakti.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three statements are correct. The Dam Safety Act, 2021 provides for surveillance, inspection and maintenance of specified dams, and the Central Water Commission functions as an attached office of the Ministry of Jal Shakti.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "India shares its longest land border with which one of the following countries?",
+      "options": [
+        "Bangladesh",
+        "China",
+        "Nepal",
+        "Pakistan"
+      ],
+      "answer": 0,
+      "explanation": "India shares about 4,096 km of land border with Bangladesh, its longest border with any neighbour. This was highlighted in the context of India-Bangladesh ties and the extradition treaty debate.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Konark Sun Temple — Odisha\n2. Hampi — Karnataka\n3. Khajuraho — Rajasthan\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Only pairs 1 and 2 are correctly matched. Khajuraho is located in Madhya Pradesh, not Rajasthan. The question uses static heritage knowledge linked to the temple-heritage theme in the news.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: States are internationally responsible for national space activities, including those of non-governmental entities.\nStatement-II: The Outer Space Treaty, 1967, makes states responsible for national space activities.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct. The Outer Space Treaty, 1967, makes states internationally responsible for national space activities, including those of non-governmental entities, and thus explains Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The International Court of Justice consists of how many judges?",
+      "options": [
+        "9",
+        "12",
+        "15",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "The ICJ has 15 judges who serve nine-year terms. The Court is the principal judicial organ of the UN and is seated at The Hague.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Finance Ministry's monthly economic review:\n1. It projected that India's growth momentum will stay resilient through Q3FY27.\n2. It cautioned that retail inflation faces upside risks.\n3. The Finance Ministry sets the repo rate through the monthly economic review.\nWhich of the statements given above is/are NOT correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Only statement 3 is NOT correct. The repo rate is set by the Monetary Policy Committee, not by the Finance Ministry's monthly economic review. Statements 1 and 2 reflect the review's projections and inflation caution.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "The government convenes a special session of Parliament for 'Essential Government Business'. Which Article of the Constitution empowers the President to summon each House of Parliament?",
+      "options": [
+        "Article 83",
+        "Article 85",
+        "Article 86",
+        "Article 87"
+      ],
+      "answer": 1,
+      "explanation": "Article 85 empowers the President to summon each House of Parliament and to prorogue or dissolve the Lok Sabha. The special session from November 30 to December 3, 2026 was convened for essential government business.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following best describes 'loitering munitions'?",
+      "options": [
+        "One-way attack drones that loiter over a target before striking",
+        "Long-range ballistic missiles with multiple warheads",
+        "Unmanned underwater vehicles used for mine detection",
+        "Satellite-guided artillery shells"
+      ],
+      "answer": 0,
+      "explanation": "Loitering munitions are one-way attack drones that loiter over a target before striking. They have become a defining weapon in the Russia-Ukraine war, as seen in recent drone barrages.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding writ jurisdiction in India:\n1. Article 32 empowers the Supreme Court to issue writs for the enforcement of Fundamental Rights.\n2. Article 226 empowers High Courts to issue writs for the enforcement of Fundamental Rights and for other legal rights.\n3. The writ jurisdiction of the Supreme Court under Article 32 is discretionary and not a fundamental right.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the right to move the Supreme Court under Article 32 is itself a Fundamental Right; it is not merely discretionary.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Which one of the following best describes an Initial Public Offering (IPO)?",
+      "options": [
+        "A loan raised by a company from the public",
+        "A bond issued by a company to institutional investors",
+        "A merger between two listed companies",
+        "The first sale of shares by a company to the public"
+      ],
+      "answer": 3,
+      "explanation": "An IPO is the first sale of shares by a company to the public, taking it from private to listed status. The brief mentions the debate over a possible Anthropic IPO in the context of AI geopolitics.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "In the recent snap general election in Spain, which party is set to head the next government?",
+      "options": [
+        "Spanish Socialist Workers' Party (PSOE)",
+        "People's Party (PP)",
+        "Vox",
+        "Podemos"
+      ],
+      "answer": 1,
+      "explanation": "The centre-right People's Party, led by Alberto Núñez Feijóo, is set to head the next government after Prime Minister Pedro Sánchez conceded defeat. Vox is likely to be a coalition partner.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "The Montreal Protocol, an international treaty, is primarily associated with the protection of which one of the following?",
+      "options": [
+        "Carbon dioxide",
+        "Methane",
+        "Nitrous oxide",
+        "Ozone layer"
+      ],
+      "answer": 3,
+      "explanation": "The Montreal Protocol is primarily associated with protecting the ozone layer by phasing out ozone-depleting substances. Its Kigali Amendment deals with the phase-down of hydrofluorocarbons.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "With reference to the term 'excess industrial capacity' used in the context of US trade probes, which one of the following best describes it?",
+      "options": [
+        "A situation where imports exceed exports",
+        "A situation where a country has a trade surplus",
+        "A situation where tariffs are below bound rates",
+        "A situation where production capacity exceeds what domestic and global demand can absorb"
+      ],
+      "answer": 3,
+      "explanation": "Excess industrial capacity refers to production capacity exceeding what domestic and global demand can absorb. The US cited alleged excess industrial capacity in proposing tariffs, while India's Commerce Ministry rejected the structural excess capacity claim.",
+      "topic": "Economy"
+    }
+  ]
+}
