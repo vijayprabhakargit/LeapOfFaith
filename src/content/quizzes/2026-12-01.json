@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:49:37.197Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-25",
+  "windowEnd": "2026-12-01",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding Vande Mataram:\n1. It was composed by Bankim Chandra Chattopadhyay and was published in his novel Anandamath in 1882.\n2. It was accorded the status of the national anthem by an amendment to the Constitution of India.\n3. The Supreme Court has declined to grant an interim stay of the Union government's memorandum requiring the singing of the full six-stanza version of Vande Mataram.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Vande Mataram was composed by Bankim Chandra Chattopadhyay and published in Anandamath (1882), and the Supreme Court recently declined an interim stay of the Centre's memorandum on the six-stanza version. Statement 2 is the trap: Vande Mataram was given equal status with Jana Gana Mana by the Constituent Assembly President's statement of 24 January 1950, not by any constitutional amendment.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the Reserve Bank of India's recent directions on suspected money mule accounts:\n1. The Reserve Bank of India has issued amendment directions titled 'Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds'.\n2. The draft amendment directions proposed a uniform, time-bound standard operating procedure for banks to act suo motu on suspected money mule accounts.\n3. These directions have been issued under the Prevention of Money Laundering Act, 2002.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The RBI issued the amendment directions on 27 November 2026, following a draft of the RBI (KYC) Amendment Directions, 2026 that proposed a uniform, time-bound SOP for suo motu action on suspected money mule accounts. Statement 3 is the statutory-confusion trap: the RBI's KYC directions flow from the Banking Regulation Act, 1949 (and the RBI Act for NBFCs), not from the PMLA, which is administered through the Enforcement Directorate.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. Antimicrobial resistance occurs when microorganisms develop the ability to withstand the effects of antimicrobial medicines.\n2. Rivers and urban water bodies can act as reservoirs for antibiotic-resistant bacteria and resistance genes.\n3. India's National Action Plan on Antimicrobial Resistance was formulated by the Ministry of Health and Family Welfare.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three are correct. AMR is the ability of microorganisms to withstand antimicrobials; environmental reservoirs such as rivers and urban water bodies aid the spread of resistant bacteria and resistance genes; and India's National Action Plan on AMR was formulated by the Ministry of Health and Family Welfare under a One Health approach.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Jeddah, which figured in the news following strikes by Yemen's Houthi movement, is a port city located on which one of the following?",
+      "options": [
+        "The Red Sea coast of Saudi Arabia",
+        "The Persian Gulf coast of Saudi Arabia",
+        "The Gulf of Aden coast of Yemen",
+        "The Gulf of Oman coast of Oman"
+      ],
+      "answer": 0,
+      "explanation": "Jeddah is Saudi Arabia's principal port on the Red Sea, which is why Houthi strikes on it are significant for Red Sea shipping and the Bab-el-Mandeb chokepoint. The Persian Gulf coast of Saudi Arabia hosts ports such as Dammam and Ras Tanura, not Jeddah.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Chhau dance — Odisha, Jharkhand and West Bengal\n2. Yakshagana — Karnataka\n3. Therukoothu — Kerala\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Chhau is associated with Odisha, Jharkhand and West Bengal, and Yakshagana is a traditional theatre form of Karnataka; both pairs are correctly matched. Therukoothu is a street theatre form of Tamil Nadu, not Kerala, so the third pair is wrongly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: OpenAI has argued before an Indian court that Indian copyright law cannot be applied to AI model training carried out on servers located outside India.\nStatement-II: Copyright is territorial in nature, and Indian courts generally apply the Copyright Act, 1957 only to acts of infringement occurring within India.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "OpenAI's plea in the Indian copyright litigation is precisely that training on overseas servers falls outside the reach of Indian law, and this rests on the territorial character of copyright, under which Indian courts apply the Copyright Act, 1957 to infringements occurring within India. Hence Statement-II explains Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Spain's parliament, which will be involved in the formation of the next government following the recent snap general election, is known as which one of the following?",
+      "options": [
+        "Knesset",
+        "Cortes Generales",
+        "Bundestag",
+        "Riksdag"
+      ],
+      "answer": 1,
+      "explanation": "Spain's bicameral legislature is called the Cortes Generales, comprising the Congress of Deputies and the Senate; the People's Party's path to a majority runs through it with Vox's support. The Knesset is Israel's parliament, the Bundestag is Germany's, and the Riksdag is Sweden's.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements:\n1. Real GDP is measured at constant prices, while nominal GDP is measured at current prices.\n2. The GDP deflator is the ratio of nominal GDP to real GDP.\n3. India's real GDP growth of 7.9 per cent in the second quarter of FY27 was below consensus forecasts.\nWhich of the statements given above is/are NOT correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 2 are standard national-income accounting propositions and are correct. Statement 3 is not correct because the Q2 FY27 print of 7.9 per cent comfortably beat consensus forecasts, driven by consumption, manufacturing, construction and exports.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "A Bill proposes to increase the strength of the Lok Sabha by 50 per cent while freezing the proportion of seats allotted to each State until 2051. Which one of the following best explains why some States have objected to this proposal?",
+      "options": [
+        "The Bill seeks to transfer the power of delimitation from Parliament to the Election Commission",
+        "States that have performed better on demographic transition would see their relative share of Lok Sabha seats decline",
+        "The Bill requires ratification by only half of the State Legislatures",
+        "The Bill seeks to abolish the freeze on the total number of Lok Sabha seats"
+      ],
+      "answer": 1,
+      "explanation": "The objection is federal and demographic: States that have reduced fertility faster would, once the freeze ends, lose relative weight in the Lok Sabha compared with States that have grown faster in population. The other options misdescribe the proposal, which retains delimitation with Parliament and the Delimitation Commission and actually extends, rather than abolishes, the freeze.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following best describes the 'Global Stocktake' under the Paris Agreement?",
+      "options": [
+        "A mechanism for trading emission reductions between developed and developing countries",
+        "A fund established to compensate developing countries for loss and damage",
+        "A five-yearly assessment of collective progress towards the long-term goals of the Paris Agreement",
+        "A binding review of each Party's nationally determined contribution by the UNFCCC Secretariat"
+      ],
+      "answer": 2,
+      "explanation": "The Global Stocktake is the five-yearly collective assessment of progress towards the Paris Agreement's long-term goals on mitigation, adaptation and means of implementation. Emission trading is dealt with under Article 6, and the loss-and-damage fund is a separate arrangement, while NDC reviews are not binding determinations by the Secretariat.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Digital Personal Data Protection Act, 2023:\n1. It requires a data fiduciary to obtain the consent of the data principal for processing personal data for a lawful purpose.\n2. It establishes a Data Protection Board of India, whose chairperson is appointed by the Chief Justice of India.\n3. It applies to the processing of digital personal data outside India in certain circumstances.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "answer": 3,
+      "explanation": "The Act is consent-based and also has limited extraterritorial reach, covering processing outside India where it involves offering goods or services to, or profiling of, data principals within India. Statement 2 is the trap: the chairperson and members of the Data Protection Board are appointed by the Central Government, not by the Chief Justice of India.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding tariffs:\n1. Tariffs imposed by the United States on Indian exports would raise the landed cost of Indian goods in the US market.\n2. A depreciation of the rupee against the dollar would tend to offset part of the impact of higher US tariffs on Indian exporters.\n3. Tariffs are classified as non-tariff barriers under the rules of the World Trade Organization.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Tariffs raise the landed cost of imports in the destination market, and rupee depreciation improves an exporter's price competitiveness, partially cushioning the tariff hit. Statement 3 is wrong because tariffs are tariff barriers; non-tariff barriers include quotas, technical standards and sanitary measures.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The Supreme Court has directed banks to release frozen funds to victims of 'digital arrest' scams within 48 hours. Which one of the following best describes a 'digital arrest' scam?",
+      "options": [
+        "A fraud involving the cloning of debit cards at automated teller machines",
+        "A fraud in which loan applications harvest the contact lists of borrowers and shame them into repayment",
+        "A fraud involving the interception of one-time passwords through SIM-swap attacks",
+        "A fraud in which impostors posing as law-enforcement officials keep the victim under virtual surveillance and coerce transfers of money"
+      ],
+      "answer": 3,
+      "explanation": "In a digital arrest scam, fraudsters impersonating police or enforcement officials keep the victim under continuous video surveillance and psychological pressure, coercing transfers of money. The other options describe card cloning, predatory loan-app harassment and SIM-swap OTP fraud, which are distinct cyber-fraud typologies.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding groundwater in India:\n1. 'Over-exploited' blocks are those where the stage of groundwater extraction exceeds 100 per cent.\n2. The Atal Bhujal Yojana is implemented with support from the World Bank.\n3. The Central Ground Water Board is a statutory body established under the Environment (Protection) Act, 1986.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "CGWB classifies assessment units as over-exploited where the stage of groundwater extraction exceeds 100 per cent, and the Atal Bhujal Yojana is a World Bank-aided groundwater management programme. Statement 3 is the trap: the Central Ground Water Board is an attached office of the Ministry of Jal Shakti, not a statutory body under the Environment (Protection) Act, 1986.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following best describes 'front-of-pack labelling'?",
+      "options": [
+        "Labelling packaged food products with their country of origin",
+        "Labelling packaged food products with their maximum retail price",
+        "Labelling packaged food products with their date of manufacture and shelf life",
+        "Displaying simplified nutritional information on the front of packaged food products to help consumers make healthier choices"
+      ],
+      "answer": 3,
+      "explanation": "Front-of-pack labelling places simplified, at-a-glance nutritional information — often warnings on high fat, sugar or salt content — on the front of the pack to guide consumer choice. The Supreme Court's recent direction on separate pictorial warnings for such packaged foods is an intervention in this policy space, regulated by FSSAI under the Food Safety and Standards Act, 2006.",
+      "topic": "Society & Social Justice"
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:44:35.751Z",
+  "title": "Weathering and Mass Wasting: The Slow Demolition",
+  "subtitle": "Nothing dramatic happens for a thousand years, and then the whole hillside arrives in the valley at once.",
+  "readMinutes": 18,
+  "hook": "Look at any old granite pillar in a temple that has stood for a thousand years. Its corners are rounded, its surface pitted, its carvings softened into soap. Nothing has struck it. No river has carried it anywhere. It has simply been standing there while rain and sun have been eating it, grain by grain. Weathering is the crime with no fingerprints — and mass wasting is what happens when the evidence finally comes down the hill.",
+  "sections": [
+    {
+      "heading": "Weathering Is Not Erosion — and That Difference Is the Whole Story",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last lesson ended with a dashed arrow on the rock-cycle diagram — uplift and erosion — the line that carries rock from the deep crust up into the reach of the atmosphere. This lesson is about what happens the moment that rock is exposed. Weathering is the disintegration and decomposition of rock in situ — in place — by physical, chemical and biological processes. The words in situ carry the whole definition. The rock is attacked exactly where it stands; nothing is removed. A granite boulder in the Nilgiris that has split into a dozen pieces without moving an inch has been weathered."
+        },
+        {
+          "type": "paragraph",
+          "text": "Erosion is the next step, and it is a different process with a different agent: the removal and transport of weathered material by running water, wind, moving ice or waves. Weathering prepares the cargo; erosion ships it. Imagine a stone bench by the roadside. Weathering is the moss, the hairline cracks, the flakes peeling off the surface. Erosion is the truck that knocks the bench into the drain and carries the rubble away. The distinction is not academic, because the two are controlled by different things — weathering mainly by climate and rock type, erosion mainly by slope, vegetation cover and the agent doing the work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice how the two feed each other. Weathering loosens material and makes erosion possible; erosion strips that loose material away and exposes fresh rock to weathering. Where both run fast, a landscape is demolished quickly — precisely the Himalayan situation. Where both run slow, a landscape survives almost unchanged for millions of years, which is why the Deccan plateau still wears a weathered skin that began forming long ago. And it is the loose product of weathering — not the solid rock — that will become soil in the next lesson."
+        },
+        {
+          "type": "callout",
+          "title": "Three verbs, three meanings",
+          "text": "Weathering: attacked in place. Erosion: removed and carried away. Mass wasting: moved downhill by gravity alone. Examiners love swapping these three.",
+          "tone": "note"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Physical Weathering: Breaking a Rock Without Changing It",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Physical weathering — also called mechanical weathering — breaks rock into smaller pieces while every mineral keeps its identity. Crush a granite and you still have quartz, feldspar and mica, only smaller; a torn newspaper is still the same newspaper. Four mechanisms matter, and each is really a story about something getting into a crack and forcing it wider."
+        },
+        {
+          "type": "paragraph",
+          "text": "Frost wedging is the most familiar. Water seeps into joints and bedding planes, freezes, and expands by roughly nine per cent as it turns to ice. The expansion prises the crack open; the ice melts; more water enters; it freezes again. Repeated freeze–thaw cycles are a chisel that never tires, and the angular blocks they produce collect on the slope below as scree or talus. This needs the temperature to cross 0 °C again and again, so it belongs to high mountains and cold regions — the higher Himalaya above the snow line, and the freeze–thaw belt of Ladakh, Lahaul–Spiti, Uttarakhand and Sikkim. It does not work in the Tamil Nadu plains, and that is exactly the point."
+        },
+        {
+          "type": "paragraph",
+          "text": "Salt weathering is the desert's version of the same trick. In arid regions and along coasts, saline water enters the pores of a rock, evaporates, and leaves salt crystals behind. Those crystals grow, and their growth exerts pressure from inside — pressure no cement resists forever. Some salts also absorb water and swell. The rock crumbles into sand and flakes. Look for it in the Thar desert, around the Rann of Kutch, and on coastal monuments; the crumbling stonework of sea-facing forts and temples is often salt at work, helped along by the sea breeze."
+        },
+        {
+          "type": "paragraph",
+          "text": "Exfoliation is the peeling of rock in curved shells, like the layers of an onion, and it has two causes. The first is unloading: when the rock above is eroded away, the rock below is relieved of enormous pressure and expands slightly, so the outer shell splits off parallel to the surface. This is why massive granite so often ends up as rounded domes and tors. The second is thermal stress: in deserts with a wide day–night temperature range, the surface of a rock heats and cools far faster than its interior, because rock conducts heat poorly; the skin expands and contracts against a stubborn core and eventually flakes away. India's finest examples are the granite boulder country of the Karnataka plateau, the balanced boulders of Hampi, and the great balancing rocks at Mamallapuram."
+        },
+        {
+          "type": "figure",
+          "figureId": "weathering-processes"
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "heading": "Chemical Weathering: Breaking a Rock by Changing It",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chemical weathering is more radical: it changes the minerals themselves. The rock does not merely get smaller, it becomes something else, and part of it leaves in solution. The agent is water — but not pure water. Rainwater dissolves carbon dioxide from the air and, far more importantly, from the soil, where decaying vegetation and root respiration keep carbon dioxide levels high; it also picks up organic acids from humus and lichens. What reaches the rock is therefore a weak acid, and weak acid, given time, is a formidable tool."
+        },
+        {
+          "type": "paragraph",
+          "text": "Solution is the simplest case: some minerals simply dissolve. Rock salt and gypsum are soluble enough to disappear in percolating water, which is why thick salt and gypsum beds are rare at the surface. Carbonation is the same idea applied to limestone. Carbon dioxide plus water makes weak carbonic acid; carbonic acid attacks calcium carbonate and converts it into calcium bicarbonate, which is soluble and is carried away. Hollow out enough limestone this way and you get caves, sinkholes and a full karst landscape. India's limestone country shows it well — the Borra and Belum caves in Andhra Pradesh, the caverns of the Vindhyan and Cuddapah belts, and the long cave systems of Meghalaya such as Mawsmai and Krem Liat Prah. Where that bicarbonate-rich water later loses its carbon dioxide inside a cave, the reaction reverses and deposits calcite: stalactites from the ceiling, stalagmites from the floor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oxidation is rusting. Oxygen dissolved in water attacks iron-bearing minerals — the ferromagnesian silicates such as olivine, pyroxene and biotite from the last lesson — and converts ferrous iron into ferric oxides and hydroxides. The mineral is destroyed and a soft red or yellow residue is left in its place. This is where the red and yellow soils of Tamil Nadu, Karnataka, Andhra Pradesh and Odisha come from, and it is why a freshly broken Deccan basalt is dark grey while the same basalt after a few monsoons is a warm brown. The colour of Indian soil is, very largely, a record of oxidation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hydrolysis is the heavyweight, and in hot, wet India it matters most. Silicate minerals — especially the feldspars, the framework silicates of the last lesson — react with water. Hydrogen ions attack the mineral's structure and prise apart the silicon–oxygen framework. What remains reorganises into clay minerals, principally kaolinite; what is released — sodium, potassium, calcium, magnesium and silica — goes into solution and is carried away by groundwater. Given enough warmth and water, granite becomes clay. That is why the hot, wet parts of India carry clay-rich weathered mantles tens of metres thick, while the cold desert of Ladakh has barely a skin of debris."
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "heading": "Biological Weathering, and Why Climate Is the Boss",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Biological weathering is not really a third chemistry; it is physical and chemical weathering carried out by living things. Tree roots force their way into joints and thicken, wedging rock apart — a wedge that grows by itself every year, and a standing problem for masonry, road cuttings and canal linings across India. Lichens and mosses colonise bare rock and secrete organic acids that dissolve minerals at the surface, while holding a film of moisture against the stone. Burrowing animals mix and loosen the regolith: earthworms, rodents and, in India, termites by the million, whose mounds are built from fine material carried up from below. Then there is us — quarrying, blasting, ploughing, paving, tunnelling: the fastest geological agent the planet has ever had."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the central generalisation of this lesson: climate decides which weathering wins, and two variables do most of the work — temperature and moisture. Where both are high, chemical reactions run fast, water is abundant, vegetation is lush and soil carbon dioxide is plentiful; chemical weathering dominates. Where it is hot but dry, there is little water to react with, so physical processes rule — salt crystallisation, thermal stress, exfoliation — and the weathered layer stays thin and stony. Where it is cold and wet, freeze–thaw shattering is powerful but chemical attack is slow. Where it is cold and dry, everything is slow and a boulder can sit almost untouched for millennia. Climate also works indirectly, through vegetation: more plants mean more organic acids and more soil carbon dioxide, which speeds chemical weathering further."
+        },
+        {
+          "type": "figure",
+          "figureId": "weathering-climate"
+        },
+        {
+          "type": "paragraph",
+          "text": "Treat this as a rule of thumb, not a law. Rock type matters — limestone dissolves readily, quartz-rich sandstone resists almost everything, and a well-jointed rock weathers faster than a massive one because water has somewhere to go. Relief matters, because steep slopes shed their debris and keep exposing fresh rock. Time matters most of all. But if a question asks which process dominates in a given climate, temperature and moisture will take you to the right answer."
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "heading": "Regolith and Saprolite: The Ruined Skin of the Crust",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "All of this produces something. The loose, unconsolidated blanket of broken rock, mineral grains and clay resting on solid bedrock is the regolith — the crust's ruined skin, the debris left behind by the demolition crew. Its thickness varies enormously, and that variation tells you about the balance between weathering and erosion. On a steep Himalayan slope, weathering may be fast but erosion is faster, so the mantle is stripped almost as soon as it forms and stays thin. In the hot, wet, gently sloping parts of the Western Ghats and the Deccan plateau, weathering wins, and the regolith can be tens of metres thick."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inside a thick regolith, geologists distinguish zones. The lowest, least altered zone is the saprolite: rock that has been chemically weathered in place but still keeps the fabric of the original rock. You can dig it with a spade, yet you can still see the ghost of the granite's veins, the direction of its joints, the outlines of its crystals. It is literally rotten rock. Above the saprolite, the material has been so thoroughly broken and mixed that the original structure is gone; add organic matter and biological activity and you have soil, which is where the next lesson begins. Saprolite is the bridge — rock below, soil above."
+        },
+        {
+          "type": "paragraph",
+          "text": "Push chemical weathering and leaching to their extreme and you get laterite. In the monsoon tropics, where a hot wet season alternates with a dry one, heavy rain washes the soluble silica and bases out of the weathered mantle and leaves a residue rich in iron and aluminium oxides. That residue can harden into a brick-red, vesicular crust that formed in situ, right where it lies. Laterite is the signature weathering product of the Western Ghats' coastal plateaus — Kerala, Karnataka, Goa, Maharashtra and Odisha. Cut into blocks while soft, it hardens on exposure, and it has been a building material along the Malabar and Konkan coasts for centuries. Note carefully: laterite is a weathering product and a soil material, not one of the three rock families — an easy Prelims trap."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Mass Wasting: When Gravity Takes Over",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pour dry sand into a heap and watch. The pile rises, its sides steepen, and at a certain angle the grains stop holding and start rolling down. That angle is the angle of repose: the steepest slope at which loose, dry material can stand. For dry, rounded sand it is roughly 30 to 35 degrees. Coarse and angular material holds steeper, and a little moisture holds it steeper still through surface tension — until there is too much water, at which point the whole pile collapses. Behind the picture is a balance of forces. Gravity pulling material downslope is the shear stress; friction between grains, plus any cohesion, is the shear strength. A slope fails when stress exceeds strength. Water is dangerous because it moves both sides of the ledger the wrong way: it adds weight, raising stress, and if it cannot drain it raises pore water pressure, which pushes grains apart and lowers strength."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mass wasting — mass movement — is the downslope movement of rock and regolith under gravity alone, with no transporting medium such as a river, a glacier or the wind. It is the link between weathering and erosion: weathering manufactures the loose material, and mass wasting delivers it downhill, where a river can then pick it up. The only real variable is speed, and speed runs from the invisible to the catastrophic."
+        },
+        {
+          "type": "figure",
+          "figureId": "slope-failure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Creep is the slowest and most widespread. Movement is millimetres to a few centimetres a year — far too slow to see. You see only its evidence. Telegraph poles and fence posts lean downhill. Tree trunks curve at the base, giving the 'pistol-butt' profile. Soil piles up against the uphill side of a wall while the downhill side is undermined. In the hill stations of the Himalaya and the Nilgiris, the cracked boundary walls of old churches and cemeteries are often creep's signature. Its drivers are repeated expansion and contraction: freeze–thaw, the wetting and drying of clay, and the daily heating and cooling of soil. Slump is the next speed up — a rotational slip. A block of regolith, usually thick and clay-rich, slides down a curved, spoon-shaped slip surface and rotates backwards as it goes, so its upper surface tilts into the hill. The result has two signatures: a crescent-shaped scar, the head scarp, at the top, and a hummocky bulge at the toe. Slumps are common along river banks, road cuttings and the edges of laterite plateaus in the Western Ghats."
+        },
+        {
+          "type": "paragraph",
+          "text": "Landslide is the word newspapers use, and technically it means the rapid downslope movement of a large, coherent mass of rock or debris along a slip surface, planar or curved. It is fast — seconds to minutes. Mudflow, or debris flow, is what happens when the moving mass is so saturated with water that it stops behaving like a solid and starts behaving like a thick, boulder-carrying fluid; it can travel kilometres down a valley at speed and is often more destructive than the initial slide, because it arrives with no warning and sweeps the valley floor. Rockfall is the simplest case: on a near-vertical cliff a block detaches and free-falls, bouncing and shattering, and the angular debris piles up at the base as talus or scree. All three are the same physics at different speeds and water contents."
+        },
+        {
+          "type": "paragraph",
+          "text": "What makes a slope that has stood for centuries suddenly fail? Natural triggers first. Intense or prolonged rainfall is the single biggest trigger in India — the monsoon arrives every year and saturates the regolith, which is why the landslide season is the monsoon season. Rapid snowmelt does the same job in the high mountains. Earthquakes shake slopes that were already marginal, and the Himalaya sits in the country's highest seismic zones. Rivers undercut the toe of a slope and remove its support. Then the human triggers, which mostly remove strength or add weight: deforestation, which destroys the root reinforcement holding soil in place; cutting into a slope to make a road; dumping the excavated earth onto the slope below; building on steep ground; leaking irrigation channels and pipes; and quarrying and blasting."
+        },
+        {
+          "type": "paragraph",
+          "text": "Put the natural and human triggers together and you have the Himalaya. Four factors stack up. First, these are young, still-rising mountains: the slopes are steep, and rivers are actively cutting into their bases, leaving them over-steepened. Second, the rock is shattered — the great thrusts, the Main Central Thrust and the Main Boundary Thrust, crush and fracture the rock along their zones, so it has very little strength to begin with. Third, the region is seismically hyperactive, and every significant earthquake loosens slopes over a wide area. Fourth, the monsoon delivers enormous rainfall in a few months, saturating the fractured rock. Add deforestation and the road-building and construction boom of recent decades, and you have one of the most landslide-prone mountain belts on Earth. The Kedarnath disaster of June 2013, the Chamoli rock-and-ice avalanche of February 2021, and the recurring monsoon landslides of Uttarakhand and Himachal Pradesh all sit where these factors meet. The Western Ghats are older rock and far less seismic, so their recipe differs: a steep escarpment, a very heavy monsoon, and a thick, clay-rich lateritic regolith that can hold together for years and then turn to slurry in a single night of intense rain. Add plantations, roads and tourism construction and the risk rises sharply — the Malin landslide of July 2014 in Pune district and the Wayanad landslides of 2024 are the reminders. The long argument over how much of the Ghats should be declared ecologically sensitive is, in substance, an argument about landslide risk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mitigation works on both sides of the ledger. To reduce stress, drain the water away — surface drains, sub-surface drains, careful routing of runoff. To increase strength, add engineering: retaining walls, gabions, soil nailing and rock bolting, benching and terracing. Or, far more cheaply, add vegetation, whose roots bind the soil — deep-rooted grasses such as vetiver, bamboo and local shrubs form the basis of what is called bioengineering, and are often more durable and much cheaper than concrete. Alongside this sit the planning tools: landslide hazard zonation maps, of which the Geological Survey of India and the National Disaster Management Authority have produced a national atlas; land-use regulation and building codes that keep construction off the steepest slopes; rainfall-threshold early-warning systems; and, where risk cannot be reduced, relocation."
+        },
+        {
+          "type": "callout",
+          "title": "Two agencies, one hazard",
+          "text": "The Geological Survey of India maps landslide hazard; the National Disaster Management Authority frames the national strategy. About 0.42 million sq km — roughly 12.6 per cent of India's land area — is officially mapped as landslide-prone, concentrated in the Himalaya, the North-East and the Western Ghats.",
+          "tone": "exam"
+        }
+      ],
+      "refs": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "weathering-processes",
+      "kind": "diagram",
+      "title": "Three ways a rock is attacked",
+      "caption": "Panel 1 is physical, panel 2 is chemical, panel 3 is biological — and all three leave the same thing behind: loose debris that will become regolith. Notice that only panel 2 changes the minerals themselves.",
+      "alt": "Three side-by-side panels showing frost wedging opening a joint with ice, hydrolysis converting feldspar in granite to clay minerals and dissolved ions, and a tree root wedging a crack apart.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 470\" role=\"img\" aria-label=\"Three panels showing frost wedging, hydrolysis and root wedging attacking a rock\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"470\" fill=\"var(--paper-2)\"/><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\">Three ways a rock is attacked</text><rect x=\"20\" y=\"46\" width=\"230\" height=\"356\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"135\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">1 · Frost wedging</text><text x=\"135\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">physical — minerals unchanged</text><rect x=\"45\" y=\"120\" width=\"180\" height=\"220\" fill=\"var(--rule)\" opacity=\"0.35\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M130 120 L142 175 L126 230 L144 285 L136 340\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/><polygon points=\"126,140 148,140 142,196 132,196\" fill=\"var(--accent)\" opacity=\"0.8\"/><polygon points=\"122,168 100,160 100,176\" fill=\"var(--accent)\"/><polygon points=\"152,168 174,160 174,176\" fill=\"var(--accent)\"/><ellipse cx=\"105\" cy=\"104\" rx=\"5\" ry=\"7\" fill=\"var(--muted)\"/><ellipse cx=\"135\" cy=\"98\" rx=\"5\" ry=\"7\" fill=\"var(--muted)\"/><ellipse cx=\"165\" cy=\"104\" rx=\"5\" ry=\"7\" fill=\"var(--muted)\"/><text x=\"135\" y=\"362\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Water freezes in the joint and</text><text x=\"135\" y=\"378\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">expands; repeat and it splits.</text><rect x=\"275\" y=\"46\" width=\"230\" height=\"356\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"390\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">2 · Hydrolysis</text><text x=\"390\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">chemical — minerals transformed</text><rect x=\"300\" y=\"112\" width=\"180\" height=\"150\" fill=\"var(--rule)\" opacity=\"0.35\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><polygon points=\"325,142 345,132 365,142 345,152\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><polygon points=\"395,162 415,152 435,162 415,172\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><polygon points=\"335,196 355,186 375,196 355,206\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><polygon points=\"405,210 425,200 445,210 425,220\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><text x=\"390\" y=\"250\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted)\">granite: feldspar + quartz + mica</text><path d=\"M390 270 L390 300\" stroke=\"var(--accent)\" stroke-width=\"3\"/><polygon points=\"390,310 382,296 398,296\" fill=\"var(--accent)\"/><text x=\"390\" y=\"332\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Feldspar + water &#8594;</text><text x=\"390\" y=\"348\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">clay minerals (kaolinite)</text><text x=\"390\" y=\"364\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">+ Na, K, Ca, silica carried away</text><rect x=\"530\" y=\"46\" width=\"250\" height=\"356\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"655\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">3 · Root wedging</text><text x=\"655\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">biological — done by living things</text><rect x=\"560\" y=\"170\" width=\"190\" height=\"170\" fill=\"var(--rule)\" opacity=\"0.35\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M655 170 L645 220 L662 270 L650 340\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/><path d=\"M655 118 C 652 140, 648 155, 645 178 C 640 205, 652 215, 650 240\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M648 190 C 636 196, 628 206, 622 216\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M652 226 C 664 232, 672 240, 678 250\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"620,232 600,224 602,240\" fill=\"var(--accent)\"/><polygon points=\"682,266 700,258 700,274\" fill=\"var(--accent)\"/><text x=\"655\" y=\"362\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">A root is a wedge that keeps growing,</text><text x=\"655\" y=\"378\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">plus organic acids from moss and lichen.</text><text x=\"400\" y=\"436\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">In every case the loose debris left behind is regolith. Schematic; not to scale.</text></svg>"
+    },
+    {
+      "id": "weathering-climate",
+      "kind": "chart",
+      "title": "Which weathering wins? Climate decides",
+      "caption": "Read the grid as a rule of thumb: move right for heat, up for moisture. Hot and wet gives you chemistry and deep clay; hot and dry gives you physics and thin stone. Find your own region on it.",
+      "alt": "A two-by-two grid of temperature against moisture showing chemical weathering dominating in hot wet climates and physical weathering dominating in hot dry and cold climates.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 440\" role=\"img\" aria-label=\"A two by two grid of temperature against moisture showing which weathering process dominates in each climate\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"440\" fill=\"var(--paper-2)\"/><text x=\"400\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\">Which weathering wins? Climate decides.</text><rect x=\"140\" y=\"70\" width=\"280\" height=\"140\" fill=\"var(--rule)\" opacity=\"0.18\" stroke=\"var(--rule)\"/><rect x=\"420\" y=\"70\" width=\"280\" height=\"140\" fill=\"var(--accent)\" opacity=\"0.14\" stroke=\"var(--rule)\"/><rect x=\"140\" y=\"210\" width=\"280\" height=\"140\" fill=\"var(--rule)\" opacity=\"0.08\" stroke=\"var(--rule)\"/><rect x=\"420\" y=\"210\" width=\"280\" height=\"140\" fill=\"var(--rule)\" opacity=\"0.22\" stroke=\"var(--rule)\"/><text x=\"155\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--ink)\">COLD + WET</text><text x=\"155\" y=\"122\" font-size=\"10.5\" fill=\"var(--ink)\">Frost shattering is powerful,</text><text x=\"155\" y=\"140\" font-size=\"10.5\" fill=\"var(--ink)\">chemical attack is slow.</text><text x=\"155\" y=\"158\" font-size=\"10.5\" fill=\"var(--ink)\">Angular scree and block fields.</text><text x=\"155\" y=\"176\" font-size=\"10.5\" fill=\"var(--muted)\">Higher Himalaya, temperate mountains.</text><text x=\"435\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--ink)\">HOT + WET</text><text x=\"435\" y=\"122\" font-size=\"10.5\" fill=\"var(--ink)\">Chemical weathering dominates:</text><text x=\"435\" y=\"140\" font-size=\"10.5\" fill=\"var(--ink)\">hydrolysis and solution.</text><text x=\"435\" y=\"158\" font-size=\"10.5\" fill=\"var(--ink)\">Deep clay-rich regolith; laterite.</text><text x=\"435\" y=\"176\" font-size=\"10.5\" fill=\"var(--muted)\">Western Ghats, Kerala, North-East.</text><text x=\"155\" y=\"238\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--ink)\">COLD + DRY</text><text x=\"155\" y=\"262\" font-size=\"10.5\" fill=\"var(--ink)\">Slowest of all. Frost shattering</text><text x=\"155\" y=\"280\" font-size=\"10.5\" fill=\"var(--ink)\">only where meltwater is present.</text><text x=\"155\" y=\"298\" font-size=\"10.5\" fill=\"var(--muted)\">Ladakh, polar deserts.</text><text x=\"435\" y=\"238\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--ink)\">HOT + DRY</text><text x=\"435\" y=\"262\" font-size=\"10.5\" fill=\"var(--ink)\">Physical weathering dominates:</text><text x=\"435\" y=\"280\" font-size=\"10.5\" fill=\"var(--ink)\">salt crystallisation, thermal stress,</text><text x=\"435\" y=\"298\" font-size=\"10.5\" fill=\"var(--ink)\">exfoliation. Thin, stony regolith.</text><text x=\"435\" y=\"316\" font-size=\"10.5\" fill=\"var(--muted)\">Thar, Rann of Kutch, coastal salt pans.</text><text x=\"420\" y=\"382\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--ink)\">Mean annual temperature &#8594;</text><text x=\"110\" y=\"210\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--ink)\" transform=\"rotate(-90 110 210)\">Moisture availability &#8594;</text><text x=\"400\" y=\"418\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">A rule of thumb: rock type, structure, relief and time also matter. Not to scale.</text></svg>"
+    },
+    {
+      "id": "slope-failure",
+      "kind": "diagram",
+      "title": "The four speeds of falling down",
+      "caption": "Same physics, different speeds. Creep you never see; slump leaves a scar; a landslide arrives in seconds; a mudflow keeps going for kilometres. The inset is the idea that holds them all together — the angle of repose.",
+      "alt": "Four panels comparing creep, slump, landslide and rockfall, with an inset showing a sand pile, its angle of repose and the balance between shear stress and shear strength.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\" role=\"img\" aria-label=\"Four panels comparing creep, slump, landslide and rockfall, with an inset explaining the angle of repose\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"520\" fill=\"var(--paper-2)\"/><text x=\"400\" y=\"26\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\">The four speeds of falling down</text><rect x=\"20\" y=\"42\" width=\"180\" height=\"290\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"110\" y=\"66\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--ink)\">Creep</text><text x=\"110\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">millimetres per year</text><polygon points=\"32,168 188,214 188,236 32,236\" fill=\"var(--rule)\" opacity=\"0.5\"/><line x1=\"32\" y1=\"168\" x2=\"188\" y2=\"214\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"132\" x2=\"109\" y2=\"194\" stroke=\"var(--ink)\" stroke-width=\"3\"/><line x1=\"100\" y1=\"132\" x2=\"100\" y2=\"190\" stroke=\"var(--muted)\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M140 150 Q152 175 146 200\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"146,208 139,196 153,196\" fill=\"var(--accent)\"/><text x=\"110\" y=\"262\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Tilted poles, curved trunks,</text><text x=\"110\" y=\"278\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">soil piled against walls.</text><text x=\"110\" y=\"300\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Evidence, not movement.</text><rect x=\"220\" y=\"42\" width=\"180\" height=\"290\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"310\" y=\"66\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--ink)\">Slump</text><text x=\"310\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">rotational slip</text><polygon points=\"232,150 388,222 388,240 232,240\" fill=\"var(--rule)\" opacity=\"0.5\"/><line x1=\"232\" y1=\"150\" x2=\"388\" y2=\"222\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M262 158 Q300 222 352 218\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><polygon points=\"262,158 306,168 352,218 300,206\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"262\" y1=\"140\" x2=\"262\" y2=\"158\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"310\" y=\"262\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Curved slip plane; the block</text><text x=\"310\" y=\"278\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">tilts backwards as it moves.</text><text x=\"310\" y=\"300\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Head scarp above, toe below.</text><rect x=\"420\" y=\"42\" width=\"180\" height=\"290\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"510\" y=\"66\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--ink)\">Landslide</text><text x=\"510\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">rapid, coherent mass</text><polygon points=\"432,132 588,208 588,240 432,240\" fill=\"var(--rule)\" opacity=\"0.5\"/><line x1=\"432\" y1=\"132\" x2=\"588\" y2=\"208\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"466\" y1=\"150\" x2=\"556\" y2=\"206\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><polygon points=\"466,150 536,140 570,206 500,196\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M470 165 L516 190\" stroke=\"var(--accent)\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polygon points=\"528,194 512,190 520,182\" fill=\"var(--accent)\"/><text x=\"510\" y=\"262\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Slides on a planar or</text><text x=\"510\" y=\"278\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">curved slip plane.</text><text x=\"510\" y=\"300\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Seconds to minutes.</text><rect x=\"620\" y=\"42\" width=\"180\" height=\"290\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"710\" y=\"66\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--ink)\">Rockfall</text><text x=\"710\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted)\">free fall from a cliff</text><rect x=\"632\" y=\"100\" width=\"52\" height=\"140\" fill=\"var(--rule)\" opacity=\"0.6\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"684\" y1=\"100\" x2=\"684\" y2=\"240\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"690\" y=\"128\" width=\"16\" height=\"14\" fill=\"var(--rule)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><rect x=\"668\" y=\"128\" width=\"16\" height=\"14\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"716\" cy=\"166\" r=\"7\" fill=\"var(--ink)\" opacity=\"0.7\"/><circle cx=\"742\" cy=\"186\" r=\"9\" fill=\"var(--ink)\" opacity=\"0.7\"/><circle cx=\"764\" cy=\"160\" r=\"6\" fill=\"var(--ink)\" opacity=\"0.7\"/><polygon points=\"684,240 734,206 786,240\" fill=\"var(--rule)\" opacity=\"0.7\" stroke=\"var(--ink)\" stroke-width=\"1\"/><line x1=\"632\" y1=\"240\" x2=\"788\" y2=\"240\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><text x=\"710\" y=\"262\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Blocks fall free; angular</text><text x=\"710\" y=\"278\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">debris piles up as talus.</text><text x=\"710\" y=\"300\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ink)\">Common on steep faces.</text><rect x=\"20\" y=\"352\" width=\"760\" height=\"150\" rx=\"10\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"40\" y=\"378\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--ink)\">The angle of repose — why a slope has a limit</text><polygon points=\"70,470 270,470 170,400\" fill=\"var(--rule)\" opacity=\"0.5\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"400\" x2=\"300\" y2=\"490\" stroke=\"var(--muted)\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"270\" y1=\"470\" x2=\"330\" y2=\"470\" stroke=\"var(--muted)\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><path d=\"M230 470 A 40 40 0 0 0 237.2 447.1\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"243\" y=\"462\" font-size=\"12\" font-style=\"italic\" fill=\"var(--accent)\">&#952;</text><text x=\"360\" y=\"396\" font-size=\"10.5\" fill=\"var(--ink)\">Gravity pulling down = shear stress.</text><text x=\"360\" y=\"416\" font-size=\"10.5\" fill=\"var(--ink)\">Friction + cohesion = shear strength.</text><text x=\"360\" y=\"436\" font-size=\"10.5\" fill=\"var(--ink)\">A slope fails when stress beats strength.</text><text x=\"360\" y=\"456\" font-size=\"10.5\" fill=\"var(--ink)\">Water adds weight AND raises pore pressure,</text><text x=\"360\" y=\"476\" font-size=\"10.5\" fill=\"var(--ink)\">so it lowers strength. Dry rounded sand holds</text><text x=\"360\" y=\"494\" font-size=\"10.5\" fill=\"var(--ink)\">about 30&#8211;35&#176;; coarse angular material steeper.</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The boulder that will not be moved",
+    "body": "On the Coromandel coast at Mamallapuram stands a granite boulder roughly six metres high and, by common estimate, some 250 tonnes, perched on a smooth slope of bare rock at an angle that looks impossible. It is a natural product of exfoliation and unloading — a leftover of the same granite the Pallavas carved into the nearby cave temples — and it survives because friction between the boulder and the slope is just enough to beat gravity. Legend has it that a British Governor of Madras once judged it dangerous and ordered it removed; teams with ropes and elephants reportedly tried and failed. Whatever the truth of that story, the physics is the point. The boulder is not held up by anything. It is held back."
+  },
+  "exam": {
+    "prelims": [
+      "Weathering is in situ; erosion involves transport. If the stem describes material being broken up but not moved, it is weathering; if an agent carries it away, it is erosion.",
+      "Climate is the master control: chemical weathering (hydrolysis, solution, carbonation) dominates hot and wet climates; physical weathering (frost, salt, thermal, exfoliation) dominates cold-dry and hot-dry climates.",
+      "Identify the process by its product — carbonation gives caves, stalactites and karst (Borra, Belum, Meghalaya caves); oxidation gives red and yellow soils; hydrolysis gives clay; frost wedging gives angular scree and talus.",
+      "Match the mass-wasting type to the description: creep (slow, tilted poles, curved trunks), slump (rotational, curved slip plane, head scarp), landslide (rapid coherent mass), mudflow or debris flow (saturated, flows like a fluid), rockfall (free fall from a cliff, talus at the base).",
+      "Landslide-prone India: the Himalaya (young steep slopes, shattered rock along the MCT and MBT, high seismicity, violent monsoon), the North-East, and the Western Ghats (steep escarpment, heavy rain, thick lateritic regolith). About 0.42 million sq km — roughly 12.6 per cent of India's land area — is officially mapped as prone."
+    ],
+    "mains": [
+      "'Weathering is a climate-dependent process, but rock type and structure decide how it proceeds.' Discuss with reference to laterite formation in Peninsular India and frost shattering in the Himalaya.",
+      "Distinguish between weathering and mass wasting. Examine why the Himalayan region is far more landslide-prone than the Western Ghats, and evaluate the engineering, biological and planning measures available for mitigation."
+    ],
+    "keyTerms": [
+      {
+        "term": "Weathering",
+        "meaning": "The in-situ disintegration and decomposition of rock by physical, chemical and biological processes; nothing is transported."
+      },
+      {
+        "term": "Erosion",
+        "meaning": "The removal and transport of weathered material by an agent such as running water, wind, moving ice or waves."
+      },
+      {
+        "term": "Regolith",
+        "meaning": "The loose, unconsolidated blanket of broken rock, mineral grains and clay resting on solid bedrock."
+      },
+      {
+        "term": "Saprolite",
+        "meaning": "Chemically weathered rock that has remained in place and still retains the fabric of the original rock — literally 'rotten rock'."
+      },
+      {
+        "term": "Exfoliation",
+        "meaning": "The peeling of rock in curved shells, caused by pressure release (unloading) or thermal stress; produces domes and tors."
+      },
+      {
+        "term": "Hydrolysis",
+        "meaning": "The reaction of silicate minerals, especially feldspars, with water to form clay minerals and soluble ions; dominant in hot, wet climates."
+      },
+      {
+        "term": "Angle of repose",
+        "meaning": "The steepest angle at which loose, dry material can stand without failing — roughly 30–35 degrees for dry rounded sand."
+      },
+      {
+        "term": "Mass wasting",
+        "meaning": "The downslope movement of rock and regolith under gravity alone, with no transporting medium such as a river or glacier."
+      }
+    ]
+  },
+  "recap": [
+    "Weathering is breakdown in place; erosion removes and transports; mass wasting moves material downhill under gravity alone. Keep the three verbs separate.",
+    "Physical weathering breaks rock without changing its minerals — frost wedging in cold mountains, salt weathering in deserts and on coasts, exfoliation and thermal stress in hot dry uplands.",
+    "Chemical weathering changes the minerals — solution and carbonation on limestone, oxidation producing red soils, hydrolysis turning feldspar into clay in hot, wet India.",
+    "Climate is the master control: hot and wet gives chemical dominance and a deep, lateritic regolith; cold-dry and hot-dry give physical dominance and a thin, stony mantle.",
+    "The product of all this is the regolith, with saprolite at its base. Laterite is its extreme, leached form — a weathering product and a soil material, not a rock family.",
+    "Slopes fail when shear stress exceeds shear strength, and the angle of repose is the visible limit. The Himalaya stacks steep young slopes, shattered rock, seismicity and a violent monsoon; the Western Ghats stacks a steep escarpment, heavy rain and a thick lateritic regolith."
+  ],
+  "nextUp": "Soil: The Thin Skin That Sustains Civilisations. Everything in this lesson has been raw material — the regolith, the saprolite, the clay made by hydrolysis, the iron oxides made by oxidation. Next we add the missing ingredients: organic matter, living organisms, and time. We will take up the five soil-forming factors, the soil profile and its horizons, texture and structure, humus, the twin processes of leaching and calcification, soil erosion and conservation, the soil legacy of the Green Revolution, and a first map of India's major soil types. The thin skin is where geology hands over to biology — and to agriculture.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy301.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "Rock cycle",
+      "href": "https://en.wikipedia.org/wiki/Rock_cycle",
+      "kind": "wiki"
+    },
+    {
+      "label": "Weathering",
+      "href": "https://en.wikipedia.org/wiki/Weathering",
+      "kind": "wiki"
+    },
+    {
+      "label": "Soil",
+      "href": "https://en.wikipedia.org/wiki/Soil",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-rocks-weathering",
+    "unitTitle": "Stone, Rain and Time: The Making of the Land",
+    "lessonId": "geo-rocks-2",
+    "lessonNumber": 2,
+    "lessonCount": 3,
+    "seriesLessonNumber": 11,
+    "syllabusNode": "Geography — Minerals, rocks, weathering, mass wasting and soil formation"
+  },
+  "handoff": {
+    "covered": [
+      "Weathering Is Not Erosion — and That Difference Is the Whole Story",
+      "Physical Weathering: Breaking a Rock Without Changing It",
+      "Chemical Weathering: Breaking a Rock by Changing It",
+      "Biological Weathering, and Why Climate Is the Boss",
+      "Regolith and Saprolite: The Ruined Skin of the Crust",
+      "Mass Wasting: When Gravity Takes Over"
+    ],
+    "next": "Soil: The Thin Skin That Sustains Civilisations — soil-forming factors (parent rock, climate, organisms, relief, time); soil profile and horizons; texture and structure; humus; leaching and calcification; soil erosion and conservation; soil degradation; the Green Revolution's soil legacy; and a preview of India's soil types.",
+    "notes": "The 'igneous-textures' dashed uplift-and-erosion arrow from Lesson 10 was paid off in the first paragraph of Section 1 — the handoff worked and is worth repeating in future lessons. Three new figures were built and should be reused: 'weathering-processes' (three-panel frost wedging / hydrolysis / root wedging — the master figure for any weathering-process question), 'weathering-climate' (the temperature-moisture grid — reuse it for the soil lesson, because climate is also the dominant soil-forming factor), and 'slope-failure' (four-panel mass-wasting comparison with an angle-of-repose inset — reuse for any landslide hazard or slope-stability question). Callbacks paid: ferromagnesian minerals to oxidation, framework silicates to hydrolysis, fresh versus weathered Deccan basalt. The next teacher should open by taking the regolith and saprolite from Section 5 as the parent material of soil, and should note that the 'weathering-climate' grid can be recycled almost unchanged as the climate factor in soil formation. Deliberately NOT done: solifluction and periglacial processes beyond a passing mention, the named Peltier morphogenetic classification, quantitative slope-stability mechanics (safety factor, infinite-slope models), landslide policy detail beyond the one-line NDMA/GSI mention and the 0.42 million sq km figure, and any treatment of soil. The Lehmann-to-Tharp women-in-science thread remains unpaid and still belongs in a revision piece or the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and belongs to atmospheric circulation."
+  }
+}

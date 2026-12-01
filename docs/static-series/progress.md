@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 10 / 347 lessons complete.
-**Next up:** Weathering and Mass Wasting: The Slow Demolition (`geo-rocks-2`) — Geography, lesson 2 of 3.
+**Progress:** 11 / 347 lessons complete.
+**Next up:** Soil: The Thin Skin That Sustains Civilisations (`geo-rocks-3`) — Geography, lesson 3 of 3.
 
 ## Subjects
 
-- **Geography** — 10/60 lessons (15 units)
+- **Geography** — 11/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -41,13 +41,13 @@ _Geography — Plate tectonics, earthquakes, volcanoes and mountain building_
 - [x] Volcanoes: Mountains That Breathe (`geo-tectonics-3`) — 2026-11-28
 - [x] Mountain Building and the Rock Cycle (`geo-tectonics-4`) — 2026-11-29
 
-### Stone, Rain and Time: The Making of the Land — 1/3 · in progress
+### Stone, Rain and Time: The Making of the Land — 2/3 · in progress
 
 _Geography — Minerals, rocks, weathering, mass wasting and soil formation_
 
 - [x] Minerals and Rocks: The Crust's Alphabet (`geo-rocks-1`) — 2026-11-30
-- [ ] Weathering and Mass Wasting: The Slow Demolition (`geo-rocks-2`) — **next**
-- [ ] Soil: The Thin Skin That Sustains Civilisations (`geo-rocks-3`)
+- [x] Weathering and Mass Wasting: The Slow Demolition (`geo-rocks-2`) — 2026-12-01
+- [ ] Soil: The Thin Skin That Sustains Civilisations (`geo-rocks-3`) — **next**
 
 ### Landforms: The Signature of Water, Ice, Wind and Sea — 0/5 · not started
 
