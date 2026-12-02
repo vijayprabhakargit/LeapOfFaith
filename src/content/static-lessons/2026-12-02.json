@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T03:18:02.291Z",
+  "title": "Soil: The Thin Skin That Sustains Civilisations",
+  "subtitle": "Five factors, five horizons, and one resource we cannot manufacture.",
+  "readMinutes": 15,
+  "hook": "Pick up a handful of soil from a paddy field in Thanjavur and another from a rocky slope in the Aravallis. One is dark, crumbly and smells faintly of rain; the other is gritty, pale and lifeless. Both began as broken rock. Between that rubble and the field in your hand lie five factors, a handful of horizons, and a few thousand years of quiet chemistry. This lesson is about that journey — and about why the thin skin it produces is the most fragile thing we depend on.",
+  "sections": [
+    {
+      "heading": "From Regolith to Soil: The Five Factors",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last lesson we left the crust in ruins — regolith on top, saprolite below, a skin of broken and chemically altered rock. That rubble is not soil. It is the parent material of soil, and it is only the beginning. Soil is what you get when you add life, water, air and time to that rubble. A good agricultural soil is roughly 45 per cent mineral matter, about 5 per cent organic matter, and roughly 25 per cent each of water and air filling the pore spaces. Notice what that means: half of a healthy soil is not solid at all. It is the empty space — the plumbing — that makes the difference between a soil and a heap of dust."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pedologists have long agreed on five factors that together decide what kind of soil forms in a place: parent rock, climate, organisms, relief and time. The American scientist Hans Jenny gave them the famous shorthand CLORPT in 1941, and the shorthand is worth remembering because it doubles as a checklist. Two of these factors are passive — parent rock and relief — in the sense that they supply the material and set the stage. Two are active — climate and organisms — because they do the actual work of transformation. Time is the neutral referee: it decides how far the process has been allowed to run."
+        },
+        {
+          "type": "paragraph",
+          "text": "Start with the parent rock, because it is the easiest to see. The black cotton soils of Maharashtra and Madhya Pradesh — regur — inherit their heavy clay, their iron and their remarkable capacity to hold moisture from the Deccan basalt beneath them. The red soils of Tamil Nadu and Karnataka get their colour from iron oxides in the granites and gneisses of the peninsula. The alluvium of the Indo-Gangetic plain is a gift from the Himalayas, ground fine and carried down by rivers. Change the rock and you change the soil's texture, its mineral menu, its colour and often its acidity. But parent rock only sets the starting point; it does not have the last word."
+        },
+        {
+          "type": "paragraph",
+          "text": "Climate has the last word. Temperature decides how fast dead leaves and roots are broken down by microbes; rainfall decides how much water percolates down through the soil and what it carries away. Put those two together and you can predict, roughly, what kind of soil a region will have."
+        },
+        {
+          "type": "figure",
+          "figureId": "soil-climate"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the hot, wet tropics, decay is fast and leaching is fierce — thin humus, soils rich in iron and aluminium. In the cold, wet north, decay is slow but leaching is still strong — acidic, organic-rich podzols. In hot, dry country, water evaporates faster than it drains, and lime and salts accumulate instead of washing away. This is the same temperature–moisture grid we used for weathering. It works here too, because soil formation is weathering with a memory."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "The Soil Profile: Reading a Vertical Map",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dig a pit a metre deep in an old, undisturbed field and look at the wall. You will not see uniform dirt. You will see bands, roughly horizontal, stacked like the layers of a cake. These are the soil horizons, and the whole stack is the soil profile. From the top: the O horizon is the litter layer — fresh and partly decayed leaves, twigs and animal remains sitting on the surface. The A horizon is the topsoil, a mixture of mineral grains and humus, dark, crumbly, and the place where most roots and most soil life live. The B horizon is the subsoil, where material washed down from above accumulates. The C horizon is weathered parent material — recognisably rock, but broken. Below that, the R horizon: hard, unweathered bedrock."
+        },
+        {
+          "type": "paragraph",
+          "text": "The two processes that build this stack have names. Eluviation is the washing out of fine material — clay, iron oxides, organic matter — from the upper horizons. Illuviation is its deposition lower down, usually in the B horizon. The A and B horizons together are called the solum, the true soil. This is why soil is not merely a surface phenomenon: the B horizon is where much of the soil's clay and stored nutrients end up, and it is exactly the layer that a deep plough or a construction excavator destroys."
+        },
+        {
+          "type": "paragraph",
+          "text": "Not every soil has all five horizons, and the differences are informative. A young alluvial soil on a floodplain may show only a thin A over a C — it has had no time to develop a B. A mature laterite of the Kerala or Karnataka coast may be many metres deep, with a hard, iron-cemented crust. A soil on a steep Himalayan slope may be barely a few centimetres thick, because gravity removes it as fast as weathering makes it."
+        },
+        {
+          "type": "figure",
+          "figureId": "soil-profile"
+        },
+        {
+          "type": "paragraph",
+          "text": "Read a profile and you can read the history of the site: its age, its climate, and how much of it has been lost."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Texture, Structure and Humus",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soil texture is simply the proportion of three mineral particle sizes: sand (coarsest), silt (medium) and clay (finest). A soil roughly balanced among the three is a loam, and loam is the gold standard for farming — it drains well but holds moisture, and roots push through it easily. You can feel texture with your hands: moisten a little soil and rub it between your fingers. Sand feels gritty, silt feels like flour, clay feels sticky and can be rolled into a ribbon. Texture is inherited largely from the parent rock and is very hard to change. You cannot make a sandy soil clayey by wishing it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Structure is different, and it is something you can damage. Soil particles do not sit loose; they clump into aggregates called peds. A good topsoil has small, rounded, granular peds, like breadcrumbs, with pores between them. Subsoils often have blocky or prismatic peds. Compacted or waterlogged soils develop platy structure — flat, tight plates that shed water instead of absorbing it. Structure is the soil's plumbing: it controls how fast rain soaks in, how much air reaches the roots, and how easily a seedling emerges. Heavy machinery, continuous grazing and repeated flooding all break it down."
+        },
+        {
+          "type": "paragraph",
+          "text": "Humus is the dark, spongy, fully decomposed organic matter left after microbes have finished with plant and animal residues. It is not the same as the leaf litter on the surface; it is what remains after the litter has been consumed. Humus is a colloid — a mass of tiny particles with enormous surface area — and that surface area is its superpower. It holds water like a sponge, it holds plant nutrients such as calcium, potassium and magnesium on its charged surfaces and releases them slowly, and it glues mineral particles into stable aggregates. A soil with 2–3 per cent organic matter behaves completely differently from one with 0.3 per cent. That difference is the difference between a soil that survives a drought and one that does not."
+        },
+        {
+          "type": "paragraph",
+          "text": "Which brings us to a puzzle examiners love. Why do the dense tropical forests of the Western Ghats and the Northeast sit on soils with thin humus and poor fertility? The answer is speed. Warmth and moisture keep microbial decomposition running at full tilt, so litter is consumed almost as fast as it falls — there is no time for a thick humus layer to accumulate. The nutrients released are taken up immediately by the trees, so they are stored in the living biomass, not in the soil. And the heavy monsoon then leaches away whatever is left. The forest is not fertile because the soil is rich; the soil is poor because the forest is efficient. Clear the forest and the cycle collapses within a few seasons — which is precisely what makes shifting cultivation so damaging when fallow periods are shortened."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Leaching and Calcification: Two Directions of Chemistry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Water moves through soil in two directions, and the direction decides the soil's chemistry. Where rainfall exceeds evaporation, water percolates downward and carries soluble material with it. This is leaching. Where evaporation exceeds rainfall, water moves upward by capillary action, drawn to the surface to evaporate, and it brings dissolved salts with it. This is the process behind calcification and, in its more extreme form, salinisation. Humid India leaches; semi-arid India accumulates. That single sentence explains a great deal of the soil map."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under heavy leaching, the soluble bases — calcium, magnesium, potassium, sodium — are washed out of the upper horizons and the soil turns acidic. What stays behind are the least soluble residues: oxides of iron and aluminium. In the hot, wet tropics with a pronounced dry season, this produces laterite — a hard, brick-red material, poor in nitrogen and organic matter but rich in iron and aluminium. The name comes from the Latin later, meaning brick, and that is exactly what people do with it: laterite blocks are cut and used as building stone across Kerala, coastal Karnataka and Goa. Laterite soils also occur in Odisha, parts of the Northeast and on the hill slopes of the Deccan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now reverse the climate. In the semi-arid Deccan and the drier parts of the Indo-Gangetic plain, evaporation wins. Calcium carbonate, dissolved from the rock above, is drawn upward and precipitated in the B horizon as hard nodules — kankar. Farmers know kankar well; it clogs ploughs and impedes drainage. Soils of this kind, with accumulated lime, are sometimes called pedocals. Push the same process further with irrigation and you get salinisation: canal water raises the water table, capillary action lifts salts to the surface, and a white crust appears on the field. Parts of Punjab, Haryana and the Indira Gandhi Canal command in Rajasthan have faced exactly this. The remedy is drainage — and, in alkaline soils, the application of gypsum."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Soil Erosion, Degradation and Conservation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Erosion is the removal of soil by an agent — water, wind or ice — and it begins the moment a raindrop hits bare ground. The impact splashes particles loose (splash erosion); a thin film of water then carries them downhill (sheet erosion); the film concentrates into small channels (rill erosion); and the channels deepen into gullies. Gully erosion is the most dramatic and the hardest to reverse. The ravines of the Chambal valley, cut into soft alluvium over centuries, are the classic Indian example — a landscape of knife-edge ridges and deep, branching gullies where farmland once stood. In the Thar and parts of the Deccan, wind does the same job, stripping the fine fraction and leaving a stony surface."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does it matter so much? Because soil is, on any human timescale, a non-renewable resource. It forms over centuries to millennia and can be lost in a single monsoon. The topsoil that erodes is precisely the layer holding the humus, the nutrients and the seedbed. Lose it and yields fall — first slowly, then sharply. Off-site, the damage is just as real: the same sediment silts up reservoirs, reducing the storage capacity of dams, and chokes river channels, worsening floods. Soil erosion is therefore not just a farm problem; it is a food-security problem, a water-storage problem and a flood problem at once."
+        },
+        {
+          "type": "quote",
+          "text": "A nation that destroys its soils destroys itself.",
+          "attribution": "Attributed to Franklin D. Roosevelt, 1937"
+        },
+        {
+          "type": "paragraph",
+          "text": "The good news is that erosion is largely a matter of slope, cover and speed — and all three can be managed. Keep the ground covered, slow the water down, and give it somewhere to go. On gentle slopes, contour ploughing runs furrows across the slope rather than up and down it, so each furrow traps water. On steeper slopes, terracing cuts the slope into a staircase of level fields, each catching what the one above loses. Contour bunding and graded bunds do the same job with earth ridges. Gullies are plugged with check dams and brushwood structures. On the plains, strip cropping, shelter belts of trees, mulching, crop rotation and zero tillage protect the surface."
+        },
+        {
+          "type": "figure",
+          "figureId": "terrace-contour"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most effective approach, though, is not a single technique but a whole-watershed approach: treat the ridge, the slope and the valley floor together, and involve the people who live there. India's watershed development programmes, and the many successful village-level experiments in the Shivaliks, the Aravallis and the Deccan, all rest on the same insight — that soil and water are one resource, and that conservation works only when the people who benefit are the people who do the work."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Green Revolution's Soil Legacy, and a Preview of India's Soils",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Between the mid-1960s and the 1980s, India's Green Revolution transformed food production. High-yielding varieties of wheat and rice, developed with the work of Norman Borlaug and adapted in India under M. S. Swaminathan, were married to assured irrigation, chemical fertilisers and pesticides. India moved from food aid to food surplus. It was one of the great achievements of modern Indian science and policy. But every technology has a ledger, and part of the Green Revolution's cost was paid by the soil."
+        },
+        {
+          "type": "paragraph",
+          "text": "The ledger looks like this. Fertiliser use became heavily skewed towards nitrogen — urea — while phosphorus, potassium and especially micronutrients such as zinc and boron were neglected. Decades of this produced widespread micronutrient deficiency in Indian soils and crops. Continuous intensive cropping with little organic matter returning to the field has pushed soil organic carbon down in many regions, weakening structure and water-holding capacity. In canal commands, over-irrigation has waterlogged and salinised land. Heavy machinery and repeated puddling have compacted subsoils. And the burning of crop residues, besides polluting the air, robs the soil of the very organic matter it needs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Recognition has grown. The Soil Health Card scheme, launched in 2015, gives farmers a periodic report on their soil's nutrient status and advises on balanced fertilisation — an attempt to move from blanket recommendations to soil-specific ones. Zero tillage, crop diversification, green manuring and organic farming are part of the same correction. The lesson is not that the Green Revolution was a mistake; it is that a soil is a living system, and any system that is only ever mined will eventually send a bill."
+        },
+        {
+          "type": "paragraph",
+          "text": "Which brings us to the map. India's soils are conventionally grouped into eight major types: alluvial, black (regur), red and yellow, laterite, forest and mountain, arid (desert), saline and alkaline, and peaty and marshy. Alluvial soils are by far the most extensive, spread across the Indo-Gangetic plain and the coastal deltas. Black soils dominate the Deccan lava country. Red and yellow soils cover much of the peninsular interior. We will take each of these up properly in a later lesson, with their distribution, crops and problems. For now, hold on to the logic: rock, climate, life, slope and time — and then, on top of all of them, the farmer."
+        }
+      ],
+      "refs": [
+        2,
+        5
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "soil-profile",
+      "kind": "diagram",
+      "title": "The soil profile: O, A, B, C and R horizons",
+      "caption": "Notice the two-way traffic. Percolating rainwater carries clay, iron and organic matter downward from the A horizon (eluviation) and deposits them in the B horizon (illuviation). In drier country the traffic reverses: lime rises and precipitates as kankar nodules in the B horizon. The A and B horizons together form the solum — the true soil.",
+      "alt": "Cross-section of a soil profile showing the O, A, B, C and R horizons, with downward leaching arrows through the topsoil and calcium carbonate nodules in the subsoil.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 470\" role=\"img\" aria-label=\"Cross-section of a soil profile showing O, A, B, C and R horizons with leaching arrows and kankar nodules\"><rect width=\"800\" height=\"470\" fill=\"var(--paper-2)\"/><text x=\"40\" y=\"34\" font-family=\"Georgia, serif\" font-size=\"19\" fill=\"var(--ink)\">A soil profile: five horizons, one vertical story</text><text x=\"40\" y=\"56\" font-family=\"Georgia, serif\" font-size=\"13\" fill=\"var(--muted)\">Not to scale. Depths vary from a few centimetres to several metres.</text><line x1=\"60\" y1=\"90\" x2=\"520\" y2=\"90\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"60\" y=\"90\" width=\"460\" height=\"30\" fill=\"#3f3222\"/><rect x=\"60\" y=\"120\" width=\"460\" height=\"80\" fill=\"#6b5233\"/><rect x=\"60\" y=\"200\" width=\"460\" height=\"110\" fill=\"#8f6f47\"/><rect x=\"60\" y=\"310\" width=\"460\" height=\"90\" fill=\"#a89272\"/><rect x=\"60\" y=\"400\" width=\"460\" height=\"50\" fill=\"#5c5c5c\"/><g stroke=\"#4a7a3a\" stroke-width=\"2\" fill=\"none\"><path d=\"M100 90 q4 -12 8 -16\"/><path d=\"M108 90 q-2 -14 -6 -18\"/><path d=\"M300 90 q4 -12 8 -16\"/><path d=\"M308 90 q-2 -14 -6 -18\"/><path d=\"M460 90 q4 -12 8 -16\"/><path d=\"M468 90 q-2 -14 -6 -18\"/></g><g stroke=\"var(--accent)\" stroke-width=\"2\" fill=\"none\"><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"266\"/><line x1=\"240\" y1=\"130\" x2=\"240\" y2=\"266\"/><line x1=\"330\" y1=\"130\" x2=\"330\" y2=\"266\"/></g><g fill=\"var(--accent)\"><polygon points=\"150,278 145,266 155,266\"/><polygon points=\"240,278 235,266 245,266\"/><polygon points=\"330,278 325,266 335,266\"/></g><text x=\"68\" y=\"145\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"#f2ece0\">leaching</text><g fill=\"#f2ece0\" stroke=\"var(--muted)\" stroke-width=\"0.8\"><circle cx=\"120\" cy=\"250\" r=\"5\"/><circle cx=\"200\" cy=\"275\" r=\"4\"/><circle cx=\"290\" cy=\"240\" r=\"5\"/><circle cx=\"420\" cy=\"265\" r=\"4\"/><circle cx=\"470\" cy=\"230\" r=\"5\"/></g><text x=\"360\" y=\"196\" font-family=\"Georgia, serif\" font-size=\"12\" fill=\"#f2ece0\">kankar (CaCO3) nodules</text><g stroke=\"var(--ink)\" stroke-width=\"1.4\" fill=\"none\"><path d=\"M530 90 h14 M537 90 v30 M530 120 h14\"/><path d=\"M530 120 h14 M537 120 v80 M530 200 h14\"/><path d=\"M530 200 h14 M537 200 v110 M530 310 h14\"/><path d=\"M530 310 h14 M537 310 v90 M530 400 h14\"/><path d=\"M530 400 h14 M537 400 v50 M530 450 h14\"/></g><g font-family=\"Georgia, serif\" font-size=\"15\" fill=\"var(--ink)\"><text x=\"556\" y=\"112\">O - litter layer</text><text x=\"556\" y=\"166\">A - topsoil (humus + minerals)</text><text x=\"556\" y=\"262\">B - subsoil (illuviation)</text><text x=\"556\" y=\"362\">C - weathered parent material</text><text x=\"556\" y=\"432\">R - bedrock</text></g></svg>"
+    },
+    {
+      "id": "soil-climate",
+      "kind": "chart",
+      "title": "Climate decides which soil you get",
+      "caption": "The same temperature–moisture grid you met for weathering, now read as a soil map. Move right along the moisture axis and leaching intensifies; move up along the temperature axis and decomposition speeds up. The four corners give you four very different soils — and India, being large and varied, contains examples of all four.",
+      "alt": "A grid plotting soil types against temperature and moisture, showing pedocal, laterite, cold desert and podzol soils in four quadrants.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 470\" role=\"img\" aria-label=\"Grid of soil types plotted against temperature and moisture\"><rect width=\"800\" height=\"470\" fill=\"var(--paper-2)\"/><text x=\"40\" y=\"34\" font-family=\"Georgia, serif\" font-size=\"19\" fill=\"var(--ink)\">Climate decides which soil you get</text><text x=\"40\" y=\"56\" font-family=\"Georgia, serif\" font-size=\"13\" fill=\"var(--muted)\">Schematic, not to scale. The weathering grid from the last lesson, read as a soil map.</text><rect x=\"110\" y=\"70\" width=\"315\" height=\"155\" fill=\"#e8d9b8\"/><rect x=\"425\" y=\"70\" width=\"315\" height=\"155\" fill=\"#d9c39a\"/><rect x=\"110\" y=\"225\" width=\"315\" height=\"155\" fill=\"#dfe3e6\"/><rect x=\"425\" y=\"225\" width=\"315\" height=\"155\" fill=\"#cfd8dc\"/><line x1=\"425\" y1=\"70\" x2=\"425\" y2=\"380\" stroke=\"var(--rule)\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><line x1=\"110\" y1=\"225\" x2=\"740\" y2=\"225\" stroke=\"var(--rule)\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><line x1=\"110\" y1=\"380\" x2=\"750\" y2=\"380\" stroke=\"var(--ink)\" stroke-width=\"2\"/><line x1=\"110\" y1=\"380\" x2=\"110\" y2=\"62\" stroke=\"var(--ink)\" stroke-width=\"2\"/><polygon points=\"750,380 738,375 738,385\" fill=\"var(--ink)\"/><polygon points=\"110,62 105,74 115,74\" fill=\"var(--ink)\"/><text x=\"62\" y=\"80\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"var(--ink)\">Hot</text><text x=\"56\" y=\"374\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"var(--ink)\">Cold</text><text x=\"118\" y=\"398\" font-family=\"Georgia, serif\" font-size=\"13\" fill=\"var(--ink)\">Arid</text><text x=\"690\" y=\"398\" font-family=\"Georgia, serif\" font-size=\"13\" fill=\"var(--ink)\">Humid</text><text x=\"330\" y=\"420\" font-family=\"Georgia, serif\" font-size=\"13\" fill=\"var(--ink)\">Moisture / rainfall</text><text x=\"40\" y=\"230\" font-family=\"Georgia, serif\" font-size=\"13\" fill=\"var(--ink)\" transform=\"rotate(-90 40 230)\">Temperature</text><text x=\"130\" y=\"108\" font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ink)\">PEDOCAL</text><text x=\"130\" y=\"132\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">Calcification: lime rises and settles</text><text x=\"130\" y=\"152\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">as kankar. Alkaline, lime-rich.</text><text x=\"445\" y=\"108\" font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ink)\">LATERITE</text><text x=\"445\" y=\"132\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">Heavy leaching: bases washed out;</text><text x=\"445\" y=\"152\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">iron and aluminium oxides remain.</text><text x=\"130\" y=\"262\" font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ink)\">COLD DESERT / TUNDRA</text><text x=\"130\" y=\"286\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">Thin, stony, frozen for much of</text><text x=\"130\" y=\"306\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">the year. Very little leaching.</text><text x=\"445\" y=\"262\" font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ink)\">PODZOL</text><text x=\"445\" y=\"286\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">Acidic, ash-grey, organic-rich</text><text x=\"445\" y=\"306\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">surface over a leached layer.</text><text x=\"40\" y=\"448\" font-family=\"Georgia, serif\" font-size=\"12\" fill=\"var(--muted)\">Indian examples: laterites of Kerala, Karnataka and Odisha; kankar-rich soils of the semi-arid Deccan and the upper Gangetic plain.</text></svg>"
+    },
+    {
+      "id": "terrace-contour",
+      "kind": "diagram",
+      "title": "Taming a slope: before and after",
+      "caption": "On the left, raindrops detach soil particles and runoff carries them straight downhill — splash, sheet and eventually rill and gully erosion. On the right, the same slope is cut into terraces with contour bunds at each lip. Every tread slows the water, gives it time to infiltrate, and traps the soil that the tread above loses. Same rainfall, same slope, very different outcome.",
+      "alt": "Two-panel comparison of a bare slope losing topsoil to runoff and a terraced slope with contour bunds where rainwater infiltrates.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Before and after comparison of a bare slope and a terraced slope\"><rect width=\"800\" height=\"420\" fill=\"var(--paper-2)\"/><text x=\"40\" y=\"34\" font-family=\"Georgia, serif\" font-size=\"19\" fill=\"var(--ink)\">Taming a slope: before and after</text><text x=\"40\" y=\"56\" font-family=\"Georgia, serif\" font-size=\"13\" fill=\"var(--muted)\">Schematic, not to scale.</text><line x1=\"400\" y1=\"70\" x2=\"400\" y2=\"400\" stroke=\"var(--rule)\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><text x=\"40\" y=\"86\" font-family=\"Georgia, serif\" font-size=\"15\" fill=\"var(--ink)\">A. Bare slope</text><polygon points=\"40,110 360,290 360,370 40,370\" fill=\"#a89272\"/><line x1=\"40\" y1=\"110\" x2=\"360\" y2=\"290\" stroke=\"var(--ink)\" stroke-width=\"2\"/><g stroke=\"#5b7fa6\" stroke-width=\"1.6\"><line x1=\"80\" y1=\"96\" x2=\"72\" y2=\"118\"/><line x1=\"140\" y1=\"96\" x2=\"132\" y2=\"118\"/><line x1=\"200\" y1=\"96\" x2=\"192\" y2=\"118\"/><line x1=\"260\" y1=\"96\" x2=\"252\" y2=\"118\"/><line x1=\"320\" y1=\"96\" x2=\"312\" y2=\"118\"/></g><g stroke=\"var(--accent)\" stroke-width=\"2.2\" fill=\"none\"><line x1=\"90\" y1=\"140\" x2=\"150\" y2=\"175\"/><line x1=\"170\" y1=\"185\" x2=\"230\" y2=\"220\"/><line x1=\"250\" y1=\"230\" x2=\"310\" y2=\"265\"/></g><g fill=\"var(--accent)\"><polygon points=\"150,175 136,173 142,164\"/><polygon points=\"230,220 216,218 222,209\"/><polygon points=\"310,265 296,263 302,254\"/></g><g fill=\"#6b5233\"><circle cx=\"120\" cy=\"160\" r=\"3\"/><circle cx=\"200\" cy=\"205\" r=\"3\"/><circle cx=\"280\" cy=\"250\" r=\"3\"/><circle cx=\"330\" cy=\"278\" r=\"3\"/></g><text x=\"40\" y=\"392\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">Runoff carries the topsoil downhill.</text><text x=\"420\" y=\"86\" font-family=\"Georgia, serif\" font-size=\"15\" fill=\"var(--ink)\">B. Terraced slope</text><polygon points=\"420,110 500,110 500,160 580,160 580,210 660,210 660,260 740,260 740,370 420,370\" fill=\"#a89272\"/><polyline points=\"420,110 500,110 500,160 580,160 580,210 660,210 660,260 740,260 740,370\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/><g fill=\"#6b8f4a\"><rect x=\"486\" y=\"102\" width=\"14\" height=\"8\" rx=\"3\"/><rect x=\"566\" y=\"152\" width=\"14\" height=\"8\" rx=\"3\"/><rect x=\"646\" y=\"202\" width=\"14\" height=\"8\" rx=\"3\"/><rect x=\"726\" y=\"252\" width=\"14\" height=\"8\" rx=\"3\"/></g><g stroke=\"#5a4632\" stroke-width=\"2\"><line x1=\"450\" y1=\"110\" x2=\"450\" y2=\"98\"/><line x1=\"530\" y1=\"160\" x2=\"530\" y2=\"148\"/><line x1=\"610\" y1=\"210\" x2=\"610\" y2=\"198\"/><line x1=\"690\" y1=\"260\" x2=\"690\" y2=\"248\"/></g><g fill=\"#4a7a3a\"><polygon points=\"450,74 438,100 462,100\"/><polygon points=\"530,124 518,150 542,150\"/><polygon points=\"610,174 598,200 622,200\"/><polygon points=\"690,224 678,250 702,250\"/></g><g stroke=\"#5b7fa6\" stroke-width=\"2\" fill=\"none\"><line x1=\"470\" y1=\"116\" x2=\"470\" y2=\"150\"/><line x1=\"550\" y1=\"166\" x2=\"550\" y2=\"200\"/><line x1=\"630\" y1=\"216\" x2=\"630\" y2=\"250\"/><line x1=\"710\" y1=\"266\" x2=\"710\" y2=\"300\"/></g><g fill=\"#5b7fa6\"><polygon points=\"470,156 465,144 475,144\"/><polygon points=\"550,206 545,194 555,194\"/><polygon points=\"630,256 625,244 635,244\"/><polygon points=\"710,306 705,294 715,294\"/></g><text x=\"420\" y=\"392\" font-family=\"Georgia, serif\" font-size=\"12.5\" fill=\"var(--muted)\">Terraces and bunds slow the water; it soaks in.</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "Sukhomajri: when the village owns the soil",
+    "body": "In the 1970s, the Shivalik hills above Chandigarh were being stripped bare by grazing goats. Rain ran off the denuded slopes, and the silt it carried was filling Sukhna Lake at an alarming rate. In the village of Sukhomajri, researchers from the Central Soil and Water Conservation Research and Training Institute began working with the villagers rather than for them. Grazing was controlled, check dams were built in the gullies, and — crucially — the water they stored was shared equally among households, including those with no land. Within a few years the hills greened, incomes rose, and the silt flowing into Sukhna Lake fell sharply. It remains one of India's most cited demonstrations that soil and water conservation succeeds when the people who protect the resource also own the benefit."
+  },
+  "exam": {
+    "prelims": [
+      "Which soil-forming factors are 'passive' and which 'active'? Parent rock and relief are passive; climate and organisms are active; time is neutral.",
+      "Leaching dominates where rainfall exceeds evaporation (humid climates); calcification and salinisation dominate where evaporation exceeds rainfall (semi-arid and arid climates).",
+      "Laterite soils form under high temperature with heavy seasonal rainfall; rich in iron and aluminium, poor in nitrogen and organic matter; cut into building blocks in Kerala, coastal Karnataka and Goa.",
+      "Kankar is the calcium carbonate concretion found in the B horizon of semi-arid Indian soils; it impedes drainage and ploughing.",
+      "Erosion types in sequence: splash → sheet → rill → gully. The Chambal ravines are the standard Indian example of gully erosion. The Soil Health Card scheme was launched in 2015."
+    ],
+    "mains": [
+      "'Soil is a non-renewable resource on human timescales.' Examine the causes of soil degradation in India and evaluate the effectiveness of the country's soil conservation and watershed development programmes.",
+      "Assess the impact of the Green Revolution on India's soil health. What policy changes would you recommend to move Indian agriculture towards sustainable soil management?"
+    ],
+    "keyTerms": [
+      {
+        "term": "Regolith",
+        "meaning": "The layer of loose, broken rock and mineral fragments lying over solid bedrock; the parent material of soil."
+      },
+      {
+        "term": "Humus",
+        "meaning": "Dark, fully decomposed organic matter in soil; a colloid that holds water and nutrients and binds mineral particles into aggregates."
+      },
+      {
+        "term": "Leaching",
+        "meaning": "The downward removal of soluble bases and fine material by percolating water; dominant where rainfall exceeds evaporation."
+      },
+      {
+        "term": "Illuviation",
+        "meaning": "The deposition, usually in the B horizon, of material washed down from the horizons above."
+      },
+      {
+        "term": "Calcification",
+        "meaning": "The accumulation of calcium carbonate in the soil profile where evaporation exceeds rainfall; produces kankar nodules."
+      },
+      {
+        "term": "Soil texture",
+        "meaning": "The relative proportions of sand, silt and clay particles in a soil; largely inherited from the parent rock."
+      },
+      {
+        "term": "Soil structure",
+        "meaning": "The arrangement of soil particles into aggregates or peds; controls infiltration, aeration and root growth, and is easily damaged."
+      },
+      {
+        "term": "Laterite",
+        "meaning": "A hard, iron- and aluminium-rich soil formed under tropical conditions with heavy leaching and a marked dry season."
+      }
+    ]
+  },
+  "recap": [
+    "Soil is regolith plus life, water, air and time. Five factors — parent rock, climate, organisms, relief and time — decide what forms where.",
+    "Climate is the dominant factor: temperature controls how fast organic matter decomposes, rainfall controls how much is leached away.",
+    "A soil profile has O, A, B, C and R horizons. Eluviation strips material from the top; illuviation deposits it in the B horizon. A plus B is the solum.",
+    "Texture is inherited and hard to change; structure and humus are manageable — and both are damaged by compaction, overgrazing and residue burning.",
+    "Leaching in humid climates produces acidic, iron-rich soils such as laterite; calcification in semi-arid climates produces kankar-rich soils; irrigation can push either towards salinisation.",
+    "Erosion — splash, sheet, rill, gully — costs India its topsoil, its reservoir storage and its food security. Contour bunding, terracing and whole-watershed management are the answers."
+  ],
+  "nextUp": "We have spent three lessons taking the land apart — breaking rock, weathering it, moving it downhill, and finally growing a skin of soil on top. Now we let water do the sculpting. Next time we follow a river from its source to the sea: the hydrological cycle and river discharge; how a river erodes, transports and deposits its load; and the landforms it builds along the way — V-shaped valleys, gorges, waterfalls, potholes, meanders, oxbow lakes, floodplains, levees, alluvial fans and deltas. We will meet base level and the graded profile, watch a river capture its neighbour, and ask why the Ganga, the Brahmaputra and the Godavari behave so differently — and why living on their floodplains is both a gift and a gamble.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy301.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "Rock cycle",
+      "href": "https://en.wikipedia.org/wiki/Rock_cycle",
+      "kind": "wiki"
+    },
+    {
+      "label": "Weathering",
+      "href": "https://en.wikipedia.org/wiki/Weathering",
+      "kind": "wiki"
+    },
+    {
+      "label": "Soil",
+      "href": "https://en.wikipedia.org/wiki/Soil",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-rocks-weathering",
+    "unitTitle": "Stone, Rain and Time: The Making of the Land",
+    "lessonId": "geo-rocks-3",
+    "lessonNumber": 3,
+    "lessonCount": 3,
+    "seriesLessonNumber": 12,
+    "syllabusNode": "Geography — Minerals, rocks, weathering, mass wasting and soil formation"
+  },
+  "handoff": {
+    "covered": [
+      "Soil as regolith plus life, water, air and time; the five soil-forming factors (parent rock, climate, organisms, relief, time) and Jenny's CLORPT shorthand; active versus passive factors",
+      "Parent-rock control with Indian examples (Deccan basalt to regur, granite and gneiss to red soils, Himalayan alluvium to the Indo-Gangetic plain)",
+      "Climate as the dominant factor, using the temperature–moisture grid",
+      "The soil profile: O, A, B, C and R horizons; eluviation, illuviation and the solum",
+      "Soil texture (sand, silt, clay, loam) and soil structure (peds, granular, blocky, prismatic, platy); compaction",
+      "Humus as a colloid — water retention, nutrient storage, aggregate stability; and the tropical paradox of thin humus under dense forest",
+      "Leaching versus calcification; laterite and podzol on one side, kankar and pedocal on the other; irrigation-induced salinisation in Punjab, Haryana and the Indira Gandhi Canal command",
+      "Soil erosion (splash, sheet, rill, gully; Chambal ravines; wind erosion in the Thar), its food-security and reservoir-siltation consequences, and conservation measures (contour ploughing, terracing, contour bunding, check dams, strip cropping, shelter belts, mulching, zero tillage, watershed management)",
+      "The Green Revolution's soil legacy — nitrogen skew, micronutrient deficiency, falling organic carbon, waterlogging and salinity, compaction, residue burning — and the Soil Health Card scheme (2015)",
+      "A preview only of India's eight major soil types"
+    ],
+    "next": "Rivers at Work: Fluvial Landforms — the hydrological cycle and river discharge; erosion, transport and deposition; V-shaped valleys, gorges, waterfalls, potholes, meanders, oxbow lakes, floodplains, levees, deltas, alluvial fans and cones; base level; graded profile; river capture; floods and river management; Indian examples (Ganga, Brahmaputra, Godavari).",
+    "notes": "Opened by taking the regolith and saprolite from Lesson 11 Section 5 as the parent material of soil — the handoff worked again and is worth repeating. Three new figures were built. 'soil-profile' is the master figure for any horizon, profile, eluviation/illuviation or kankar question. 'soil-climate' is a deliberate sibling of the 'weathering-climate' grid from Lesson 11 — show the two side by side in any revision piece, because the same axes explain both weathering and soil formation. 'terrace-contour' is the before/after slope-treatment figure; reuse it for soil conservation, watershed management and landslide-mitigation questions. Callbacks paid: Deccan basalt to regur, granite and gneiss to red soils, Himalayan alluvium to the Indo-Gangetic plain, and the weathering-climate grid to the climate factor in soil formation. Deliberately NOT done: the detailed eight-fold classification of Indian soils (previewed only — it belongs to a later lesson), soil taxonomy orders (entisols, alfisols, vertisols) beyond a passing mention, soil microbiology, soil pH and cation-exchange chemistry beyond the one-line description of humus as a colloid, and any quantitative treatment of soil-loss equations. The Lehmann-to-Tharp women-in-science thread remains unpaid and still belongs in a revision piece or the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and belongs to atmospheric circulation."
+  }
+}

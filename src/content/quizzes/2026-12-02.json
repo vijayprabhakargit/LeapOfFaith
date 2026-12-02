@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T03:19:22.614Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-26",
+  "windowEnd": "2026-12-02",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Allahabad High Court's recent judgment on the UPPSC PCS 2024 examination:\n1. The High Court quashed the results and directed a fresh mains examination.\n2. The dispute centred on the reservation list in the recruitment process.\n3. The High Court exercised its appellate jurisdiction under Article 136 of the Constitution.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "The High Court quashed the UPPSC PCS 2024 results and ordered fresh mains; the dispute related to the reservation list. Article 136 is the Supreme Court's special leave power, not a High Court appellate provision.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the Index of Industrial Production (IIP):\n1. It is compiled monthly by the National Statistical Office under the Ministry of Statistics and Programme Implementation.\n2. Manufacturing has the largest weight in the IIP.\n3. The IIP is a value index of production, not a volume index.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "IIP is compiled monthly by NSO under MoSPI, and manufacturing has the largest weight. IIP is a volume index of production, not a value index.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. A recent study estimates that human-caused climate change has made a powerful 'super El Niño' 6.5 times more likely.\n2. El Niño conditions can increase winter rainfall over Southern California.\n3. El Niño is generally associated with weakening of the Indian summer monsoon.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "The study cited in the brief says climate change made a super El Niño 6.5 times more likely; El Niño is linked to heavy winter rain in Southern California and typically weakens the Indian monsoon.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The 'Great Bend', a sharp bend of the Yarlung Tsangpo before it enters India, is located in which one of the following?",
+      "options": [
+        "Nepal",
+        "Bhutan",
+        "China (Tibet)",
+        "Myanmar"
+      ],
+      "answer": 2,
+      "explanation": "The Yarlung Tsangpo takes the Great Bend in Tibet, China, before entering India as the Siang. The brief links this to the Siang hydropower debate.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Médecins Sans Frontières (MSF) — Nobel Peace Prize, 1999\n2. Geneva Conventions — 1949\n3. World Health Organization — established in 1948\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "MSF was awarded the Nobel Peace Prize in 1999; the four Geneva Conventions date to 1949; WHO was established in 1948. All three pairs are correctly matched.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: India has launched the India Semiconductor Mission to build domestic semiconductor manufacturing and design capacity.\nStatement-II: Global semiconductor supply chains are concentrated in a few economies and are vulnerable to export controls and geopolitical disruptions.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "The India Semiconductor Mission aims to build domestic capacity, and the concentration of global supply chains plus export controls (as seen in the Nvidia episode) explains why such a mission is pursued.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Which one of the following countries was the first export customer of the BrahMos supersonic cruise missile system?",
+      "options": [
+        "United Arab Emirates",
+        "Philippines",
+        "Vietnam",
+        "Indonesia"
+      ],
+      "answer": 1,
+      "explanation": "The brief notes that the Philippines was BrahMos' first export customer under a 2022 deal. The UAE is in advanced talks for a larger order.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding recent liquidity and forex developments:\n1. The Reserve Bank of India announced an overnight Variable Rate Repo (VRR) auction under the Liquidity Adjustment Facility for ₹1,00,000 crore.\n2. A Variable Rate Repo auction is used by the RBI to absorb excess liquidity from the banking system.\n3. India's foreign exchange reserves rose by $46.7 billion in the first half of FY27.\nWhich of the statements given above is/are NOT correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 only",
+        "1 and 3 only",
+        "3 only"
+      ],
+      "answer": 1,
+      "explanation": "A Variable Rate Repo auction is a liquidity injection tool, not an absorption tool. Statements 1 and 3 are correct as per the brief.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "The trial of former Philippine President Rodrigo Duterte has opened at a court in The Hague for alleged crimes against humanity. Which one of the following statements about this court is correct?",
+      "options": [
+        "It is the principal judicial organ of the United Nations and hears disputes between states.",
+        "It was established by the Rome Statute and prosecutes individuals.",
+        "It is a permanent court established by the UN Charter to hear appeals from national courts.",
+        "It can only try cases referred by the UN Security Council."
+      ],
+      "answer": 1,
+      "explanation": "The International Criminal Court (ICC) was established by the Rome Statute and prosecutes individuals. The ICJ, by contrast, is the principal judicial organ of the UN and hears state-to-state disputes.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 10,
+      "question": "In the context of temple administration in Tamil Nadu, the term 'devasthanam' refers to which one of the following?",
+      "options": [
+        "A statutory body or trust responsible for the administration of a temple",
+        "A council of priests that performs rituals",
+        "A department of the State government that regulates all religious institutions",
+        "A committee constituted for organising temple festivals"
+      ],
+      "answer": 0,
+      "explanation": "The brief refers to the temple devasthanam not having authorised the lamp lighting. A devasthanam is the temple administration/trust responsible for managing the temple's affairs.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the functioning of Parliament:\n1. The Lok Sabha spent about ₹280 crore in the first four months of FY27 while sitting for roughly 15 days.\n2. The Constitution prescribes a minimum number of sitting days for Parliament each year.\n3. The Speaker of the Lok Sabha certifies whether a Bill is a Money Bill.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The brief gives the ₹280 crore and 15 sitting days figures. The Constitution does not prescribe a minimum number of sitting days. The Speaker certifies Money Bills.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding India's recent GDP data:\n1. India's real GDP grew 7.9 per cent in the second quarter of FY27.\n2. The Chief Economic Adviser placed the FY27 growth forecast at 7.1 per cent.\n3. The National Statistical Office releases GDP estimates under the Ministry of Statistics and Programme Implementation.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct: Q2 FY27 real GDP growth was 7.9%, the CEA projected FY27 growth at 7.1%, and NSO under MoSPI releases GDP estimates.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The Naga peace process, recently in the news, is primarily a dialogue between the Government of India and which one of the following organisations?",
+      "options": [
+        "United Liberation Front of Asom (ULFA)",
+        "National Socialist Council of Nagaland (Isak-Muivah)",
+        "National Democratic Front of Bodoland (NDFB)",
+        "People's Liberation Army of Manipur"
+      ],
+      "answer": 1,
+      "explanation": "The brief mentions advancing Naga peace initiatives. The main interlocutor in the Naga peace talks is the NSCN (Isak-Muivah).",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the Environmental Impact Assessment (EIA) Notification, 2006:\n1. It is issued under the Environment (Protection) Act, 1986.\n2. It governs the process of environmental clearance for large projects such as hydropower.\n3. It applies only to projects located within 10 km of a protected area.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The EIA Notification, 2006 is issued under the Environment (Protection) Act, 1986 and governs environmental clearance for large projects. It does not apply only to projects within 10 km of protected areas.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Consider the following statements regarding the Genocide Convention:\n1. It was adopted in 1948.\n2. It allows disputes relating to its interpretation, application or fulfilment to be taken to the International Court of Justice under Article IX.\n3. India is not a party to the Genocide Convention.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The Genocide Convention was adopted in 1948 and Article IX allows ICJ disputes. India is a party to the Convention, so statement 3 is incorrect.",
+      "topic": "International Relations"
+    }
+  ]
+}

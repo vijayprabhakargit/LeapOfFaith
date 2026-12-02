@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-01T01:44:35.753Z",
+  "updatedAt": "2026-12-02T03:18:02.293Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -57,24 +57,33 @@
       "lessonId": "geo-rocks-2",
       "unitId": "geo-rocks-weathering",
       "date": "2026-12-01"
+    },
+    {
+      "lessonId": "geo-rocks-3",
+      "unitId": "geo-rocks-weathering",
+      "date": "2026-12-02"
     }
   ],
   "current": {
-    "unitId": "geo-rocks-weathering",
-    "lessonId": "geo-rocks-3"
+    "unitId": "geo-landforms",
+    "lessonId": "geo-landforms-1"
   },
   "lastHandoff": {
-    "date": "2026-12-01",
-    "lessonId": "geo-rocks-2",
+    "date": "2026-12-02",
+    "lessonId": "geo-rocks-3",
     "covered": [
-      "Weathering Is Not Erosion — and That Difference Is the Whole Story",
-      "Physical Weathering: Breaking a Rock Without Changing It",
-      "Chemical Weathering: Breaking a Rock by Changing It",
-      "Biological Weathering, and Why Climate Is the Boss",
-      "Regolith and Saprolite: The Ruined Skin of the Crust",
-      "Mass Wasting: When Gravity Takes Over"
+      "Soil as regolith plus life, water, air and time; the five soil-forming factors (parent rock, climate, organisms, relief, time) and Jenny's CLORPT shorthand; active versus passive factors",
+      "Parent-rock control with Indian examples (Deccan basalt to regur, granite and gneiss to red soils, Himalayan alluvium to the Indo-Gangetic plain)",
+      "Climate as the dominant factor, using the temperature–moisture grid",
+      "The soil profile: O, A, B, C and R horizons; eluviation, illuviation and the solum",
+      "Soil texture (sand, silt, clay, loam) and soil structure (peds, granular, blocky, prismatic, platy); compaction",
+      "Humus as a colloid — water retention, nutrient storage, aggregate stability; and the tropical paradox of thin humus under dense forest",
+      "Leaching versus calcification; laterite and podzol on one side, kankar and pedocal on the other; irrigation-induced salinisation in Punjab, Haryana and the Indira Gandhi Canal command",
+      "Soil erosion (splash, sheet, rill, gully; Chambal ravines; wind erosion in the Thar), its food-security and reservoir-siltation consequences, and conservation measures (contour ploughing, terracing, contour bunding, check dams, strip cropping, shelter belts, mulching, zero tillage, watershed management)",
+      "The Green Revolution's soil legacy — nitrogen skew, micronutrient deficiency, falling organic carbon, waterlogging and salinity, compaction, residue burning — and the Soil Health Card scheme (2015)",
+      "A preview only of India's eight major soil types"
     ],
-    "next": "Soil: The Thin Skin That Sustains Civilisations — soil-forming factors (parent rock, climate, organisms, relief, time); soil profile and horizons; texture and structure; humus; leaching and calcification; soil erosion and conservation; soil degradation; the Green Revolution's soil legacy; and a preview of India's soil types.",
-    "notes": "The 'igneous-textures' dashed uplift-and-erosion arrow from Lesson 10 was paid off in the first paragraph of Section 1 — the handoff worked and is worth repeating in future lessons. Three new figures were built and should be reused: 'weathering-processes' (three-panel frost wedging / hydrolysis / root wedging — the master figure for any weathering-process question), 'weathering-climate' (the temperature-moisture grid — reuse it for the soil lesson, because climate is also the dominant soil-forming factor), and 'slope-failure' (four-panel mass-wasting comparison with an angle-of-repose inset — reuse for any landslide hazard or slope-stability question). Callbacks paid: ferromagnesian minerals to oxidation, framework silicates to hydrolysis, fresh versus weathered Deccan basalt. The next teacher should open by taking the regolith and saprolite from Section 5 as the parent material of soil, and should note that the 'weathering-climate' grid can be recycled almost unchanged as the climate factor in soil formation. Deliberately NOT done: solifluction and periglacial processes beyond a passing mention, the named Peltier morphogenetic classification, quantitative slope-stability mechanics (safety factor, infinite-slope models), landslide policy detail beyond the one-line NDMA/GSI mention and the 0.42 million sq km figure, and any treatment of soil. The Lehmann-to-Tharp women-in-science thread remains unpaid and still belongs in a revision piece or the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and belongs to atmospheric circulation."
+    "next": "Rivers at Work: Fluvial Landforms — the hydrological cycle and river discharge; erosion, transport and deposition; V-shaped valleys, gorges, waterfalls, potholes, meanders, oxbow lakes, floodplains, levees, deltas, alluvial fans and cones; base level; graded profile; river capture; floods and river management; Indian examples (Ganga, Brahmaputra, Godavari).",
+    "notes": "Opened by taking the regolith and saprolite from Lesson 11 Section 5 as the parent material of soil — the handoff worked again and is worth repeating. Three new figures were built. 'soil-profile' is the master figure for any horizon, profile, eluviation/illuviation or kankar question. 'soil-climate' is a deliberate sibling of the 'weathering-climate' grid from Lesson 11 — show the two side by side in any revision piece, because the same axes explain both weathering and soil formation. 'terrace-contour' is the before/after slope-treatment figure; reuse it for soil conservation, watershed management and landslide-mitigation questions. Callbacks paid: Deccan basalt to regur, granite and gneiss to red soils, Himalayan alluvium to the Indo-Gangetic plain, and the weathering-climate grid to the climate factor in soil formation. Deliberately NOT done: the detailed eight-fold classification of Indian soils (previewed only — it belongs to a later lesson), soil taxonomy orders (entisols, alfisols, vertisols) beyond a passing mention, soil microbiology, soil pH and cation-exchange chemistry beyond the one-line description of humus as a colloid, and any quantitative treatment of soil-loss equations. The Lehmann-to-Tharp women-in-science thread remains unpaid and still belongs in a revision piece or the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and belongs to atmospheric circulation."
   }
 }
