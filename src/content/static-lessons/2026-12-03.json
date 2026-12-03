@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T06:25:52.820Z",
+  "title": "Rivers at Work: Fluvial Landforms",
+  "subtitle": "Every bend, bar and delta is a receipt for work done — learn to read the river's ledger.",
+  "readMinutes": 15,
+  "hook": "Stand at Haridwar and the Ganga is a green rope of water hurrying between hills. Stand at Kolkata and the same river is a slow, brown, braided giant that has forgotten how to hurry. Nothing about the water changed except its speed — and that one change has rewritten the entire landscape in between. A river is not a line on a map; it is a machine with three settings, and this lesson teaches you to read what it has produced.",
+  "sections": [
+    {
+      "heading": "The River as a System: Water, Discharge and the Long Profile",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Begin with something easy to forget: a river is not a body of water, it is a flow of water. The water is only passing through. The hydrological cycle lifts moisture from the oceans by evaporation, carries it over land, drops it as rain or snow, and returns it — some by evaporation, some by transpiration from plants, and the rest by runoff. The land area that delivers water to a single river is its drainage basin, and a basin behaves like an open system: precipitation is the input; water is stored briefly in the channel, the soil and the groundwater; it is transferred by overland flow, throughflow and baseflow; and it is finally output as discharge into the sea."
+        },
+        {
+          "type": "quote",
+          "text": "No man ever steps in the same river twice, for it is not the same river and he is not the same man.",
+          "attribution": "Heraclitus, as reported by Plutarch"
+        },
+        {
+          "type": "paragraph",
+          "text": "Discharge is the number that matters. It is the volume of water passing a point each second, measured in cumecs — cubic metres per second — and it is the product of two things: the cross-sectional area of the channel and the average velocity of the water. Q = A × V. This is why a river squeezed between embankments can carry the same discharge at a higher velocity, and why a river allowed to spread across its floodplain carries it at a lower one. Indian rivers are monsoon-fed, so their discharge is wildly seasonal: the Ganga at Farakka runs at a small fraction of its August peak during the dry months of April and May. Everything a river does — erode, transport, deposit — depends on how much water is moving and how fast."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now look at the river from the side. Plot altitude against distance from the source and you get the long profile: a curve that starts steep and flattens as it approaches the sea. It is concave upwards, like the inside of a bowl. The river cannot cut below the level of the water body it flows into — that is its base level, and the ultimate base level is sea level. There are local base levels too: a lake, a reservoir behind a dam, or a hard band of resistant rock. A graded profile is the shape a river tends towards when, over a long period, its energy is just enough to carry the load delivered to it — no net erosion, no net deposition, a smooth concave curve."
+        },
+        {
+          "type": "callout",
+          "title": "Base level is a floor, not a fact",
+          "text": "Lower the base level — say, by a fall in sea level or by uplift of the land — and the river rejuvenates. It cuts down again, and its old floodplain is left stranded high and dry as river terraces above the new channel. A knick point, often marked by rapids or a waterfall, is the sharp step in the profile where the new work has not yet caught up with the old.",
+          "tone": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice the word 'tends'. A graded profile is a tendency, not an achievement. Rivers are always being disturbed — by uplift, by a change in sea level, by a dam, by a shift in rainfall. Any such disturbance creates a knick point, and headward erosion then nibbles at it from below and slowly smooths it out. This is why a river's profile is best read as a work in progress rather than a finished design."
+        },
+        {
+          "type": "figure",
+          "figureId": "river-long-profile"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Three Jobs, One Rule: Erosion, Transport and Deposition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A river does three jobs with the same energy budget. Erosion comes in four flavours. Hydraulic action is the sheer force of moving water prising rock apart and quarrying blocks out of the bed. Abrasion, also called corrasion, is the load itself acting as sandpaper, grinding the bed and the banks. Attrition is the load wearing itself down — boulders becoming pebbles becoming sand. And solution, or corrosion, is chemical: slightly acidic water dissolving limestone and other soluble rock."
+        },
+        {
+          "type": "paragraph",
+          "text": "Transport has four modes, graded by particle size. The coarsest material is dragged along the bed as traction. Slightly finer grains bounce along in saltation. The finest — silt and clay — travel in suspension, which is why the Ganga looks brown in the plains. And dissolved material travels invisibly in solution. The Ganga–Brahmaputra system carries one of the largest sediment loads of any river system on Earth, and that load is the raw material for everything downstream: the floodplain, the levees, the delta, the Sundarbans."
+        },
+        {
+          "type": "paragraph",
+          "text": "Deposition is not a separate process; it is what happens when the energy runs out. Two words make this precise. Competence is the largest particle a river can carry at a given velocity. Capacity is the total amount of load it can carry. When velocity falls, competence falls first — the big stuff is dropped — and then capacity falls, and the fines settle too. So the rule is simple and worth memorising: a river deposits where it loses energy, and it loses energy where the gradient flattens, the channel widens, or the water spreads out."
+        },
+        {
+          "type": "callout",
+          "title": "The deposition rule — one sentence, four landforms",
+          "text": "Gradient flattens → velocity falls → competence falls → coarse sediment drops first. This single chain explains why a river drops boulders at the mountain front (alluvial fan), sand on the inside of a bend (point bar), silt along the channel edge (natural levee), and its entire remaining load at the sea (delta).",
+          "tone": "exam"
+        },
+        {
+          "type": "paragraph",
+          "text": "One counterintuitive detail is worth keeping. Fine clay is harder to pick up than sand, even though it is lighter, because clay particles stick to one another. So a river needs a higher velocity to erode a clay bank than a sandy one — but once the clay is in suspension, it stays there almost indefinitely. This is why the Ganga's silt travels hundreds of kilometres and why turbid water clears so slowly."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Upper Course: Cutting Downwards",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the upper course the river is steep and fast, and it cuts downwards. Vertical erosion dominates. The valley it produces is V-shaped in cross-section: a narrow floor where the channel runs, and steep sides produced not by the river alone but by weathering and mass movement — rockfall, creep, landslides — delivering material to the channel, which then removes it. The river is the removal service; the hillside does the digging."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where downcutting is rapid and lateral erosion is limited, you get a gorge or canyon. The Himalayan rivers give India its best examples, and they raise a lovely puzzle. The Indus, the Sutlej and the Brahmaputra all cut clean across the Himalaya rather than flowing around it. The standard explanation is antecedent drainage: these rivers are older than the mountains, and as the Himalaya rose, the rivers kept cutting down through the rising rock. The Brahmaputra's Great Bend, where it swings around Namcha Barwa and enters India through a deep gorge, is the classic case."
+        },
+        {
+          "type": "paragraph",
+          "text": "Waterfalls mark a knick point — a band of resistant rock over softer rock, or a step created by uplift. India's most famous is Jog Falls on the Sharavati in Karnataka, where the river plunges in four separate streams over a sheer drop of roughly 250 metres. On the Narmada at Bhedaghat, the Dhuandhar Falls has cut a marble gorge that is a textbook illustration of abrasion at work. And where pebbles get trapped in hollows in the bedrock and swirl around in eddies, they grind out potholes — small circular depressions that are a reliable signature of vertical erosion."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because a river erodes most efficiently at its head, it eats backwards into its own watershed. This is headward erosion, and when a vigorous river cuts back far enough it can breach the divide and capture the headwaters of a weaker neighbour. The captured river's upper course is diverted into the captor; the old course below the capture point is left as a misfit stream, too small for its valley; the sharp bend where the diversion happens is the elbow of capture; and the abandoned gap in the divide is a wind gap. In India, a widely discussed hypothesis holds that the Yamuna once drained west into the Indus system and was later captured by the Ganga — a reminder that even the map of our biggest rivers is not permanent."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Middle Course: Meanders, Oxbows and Floodplains",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Somewhere along the profile, gradient and discharge reach a balance and the river stops cutting down and starts cutting sideways. Lateral erosion takes over. The mechanism is a corkscrew motion called helicoidal flow: surface water swings towards the outer bank, plunges down, and returns along the bed towards the inner bank. It is a small thing, but it builds the entire meander belt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow one bend. On the outside of the curve the water is fast and deep, and it undercuts the bank — this is the cut bank, sometimes called the undercut bank. On the inside the water is slow and shallow, and it drops its load — this is the point bar, and its gently sloping surface is the slip-off slope. Coarse sand and gravel accumulate on the point bar; the fines are carried on. Because the cut bank retreats and the point bar advances, the whole bend migrates — sideways and downstream. The zone the river has wandered over in this way is the meander belt, and its old positions survive as meander scars and scroll bars on the floodplain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now let the process run. Two consecutive bends grow towards each other until only a narrow neck of land separates them. A high flood breaches the neck. The river takes the shortcut, because that is the path of least resistance, and abandons the loop. The two ends of the abandoned loop are sealed by deposition, and what remains is a crescent-shaped water body: an oxbow lake. In the Ganga plain these are everywhere, and they are locally known as beels or baors. They silt up over decades, become marshes, and finally become the richest farmland in the neighbourhood."
+        },
+        {
+          "type": "figure",
+          "figureId": "meander-belt"
+        },
+        {
+          "type": "paragraph",
+          "text": "The floodplain itself is the river's largest deposit. It is built in two ways. When the river overtops its banks, the coarsest sediment is dropped immediately at the channel edge, building up a low ridge — a natural levee. The finer sediment is carried further and settles across the plain as overbank deposits. Where a levee breaches, a crevasse splay of sand spreads onto the floodplain. The result is a flat, fertile, gently undulating plain underlain by layer upon layer of alluvium — which is exactly what the Indo-Gangetic plain is."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Lower Course and the Mouth: Fans, Deltas and Estuaries",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where a steep mountain stream suddenly meets a plain, the gradient collapses within a few kilometres. Velocity falls, competence falls, and the load is dumped in a fan-shaped spread: an alluvial fan. If the material is coarse and the slope abrupt, the feature is steeper and is called an alluvial cone. Along the Himalayan foothills, dozens of these fans have coalesced into a continuous belt — the Bhabar, a porous zone of gravel and boulders where streams disappear underground, and just south of it the Terai, where that water re-emerges as springs and creates marshy ground."
+        },
+        {
+          "type": "paragraph",
+          "text": "A delta is the same idea at a much larger scale. It forms where a river enters standing water — a sea or a lake — and its velocity collapses. But a delta does not form automatically. Four conditions have to line up: a heavy sediment load, a shallow shelf for the sediment to build on, weak tides and coastal currents so the sediment is not swept away, and a relatively sheltered or subsiding basin. Take away any one of them and you get something else entirely."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is why the Narmada and the Tapi, which flow through rift valleys into the Arabian Sea, form estuaries rather than deltas: their mouths are drowned valleys, and the strong tidal scour of the Arabian Sea carries the sediment away. On the east coast, by contrast, the Ganga–Brahmaputra, the Mahanadi, the Godavari and the Krishna all build deltas. The Ganga–Brahmaputra delta, the Sundarbans, is the largest in the world, shared between India and Bangladesh. The Godavari delta near Rajahmundry is a fine arcuate example — a broad, fan-shaped bulge with distributaries radiating across it."
+        },
+        {
+          "type": "figure",
+          "figureId": "delta-types"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deltas are not permanent. They grow when sediment supply exceeds subsidence and removal, and they shrink when it does not. Dams trap sediment upstream; embankments stop the river from spreading it across the delta; and subsidence continues regardless. The Sundarbans is a delta under exactly this kind of stress. The Farakka Barrage, built in 1975 to divert Ganga water into the Hooghly and flush silt away from Kolkata's port, changed the distribution of water and sediment in the delta — a change at the centre of the India–Bangladesh Ganga waters dispute, settled by the 1996 treaty."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Floods and River Management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A flood is simply a discharge that exceeds the channel's capacity. The causes are partly climatic and partly basin-related. Heavy monsoon rain, a cloudburst, a cyclone, or rapid snowmelt in the Himalaya can deliver more water than any channel can hold. But the basin decides how that water arrives: steep slopes and thin soils shed it quickly; deforestation and urbanisation do the same, because concrete and compacted ground reduce infiltration and shorten the lag time between rainfall and peak flow. Silted channels, encroached floodplains and failed embankments make the consequences worse."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's flood geography has two great centres. The first is the Brahmaputra valley, where the river is braided — it splits into multiple shifting channels separated by sandbars — and where bank erosion is as destructive as flooding. Majuli, the largest river island in the world, has been shrinking for decades as the Brahmaputra eats its banks. The second is the Ganga plain, and its most notorious river is the Kosi, long called the Sorrow of Bihar."
+        },
+        {
+          "type": "paragraph",
+          "text": "River management in India has historically meant embankments, and embankments have a paradox at their heart. A levee stops the river from spreading, so the river deposits its silt in the channel instead of on the floodplain. The bed rises. The same discharge now needs a higher levee. And when the levee finally fails, the flood is worse than it would have been without it. This is why the modern approach is called flood management rather than flood control: reservoirs to store peak flow, drainage channels, floodplain zoning so that vulnerable land is not built on, better forecasting, and — increasingly — the recognition that a river needs room."
+        },
+        {
+          "type": "paragraph",
+          "text": "None of this is a reason to stop engineering rivers. It is a reason to remember that a river is a system with a budget: water in, sediment in, water out, sediment out. Interfere with one line of the budget and the others adjust. That is the lesson of the Kosi, of Majuli, and of every embankment that has ever been built."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "river-long-profile",
+      "kind": "diagram",
+      "title": "The long profile of a river, source to mouth",
+      "caption": "The solid line is a real river's profile; the dashed line is the idealised graded profile it tends towards. Notice that the real profile sits below the graded curve in the upper course — that is the knick point at marker 3, where the river has cut down faster than it has smoothed out. The seven markers are the landforms you must be able to place: source, V-shaped valley, waterfall and potholes, meanders, oxbow lakes and floodplain, levees, and the delta. Not to scale.",
+      "alt": "A concave-up curve descending from a steep source on the left to sea level on the right, divided into upper, middle and lower course bands, with seven numbered landform markers and a legend.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Long profile of a river from source to mouth with upper, middle and lower course landforms marked'>\n  <rect x='0' y='0' width='800' height='420' fill='var(--paper-2)'/>\n  <line x1='40' y1='330' x2='770' y2='330' stroke='var(--muted)' stroke-width='1.5' stroke-dasharray='6 5'/>\n  <text x='50' y='320' font-size='12' fill='var(--muted)' font-family='sans-serif'>Sea level = ultimate base level</text>\n  <line x1='250' y1='30' x2='250' y2='330' stroke='var(--rule)' stroke-width='1' stroke-dasharray='4 6'/>\n  <line x1='520' y1='30' x2='520' y2='330' stroke='var(--rule)' stroke-width='1' stroke-dasharray='4 6'/>\n  <text x='145' y='22' font-size='12' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>UPPER COURSE</text>\n  <text x='385' y='22' font-size='12' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>MIDDLE COURSE</text>\n  <text x='645' y='22' font-size='12' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>LOWER COURSE</text>\n  <line x1='570' y1='48' x2='610' y2='48' stroke='var(--muted)' stroke-width='2' stroke-dasharray='7 6'/>\n  <text x='618' y='52' font-size='12' fill='var(--muted)' font-family='sans-serif'>graded profile</text>\n  <line x1='570' y1='70' x2='610' y2='70' stroke='var(--ink)' stroke-width='3.5'/>\n  <text x='618' y='74' font-size='12' fill='var(--muted)' font-family='sans-serif'>actual profile</text>\n  <path d='M 70 60 C 180 220, 350 285, 520 306 C 620 316, 690 324, 760 330' fill='none' stroke='var(--muted)' stroke-width='2' stroke-dasharray='7 6'/>\n  <path d='M 70 60 C 110 150, 150 205, 230 240 C 320 278, 420 296, 520 306 C 620 314, 690 320, 760 330' fill='none' stroke='var(--ink)' stroke-width='3.5'/>\n  <circle cx='75' cy='62' r='10' fill='var(--accent)'/>\n  <text x='75' y='66' font-size='11' fill='var(--paper-2)' font-family='sans-serif' text-anchor='middle'>1</text>\n  <circle cx='150' cy='205' r='10' fill='var(--accent)'/>\n  <text x='150' y='209' font-size='11' fill='var(--paper-2)' font-family='sans-serif' text-anchor='middle'>2</text>\n  <circle cx='230' cy='240' r='10' fill='var(--accent)'/>\n  <text x='230' y='244' font-size='11' fill='var(--paper-2)' font-family='sans-serif' text-anchor='middle'>3</text>\n  <circle cx='330' cy='280' r='10' fill='var(--accent)'/>\n  <text x='330' y='284' font-size='11' fill='var(--paper-2)' font-family='sans-serif' text-anchor='middle'>4</text>\n  <circle cx='430' cy='297' r='10' fill='var(--accent)'/>\n  <text x='430' y='301' font-size='11' fill='var(--paper-2)' font-family='sans-serif' text-anchor='middle'>5</text>\n  <circle cx='540' cy='308' r='10' fill='var(--accent)'/>\n  <text x='540' y='312' font-size='11' fill='var(--paper-2)' font-family='sans-serif' text-anchor='middle'>6</text>\n  <circle cx='700' cy='322' r='10' fill='var(--accent)'/>\n  <text x='700' y='326' font-size='11' fill='var(--paper-2)' font-family='sans-serif' text-anchor='middle'>7</text>\n  <text x='30' y='372' font-size='12' fill='var(--ink)' font-family='sans-serif'>1 Source — steep gradient, vertical erosion</text>\n  <text x='330' y='372' font-size='12' fill='var(--ink)' font-family='sans-serif'>2 V-shaped valley, gorge</text>\n  <text x='560' y='372' font-size='12' fill='var(--ink)' font-family='sans-serif'>3 Waterfall, potholes</text>\n  <text x='30' y='396' font-size='12' fill='var(--ink)' font-family='sans-serif'>4 Meanders — cut bank and point bar</text>\n  <text x='330' y='396' font-size='12' fill='var(--ink)' font-family='sans-serif'>5 Oxbow lakes, floodplain</text>\n  <text x='560' y='396' font-size='12' fill='var(--ink)' font-family='sans-serif'>6 Levees   7 Delta</text>\n</svg>"
+    },
+    {
+      "id": "meander-belt",
+      "kind": "diagram",
+      "title": "Anatomy of a meander, and how an oxbow lake is born",
+      "caption": "Left: the corkscrew flow of helicoidal current erodes the outer cut bank and deposits on the inner point bar, so the bend migrates. The narrow strip of land between the two limbs is the neck. Right: a flood has breached the neck, the river has taken the shortcut, and the abandoned loop is sealed at both ends to become an oxbow lake. Notice the natural levees hugging the new channel. Not to scale.",
+      "alt": "Two-panel diagram: a horseshoe-shaped meander loop labelled with cut bank, point bar and neck; and the same loop after the neck is breached, leaving a crescent oxbow lake beside a straighter channel with levees.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Two-panel diagram of a meander bend and the oxbow lake formed when its neck is breached'>\n  <rect x='0' y='0' width='800' height='420' fill='var(--paper-2)'/>\n  <line x1='400' y1='20' x2='400' y2='400' stroke='var(--rule)' stroke-width='1.5' stroke-dasharray='6 6'/>\n  <text x='200' y='32' font-size='13' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>BEFORE — a growing meander</text>\n  <text x='600' y='32' font-size='13' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>AFTER — neck breached, oxbow lake</text>\n  <path d='M 40 340 L 130 340 Q 150 340 150 320 L 150 200 C 150 110, 250 110, 250 200 L 250 320 Q 250 340 270 340 L 360 340' fill='none' stroke='var(--accent)' stroke-width='20' stroke-linecap='round' stroke-linejoin='round'/>\n  <line x1='200' y1='66' x2='200' y2='116' stroke='var(--ink)' stroke-width='1.5'/>\n  <polygon points='200,122 195,110 205,110' fill='var(--ink)'/>\n  <text x='200' y='58' font-size='12' fill='var(--ink)' font-family='sans-serif' text-anchor='middle'>cut bank — erosion</text>\n  <line x1='200' y1='178' x2='200' y2='150' stroke='var(--ink)' stroke-width='1.5'/>\n  <polygon points='200,144 195,156 205,156' fill='var(--ink)'/>\n  <text x='200' y='194' font-size='12' fill='var(--ink)' font-family='sans-serif' text-anchor='middle'>point bar — deposition</text>\n  <line x1='162' y1='300' x2='238' y2='300' stroke='var(--muted)' stroke-width='1.5'/>\n  <polygon points='156,300 168,295 168,305' fill='var(--muted)'/>\n  <polygon points='244,300 232,295 232,305' fill='var(--muted)'/>\n  <text x='200' y='288' font-size='12' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>neck</text>\n  <text x='70' y='382' font-size='12' fill='var(--muted)' font-family='sans-serif'>floodplain</text>\n  <path d='M 420 340 C 500 332, 620 332, 760 340' fill='none' stroke='var(--accent)' stroke-width='20' stroke-linecap='round'/>\n  <path d='M 420 322 C 500 314, 620 314, 760 322' fill='none' stroke='var(--muted)' stroke-width='2'/>\n  <path d='M 420 358 C 500 350, 620 350, 760 358' fill='none' stroke='var(--muted)' stroke-width='2'/>\n  <line x1='450' y1='300' x2='450' y2='316' stroke='var(--muted)' stroke-width='1.5'/>\n  <text x='450' y='292' font-size='12' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>levee</text>\n  <path d='M 520 300 C 520 180, 580 130, 640 130 C 700 130, 740 180, 740 300 C 740 250, 700 200, 640 200 C 580 200, 520 250, 520 300 Z' fill='var(--accent)' opacity='0.3' stroke='var(--accent)' stroke-width='2'/>\n  <line x1='630' y1='104' x2='630' y2='124' stroke='var(--ink)' stroke-width='1.5'/>\n  <polygon points='630,130 625,118 635,118' fill='var(--ink)'/>\n  <text x='630' y='96' font-size='12' fill='var(--ink)' font-family='sans-serif' text-anchor='middle'>oxbow lake</text>\n  <text x='590' y='386' font-size='12' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>new, straighter channel</text>\n</svg>"
+    },
+    {
+      "id": "delta-types",
+      "kind": "diagram",
+      "title": "Three river mouths, three different landforms",
+      "caption": "The same river load produces three different shapes depending on what the sea does with it. Arcuate: sediment builds a broad fan because tides and currents are weak — the Ganga–Brahmaputra and the Godavari. Bird's foot: the river pushes long fingers of sediment out into still, shallow water — the Mississippi. Estuarine: strong tidal scour and a drowned rift-valley mouth sweep the sediment away, so no delta forms — the Narmada and the Tapi. Not to scale.",
+      "alt": "Three side-by-side panels showing an arcuate delta, a bird's foot delta and an estuarine river mouth, each with the river entering from the top and the sea below.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Three panels comparing arcuate, bird foot and estuarine river mouths'>\n  <rect x='0' y='0' width='800' height='420' fill='var(--paper-2)'/>\n  <rect x='20' y='200' width='240' height='180' fill='var(--accent)' opacity='0.12'/>\n  <rect x='280' y='200' width='240' height='180' fill='var(--accent)' opacity='0.12'/>\n  <rect x='540' y='200' width='240' height='180' fill='var(--accent)' opacity='0.12'/>\n  <line x1='20' y1='200' x2='70' y2='200' stroke='var(--ink)' stroke-width='2'/>\n  <line x1='210' y1='200' x2='260' y2='200' stroke='var(--ink)' stroke-width='2'/>\n  <line x1='280' y1='200' x2='330' y2='200' stroke='var(--ink)' stroke-width='2'/>\n  <line x1='470' y1='200' x2='520' y2='200' stroke='var(--ink)' stroke-width='2'/>\n  <line x1='540' y1='200' x2='590' y2='200' stroke='var(--ink)' stroke-width='2'/>\n  <line x1='710' y1='200' x2='780' y2='200' stroke='var(--ink)' stroke-width='2'/>\n  <line x1='140' y1='50' x2='140' y2='172' stroke='var(--accent)' stroke-width='9'/>\n  <path d='M 70 200 C 70 290, 210 290, 210 200 Z' fill='var(--accent)' opacity='0.35' stroke='var(--accent)' stroke-width='2'/>\n  <line x1='140' y1='176' x2='95' y2='262' stroke='var(--accent)' stroke-width='3'/>\n  <line x1='140' y1='176' x2='120' y2='278' stroke='var(--accent)' stroke-width='3'/>\n  <line x1='140' y1='176' x2='140' y2='286' stroke='var(--accent)' stroke-width='3'/>\n  <line x1='140' y1='176' x2='160' y2='278' stroke='var(--accent)' stroke-width='3'/>\n  <line x1='140' y1='176' x2='185' y2='262' stroke='var(--accent)' stroke-width='3'/>\n  <text x='140' y='70' font-size='11' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>land</text>\n  <text x='45' y='370' font-size='11' fill='var(--muted)' font-family='sans-serif'>sea</text>\n  <text x='140' y='404' font-size='12' fill='var(--ink)' font-family='sans-serif' text-anchor='middle'>Arcuate — Ganga–Brahmaputra, Godavari</text>\n  <line x1='400' y1='50' x2='400' y2='180' stroke='var(--accent)' stroke-width='9'/>\n  <path d='M 368 200 L 432 200 L 400 232 Z' fill='var(--accent)' opacity='0.35' stroke='var(--accent)' stroke-width='2'/>\n  <line x1='400' y1='190' x2='352' y2='300' stroke='var(--accent)' stroke-width='5'/>\n  <line x1='400' y1='190' x2='400' y2='322' stroke='var(--accent)' stroke-width='5'/>\n  <line x1='400' y1='190' x2='448' y2='300' stroke='var(--accent)' stroke-width='5'/>\n  <text x='400' y='70' font-size='11' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>land</text>\n  <text x='305' y='370' font-size='11' fill='var(--muted)' font-family='sans-serif'>sea</text>\n  <text x='400' y='404' font-size='12' fill='var(--ink)' font-family='sans-serif' text-anchor='middle'>Bird's foot — Mississippi</text>\n  <path d='M 640 50 L 662 50 L 712 200 L 588 200 Z' fill='var(--accent)' opacity='0.35' stroke='var(--accent)' stroke-width='2'/>\n  <text x='660' y='70' font-size='11' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>land</text>\n  <text x='565' y='370' font-size='11' fill='var(--muted)' font-family='sans-serif'>sea</text>\n  <text x='660' y='404' font-size='12' fill='var(--ink)' font-family='sans-serif' text-anchor='middle'>Estuarine — Narmada, Tapi</text>\n</svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The night the Kosi changed its mind",
+    "body": "On 18 August 2008, the Kosi — a river that had been held between embankments for half a century — broke through its eastern embankment near Kusaha, just inside Nepal. It did not simply flood. It changed course, swinging east across a belt of land it had not occupied for decades, and for months it ran through districts that had no embankments at all: Supaul, Saharsa, Madhepura, Araria, Purnia. Millions were displaced. The lesson was not that embankments are useless, but that a river's course is a temporary arrangement. The Kosi had migrated across its own fan by well over a hundred kilometres in the preceding two centuries. It did so again the moment the constraint failed."
+  },
+  "exam": {
+    "prelims": [
+      "Discharge (Q) = cross-sectional area × velocity, measured in cumecs. Indian rivers are monsoon-fed, so peak discharge falls in August–September and the low-flow season is April–May.",
+      "Base level: the ultimate base level is sea level; local base levels include lakes, reservoirs and resistant rock bands. A fall in base level rejuvenates the river, producing knick points and river terraces.",
+      "Oxbow lakes form when a meander neck is breached during a flood and the abandoned loop is sealed at both ends. In the Ganga plain they are known as beels or baors.",
+      "Deltas require a heavy sediment load, a shallow shelf, weak tides and currents, and a sheltered or subsiding basin. The Narmada and Tapi form estuaries, not deltas, because of rift-valley mouths and strong tidal scour.",
+      "Alluvial fans form where a steep stream meets a plain; the coalesced fans along the Himalayan foothills make up the Bhabar and Terai belt.",
+      "A graded profile is concave-up and represents a balance between erosion and deposition — a tendency, not a permanent state."
+    ],
+    "mains": [
+      "Explain how the interplay of erosion, transport and deposition produces the characteristic landforms of a river's upper, middle and lower courses. Illustrate your answer with Indian examples.",
+      "Recurrent flooding in the Kosi and Brahmaputra basins is as much a consequence of human intervention as of rainfall. Critically examine this statement and evaluate the case for shifting from flood control to flood management."
+    ],
+    "keyTerms": [
+      {
+        "term": "Discharge",
+        "meaning": "The volume of water passing a river cross-section per second; the product of channel cross-sectional area and mean velocity, measured in cumecs."
+      },
+      {
+        "term": "Base level",
+        "meaning": "The lowest level to which a river can erode; ultimately sea level, but locally a lake, reservoir or resistant rock band."
+      },
+      {
+        "term": "Graded profile",
+        "meaning": "The smooth concave-up long profile a river tends towards when its energy is just sufficient to transport its load, with no net erosion or deposition."
+      },
+      {
+        "term": "Competence and capacity",
+        "meaning": "Competence is the largest particle a river can carry at a given velocity; capacity is the total load it can carry. Both fall as velocity falls."
+      },
+      {
+        "term": "Cut bank and point bar",
+        "meaning": "The eroding outer bank of a meander bend and the depositing inner bank with its gently sloping slip-off slope."
+      },
+      {
+        "term": "Oxbow lake",
+        "meaning": "A crescent-shaped lake formed when a meander neck is breached and the abandoned loop is sealed by deposition at both ends."
+      },
+      {
+        "term": "Natural levee",
+        "meaning": "A low ridge of coarse sediment built along a channel edge where floodwater first loses velocity as it leaves the channel."
+      },
+      {
+        "term": "River capture (beheading)",
+        "meaning": "The diversion of a weaker river's headwaters into a more vigorously eroding neighbour, leaving a misfit stream, an elbow of capture and a wind gap."
+      }
+    ]
+  },
+  "recap": [
+    "A river is a flow, not a body of water. Its work is set by discharge — cross-sectional area times velocity — and Indian rivers swing between a dry-season trickle and a monsoon peak.",
+    "The long profile is concave-up, limited below by base level and tending towards a graded profile. A knick point marks where the river has not yet caught up with a change in base level.",
+    "Erosion has four modes (hydraulic action, abrasion, attrition, solution) and transport has four (traction, saltation, suspension, solution). Deposition is simply what happens when velocity, and therefore competence and capacity, fall.",
+    "The upper course cuts down — V-shaped valleys, gorges, waterfalls, potholes, headward erosion and river capture. The middle course cuts sideways — meanders, cut banks, point bars, oxbow lakes, floodplains and levees.",
+    "At the mountain front the load drops as an alluvial fan (the Bhabar and Terai); at the sea it drops as a delta, but only if sediment supply beats tidal scour and subsidence — which is why the Narmada and Tapi have estuaries instead.",
+    "Floods are a discharge problem with a basin problem attached. Embankments buy time but raise the bed, which is why the language has shifted from flood control to flood management."
+  ],
+  "nextUp": "Water is only one of four sculptors. Next time we slow the clock down to a thousand years a step and watch ice do the same job with far blunter tools — glaciers that pluck and grind rather than dissolve and swirl. You will meet cirques, arêtes and horns carved out of solid rock, U-shaped valleys that make river valleys look like scratches, hanging valleys and fjords, and the great trains of debris — moraines, drumlins, eskers and outwash plains — that a melting ice sheet leaves behind like a signature. And because the Himalaya is still glaciated, we will end with a live question: what happens when those glaciers retreat, and what is a GLOF?",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "River",
+      "href": "https://en.wikipedia.org/wiki/River",
+      "kind": "wiki"
+    },
+    {
+      "label": "Glacier",
+      "href": "https://en.wikipedia.org/wiki/Glacier",
+      "kind": "wiki"
+    },
+    {
+      "label": "Aeolian processes",
+      "href": "https://en.wikipedia.org/wiki/Aeolian_processes",
+      "kind": "wiki"
+    },
+    {
+      "label": "Coast",
+      "href": "https://en.wikipedia.org/wiki/Coast",
+      "kind": "wiki"
+    },
+    {
+      "label": "Karst",
+      "href": "https://en.wikipedia.org/wiki/Karst",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-landforms",
+    "unitTitle": "Landforms: The Signature of Water, Ice, Wind and Sea",
+    "lessonId": "geo-landforms-1",
+    "lessonNumber": 1,
+    "lessonCount": 5,
+    "seriesLessonNumber": 13,
+    "syllabusNode": "Geography — Geomorphic processes and landforms"
+  },
+  "handoff": {
+    "covered": [
+      "The River as a System: Water, Discharge and the Long Profile",
+      "Three Jobs, One Rule: Erosion, Transport and Deposition",
+      "The Upper Course: Cutting Downwards",
+      "The Middle Course: Meanders, Oxbows and Floodplains",
+      "The Lower Course and the Mouth: Fans, Deltas and Estuaries",
+      "Floods and River Management"
+    ],
+    "next": "Ice at Work: Glacial Landforms — glaciers as systems; accumulation and ablation; erosion by plucking and abrasion; cirques, arêtes, horns, U-shaped valleys, hanging valleys and fjords; moraines, drumlins, eskers, kames and outwash plains; glacial lakes; past glaciation and climate evidence; Himalayan glaciers and GLOFs.",
+    "notes": "Three new figures were built. 'river-long-profile' is the master figure for any long profile, base level, graded profile, knick point or rejuvenation question — the deliberate design choice is that the solid actual profile sits BELOW the dashed graded curve in the upper course, which is the visual proof that a knick point exists; use it to teach that a graded profile is a tendency, not a state. 'meander-belt' is a two-panel before/after; the left panel doubles as the cut bank / point bar / neck diagram and the right panel carries the oxbow lake and levees, so it can be cropped into two separate figures if a revision piece needs only one. 'delta-types' is the three-panel comparison and should be shown alongside the Narmada–Tapi estuary point, because the whole lesson of the figure is that the same load gives three different landforms depending on tidal scour and shelf depth. Callbacks paid: the Himalayan foothills (Bhabar and Terai) reuse the Himalayan-alluvium thread from the soil lesson, and the Indo-Gangetic plain as one enormous floodplain closes the loop on the alluvium-to-soil chain. Deliberately NOT done: drainage patterns (dendritic, trellis, radial) and drainage basin morphometry, which belong to a separate lesson; the detailed classification of Indian rivers by origin and regime; the Hjulström curve beyond a one-line mention of clay cohesion; and any quantitative sediment-yield figures. The Lehmann-to-Tharp women-in-science thread and the Coriolis preview from Lesson 4 both remain unpaid. The Yamuna-capture hypothesis was flagged as a hypothesis in the text and must stay flagged — do not let a revision piece harden it into fact."
+  }
+}

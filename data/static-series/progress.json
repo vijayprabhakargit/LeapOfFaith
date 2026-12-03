@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-02T03:18:02.293Z",
+  "updatedAt": "2026-12-03T06:25:52.821Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -62,28 +62,29 @@
       "lessonId": "geo-rocks-3",
       "unitId": "geo-rocks-weathering",
       "date": "2026-12-02"
+    },
+    {
+      "lessonId": "geo-landforms-1",
+      "unitId": "geo-landforms",
+      "date": "2026-12-03"
     }
   ],
   "current": {
     "unitId": "geo-landforms",
-    "lessonId": "geo-landforms-1"
+    "lessonId": "geo-landforms-2"
   },
   "lastHandoff": {
-    "date": "2026-12-02",
-    "lessonId": "geo-rocks-3",
+    "date": "2026-12-03",
+    "lessonId": "geo-landforms-1",
     "covered": [
-      "Soil as regolith plus life, water, air and time; the five soil-forming factors (parent rock, climate, organisms, relief, time) and Jenny's CLORPT shorthand; active versus passive factors",
-      "Parent-rock control with Indian examples (Deccan basalt to regur, granite and gneiss to red soils, Himalayan alluvium to the Indo-Gangetic plain)",
-      "Climate as the dominant factor, using the temperature–moisture grid",
-      "The soil profile: O, A, B, C and R horizons; eluviation, illuviation and the solum",
-      "Soil texture (sand, silt, clay, loam) and soil structure (peds, granular, blocky, prismatic, platy); compaction",
-      "Humus as a colloid — water retention, nutrient storage, aggregate stability; and the tropical paradox of thin humus under dense forest",
-      "Leaching versus calcification; laterite and podzol on one side, kankar and pedocal on the other; irrigation-induced salinisation in Punjab, Haryana and the Indira Gandhi Canal command",
-      "Soil erosion (splash, sheet, rill, gully; Chambal ravines; wind erosion in the Thar), its food-security and reservoir-siltation consequences, and conservation measures (contour ploughing, terracing, contour bunding, check dams, strip cropping, shelter belts, mulching, zero tillage, watershed management)",
-      "The Green Revolution's soil legacy — nitrogen skew, micronutrient deficiency, falling organic carbon, waterlogging and salinity, compaction, residue burning — and the Soil Health Card scheme (2015)",
-      "A preview only of India's eight major soil types"
+      "The River as a System: Water, Discharge and the Long Profile",
+      "Three Jobs, One Rule: Erosion, Transport and Deposition",
+      "The Upper Course: Cutting Downwards",
+      "The Middle Course: Meanders, Oxbows and Floodplains",
+      "The Lower Course and the Mouth: Fans, Deltas and Estuaries",
+      "Floods and River Management"
     ],
-    "next": "Rivers at Work: Fluvial Landforms — the hydrological cycle and river discharge; erosion, transport and deposition; V-shaped valleys, gorges, waterfalls, potholes, meanders, oxbow lakes, floodplains, levees, deltas, alluvial fans and cones; base level; graded profile; river capture; floods and river management; Indian examples (Ganga, Brahmaputra, Godavari).",
-    "notes": "Opened by taking the regolith and saprolite from Lesson 11 Section 5 as the parent material of soil — the handoff worked again and is worth repeating. Three new figures were built. 'soil-profile' is the master figure for any horizon, profile, eluviation/illuviation or kankar question. 'soil-climate' is a deliberate sibling of the 'weathering-climate' grid from Lesson 11 — show the two side by side in any revision piece, because the same axes explain both weathering and soil formation. 'terrace-contour' is the before/after slope-treatment figure; reuse it for soil conservation, watershed management and landslide-mitigation questions. Callbacks paid: Deccan basalt to regur, granite and gneiss to red soils, Himalayan alluvium to the Indo-Gangetic plain, and the weathering-climate grid to the climate factor in soil formation. Deliberately NOT done: the detailed eight-fold classification of Indian soils (previewed only — it belongs to a later lesson), soil taxonomy orders (entisols, alfisols, vertisols) beyond a passing mention, soil microbiology, soil pH and cation-exchange chemistry beyond the one-line description of humus as a colloid, and any quantitative treatment of soil-loss equations. The Lehmann-to-Tharp women-in-science thread remains unpaid and still belongs in a revision piece or the interior-of-the-Earth lesson. The Coriolis preview from Lesson 4 also remains unpaid and belongs to atmospheric circulation."
+    "next": "Ice at Work: Glacial Landforms — glaciers as systems; accumulation and ablation; erosion by plucking and abrasion; cirques, arêtes, horns, U-shaped valleys, hanging valleys and fjords; moraines, drumlins, eskers, kames and outwash plains; glacial lakes; past glaciation and climate evidence; Himalayan glaciers and GLOFs.",
+    "notes": "Three new figures were built. 'river-long-profile' is the master figure for any long profile, base level, graded profile, knick point or rejuvenation question — the deliberate design choice is that the solid actual profile sits BELOW the dashed graded curve in the upper course, which is the visual proof that a knick point exists; use it to teach that a graded profile is a tendency, not a state. 'meander-belt' is a two-panel before/after; the left panel doubles as the cut bank / point bar / neck diagram and the right panel carries the oxbow lake and levees, so it can be cropped into two separate figures if a revision piece needs only one. 'delta-types' is the three-panel comparison and should be shown alongside the Narmada–Tapi estuary point, because the whole lesson of the figure is that the same load gives three different landforms depending on tidal scour and shelf depth. Callbacks paid: the Himalayan foothills (Bhabar and Terai) reuse the Himalayan-alluvium thread from the soil lesson, and the Indo-Gangetic plain as one enormous floodplain closes the loop on the alluvium-to-soil chain. Deliberately NOT done: drainage patterns (dendritic, trellis, radial) and drainage basin morphometry, which belong to a separate lesson; the detailed classification of Indian rivers by origin and regime; the Hjulström curve beyond a one-line mention of clay cohesion; and any quantitative sediment-yield figures. The Lehmann-to-Tharp women-in-science thread and the Coriolis preview from Lesson 4 both remain unpaid. The Yamuna-capture hypothesis was flagged as a hypothesis in the text and must stay flagged — do not let a revision piece harden it into fact."
   }
 }

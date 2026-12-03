@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T06:32:39.984Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-27",
+  "windowEnd": "2026-12-03",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Constitution (106th Amendment) Act, 2023:\n1. It inserted Articles 330A and 332A into the Constitution.\n2. It provides for 33 per cent reservation for women in the Lok Sabha and the State Legislative Assemblies.\n3. It came into force immediately upon enactment.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The 106th Amendment inserted Articles 330A and 332A and provides 33 per cent reservation for women in the Lok Sabha and State Legislative Assemblies. However, it is to be operationalised after the first census following the amendment and the subsequent delimitation, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the Index of Eight Core Industries (ICI):\n1. It is released by the Office of the Economic Adviser, DPIIT.\n2. It has a combined weight of about 40.27 per cent in the Index of Industrial Production.\n3. It includes manufacturing as one of the eight core industries.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The eight core industries are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity; manufacturing is not one of them. The ICI is released by the Office of the Economic Adviser, DPIIT, and has a combined weight of about 40.27 per cent in the IIP.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding Spain's Climate Change and Energy Transition Law:\n1. It commits Spain to carbon neutrality by 2050.\n2. It was enacted in 2021.\n3. It is relevant to the European Union's climate policy.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "All three",
+        "Only two",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The brief notes that Spain's 2021 Climate Change and Energy Transition Law commits the country to carbon neutrality by 2050 and makes the incoming government's energy stance significant for EU climate policy. All three statements are therefore correct.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Ras Isa, recently in the news in the context of West Asia tensions, is a port located in which one of the following countries?",
+      "options": [
+        "Saudi Arabia",
+        "Oman",
+        "Djibouti",
+        "Yemen"
+      ],
+      "answer": 3,
+      "explanation": "The Saudi-led coalition struck the Houthi-held Red Sea oil terminal at Ras Isa, which is located in Yemen. The brief specifically mentions Ras Isa as a Houthi-held port in Yemen.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Vande Mataram — published in Anandamath\n2. Jana Gana Mana — adopted as national anthem on 24 January 1950\n3. National Song — accorded equal status with the national anthem by the Constituent Assembly President's statement\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Vande Mataram was published in Bankim Chandra Chattopadhyay's Anandamath (1882). The Constituent Assembly President's statement of 24 January 1950 gave Vande Mataram equal status with Jana Gana Mana, the national anthem. All three pairs are correctly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: Nvidia designs AI accelerators but does not fabricate them itself.\nStatement-II: Nvidia is a fabless semiconductor company that outsources fabrication to foundries such as TSMC.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Nvidia is a fabless chip designer: it designs AI accelerators and outsources manufacturing to foundries such as TSMC. Statement-II therefore correctly explains why Statement-I is true.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The name 'BrahMos' is derived from the names of which two rivers?",
+      "options": [
+        "Brahmaputra and Moscow",
+        "Brahmaputra and Moskva",
+        "Brahmaputra and Volga",
+        "Brahmaputra and Danube"
+      ],
+      "answer": 1,
+      "explanation": "BrahMos Aerospace is an India–Russia joint venture, and the name combines the Brahmaputra and Moskva rivers. The brief on the UAE's proposed BrahMos purchase notes this derivation.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the anti-defection law:\n1. The Tenth Schedule was inserted by the 52nd Constitutional Amendment Act, 1985.\n2. The decision of the Speaker on disqualification under the Tenth Schedule is subject to judicial review.\n3. A member who voluntarily gives up membership of his party is not liable to disqualification under the Tenth Schedule.\nWhich of the statements given above is/are NOT correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "3 only"
+      ],
+      "answer": 3,
+      "explanation": "Statements 1 and 2 are correct: the Tenth Schedule was inserted by the 52nd Amendment, and the Speaker's decision is subject to judicial review. Voluntarily giving up party membership is a ground for disqualification, so statement 3 is not correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "Which one of the following best explains the recent shift of global garment orders from Bangladesh to India?",
+      "options": [
+        "Bangladesh's withdrawal from the WTO",
+        "India's imposition of tariffs on Bangladesh",
+        "Political unrest and supply disruptions in Bangladesh",
+        "A European Union ban on Bangladeshi garments"
+      ],
+      "answer": 2,
+      "explanation": "The brief reports that global fashion brands shifted garment orders from unrest-hit Bangladesh to India. This reflects supply-chain disruption caused by political unrest in Bangladesh, not a WTO withdrawal or an EU ban.",
+      "topic": "Economy"
+    },
+    {
+      "id": 10,
+      "question": "The Siang river is known as which one of the following in Bangladesh?",
+      "options": [
+        "Jamuna",
+        "Padma",
+        "Meghna",
+        "Teesta"
+      ],
+      "answer": 0,
+      "explanation": "The Siang is the Arunachal Pradesh stretch of the Brahmaputra; the river is called Yarlung Tsangpo in Tibet and Jamuna in Bangladesh. The brief on the Siang hydroproject notes this naming sequence.",
+      "topic": "Geography"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Constitution (132nd Amendment) Bill, 2026:\n1. It is linked to the delimitation of Lok Sabha seats.\n2. It seeks to extend the freeze on the proportion of seats allotted to States until 2051.\n3. It can be passed by a simple majority of members present and voting in each House.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The 132nd Amendment Bill is a Constitution Amendment Bill linked to delimitation and proposes to freeze State-wise seat proportions until 2051. Being a Constitution Amendment, it requires a special majority, not a simple majority, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding Warren Buffett:\n1. He was the chairman of Berkshire Hathaway.\n2. He was popularly known as the 'Oracle of Omaha'.\n3. He was the sole founder of the Giving Pledge.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "Buffett chaired Berkshire Hathaway and was popularly called the 'Oracle of Omaha'. The Giving Pledge was launched in 2010 by Bill Gates, Melinda French Gates and Warren Buffett, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Which one of the following countries recently deployed troops to Saudi Arabia amid West Asia tensions?",
+      "options": [
+        "Pakistan",
+        "Iran",
+        "Turkey",
+        "Egypt"
+      ],
+      "answer": 0,
+      "explanation": "The brief reports that Pakistan's Inter-Services Public Relations announced a troop deployment to Saudi Arabia, with a send-off ceremony on November 29. This followed a Saudi-led alliance meeting in Islamabad.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the Montreal Protocol:\n1. It is an international treaty for the protection of the ozone layer.\n2. The Kigali Amendment to the Protocol provides for the phase-down of hydrofluorocarbons.\n3. India is not a party to the Montreal Protocol.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The Montreal Protocol protects the ozone layer, and its Kigali Amendment phases down hydrofluorocarbons, which are short-lived climate pollutants. India is a party to the Montreal Protocol, so statement 3 is incorrect.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Delimitation Commissions were constituted in which one of the following sets of years?",
+      "options": [
+        "1951, 1961, 1971, 2001",
+        "1952, 1963, 1973, 2002",
+        "1952, 1962, 1972, 2002",
+        "1951, 1963, 1973, 2001"
+      ],
+      "answer": 1,
+      "explanation": "The brief notes that Delimitation Commissions were constituted in 1952, 1963, 1973 and 2002. The 84th Amendment later froze seat readjustment on the 1971 census until the first census after 2026.",
+      "topic": "Polity & Governance"
+    }
+  ]
+}
