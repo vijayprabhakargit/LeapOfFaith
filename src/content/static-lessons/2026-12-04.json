@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T03:14:04.845Z",
+  "title": "Ice at Work: Glacial Landforms",
+  "subtitle": "A glacier is a river that forgot how to hurry — and it leaves behind a landscape no river could ever carve.",
+  "readMinutes": 14,
+  "hook": "Pick up a handful of glacial till and you are holding a letter from a climate that no longer exists. Ice is the slowest of the geomorphic agents and the most destructive: it does not flow around obstacles, it removes them. In this lesson we learn to read the landscape it leaves behind — from the sharp horns of the high Himalaya to the boulder-strewn plains of northern Europe — and to understand why a warming Himalaya is turning that same ice into a hazard.",
+  "sections": [
+    {
+      "heading": "A River That Forgot How to Hurry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last week we followed a river from its source to the sea and watched it cut a V-shaped valley, meander across a plain and build a delta. Now imagine the same journey made by something that cannot hurry: a glacier. A glacier is a mass of ice, formed on land by the compaction and recrystallisation of snow, that is thick enough to move under its own weight. Notice the phrase 'on land'. A frozen lake sits still; a glacier flows. That single distinction — ice that moves — is what makes it a geomorphic agent rather than a curiosity."
+        },
+        {
+          "type": "paragraph",
+          "text": "Glaciers exist where more snow falls in winter than melts in summer. That balance point defines the snowline, and the snowline is not a fixed altitude: it rises as you move towards the equator and falls as you move towards the poles. In the Himalaya it sits roughly between 4,300 metres in the wetter east and 5,500 metres in the drier west — which is why the Siachen, Gangotri, Zemu and Milam glaciers all sit high above the valleys their meltwater feeds. The Siachen, in the Karakoram, is among the longest glaciers anywhere outside the polar regions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Geographers divide glaciers into two broad families. Valley glaciers — also called alpine or mountain glaciers — are confined by topography: they occupy pre-existing valleys and flow down them like a very slow river. Ice sheets are unconfined: they bury the landscape entirely and flow outwards in all directions. Greenland and Antarctica are the only two ice sheets left today. India has no ice sheet, but it has thousands of valley glaciers in the Karakoram, the Great Himalaya and the trans-Himalaya, and the Geological Survey of India has been inventorying them for decades."
+        },
+        {
+          "type": "paragraph",
+          "text": "Think of a glacier as a system with a budget. The inputs are snowfall, avalanches and wind-blown snow; the outputs are melting, sublimation and calving. The upper part of the glacier, where inputs exceed outputs, is the zone of accumulation. The lower part, where outputs exceed inputs, is the zone of ablation. The altitude at which the two balance is the equilibrium line altitude, or ELA. If accumulation outruns ablation over many years, the glacier thickens and its snout advances. If ablation wins, the snout retreats."
+        },
+        {
+          "type": "figure",
+          "figureId": "glacier-budget"
+        },
+        {
+          "type": "callout",
+          "title": "The trap that catches students every year",
+          "text": "A retreating glacier is not a glacier flowing backwards. The ice is still moving downhill — always. What retreats is the snout, because melting at the terminus is removing ice faster than the accumulation zone can replace it. The glacier is a conveyor belt: ice is manufactured at the top and destroyed at the bottom. Change the speed of either end and the position of the snout changes, but the belt keeps moving in the same direction.",
+          "tone": "warning"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Two Tools: Plucking and Abrasion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A river erodes with water, which is soft. A glacier erodes with ice that is loaded with rock, which is not. Two processes do the work. The first is plucking, or quarrying: meltwater at the glacier bed seeps into cracks in the bedrock and refreezes. The ice now grips the rock. When the glacier moves, it tears the block away and carries it off. Plucking works best on jointed, fractured rock — which is why glacial erosion is so selective, quarrying some beds and leaving others almost untouched."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second is abrasion. The rock fragments embedded in the base and sides of the ice act like coarse sandpaper, grinding the bed as the glacier drags them along. Abrasion produces three signatures you should be able to name. Rock flour — the finest product — turns meltwater a milky grey, which is why glacial streams look like diluted milk. Striations are the scratches cut into bedrock, and their direction tells you which way the ice flowed. And a roche moutonnée — a bedrock hummock with a gently abraded upstream side and a jagged, plucked downstream side — is a compass needle carved in stone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice the difference in geometry. A river cuts downwards along a line, and its load is limited by what the current can carry. A glacier occupies the entire cross-section of its valley and grinds the floor and both walls at once. That is the single most important sentence in this lesson, because it explains almost every difference between a river valley and a glacial valley that we are about to see."
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Carving the High Country: Cirques, Arêtes and Horns",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Start at the top. A cirque — also called a corrie in Scotland and a cwm in Wales — is a steep-walled, bowl-shaped hollow carved into a mountainside at the head of a glacier. It forms because plucking and freeze-thaw attack the headwall while abrasion deepens the floor. When the ice melts, the hollow fills with water and becomes a tarn. In the Indian Himalaya, Hemkund Sahib in Chamoli district sits beside exactly such a lake, and the high cirques of the Kumaon and Garhwal ranges hold dozens more."
+        },
+        {
+          "type": "paragraph",
+          "text": "When two cirques eat into the same mountain from opposite sides, the ridge between them is narrowed into a sharp, saw-toothed crest called an arête. When three or more cirques cut back into a single massif, the arêtes meet at a point, and what remains is a horn — a steep, pyramid-shaped peak. The Matterhorn in the Alps is the textbook example; the same geometry produces the needle-like summits of the high Himalaya. Below the cirques the glacier carves a trough, and where the bedrock is harder it leaves a rock step, or riegel, over which the ice spills as an icefall."
+        },
+        {
+          "type": "figure",
+          "figureId": "alpine-glacier"
+        },
+        {
+          "type": "paragraph",
+          "text": "All of this happens above the snowline, in country that is difficult to reach and easy to misread. Which is why the map is your friend. On a topographic sheet, a cirque appears as a tight cluster of contours around a hollow, an arête as a hairline ridge with contours crowding on both sides, and a horn as a small closed loop surrounded by steep gradients. Learn to see the ice in the contours and the landform becomes obvious."
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "The Valley with a Different Accent",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now the comparison that examiners love. A river valley in its upper course is V-shaped: narrow, winding, with interlocking spurs that the river has to go around. A glacial valley is U-shaped: broad-floored, with steep, straight walls and spurs that have been sliced off — truncated spurs — because the ice did not go around them, it removed them. The valley is also straighter, because ice fills the whole trough and smooths out the bends."
+        },
+        {
+          "type": "figure",
+          "figureId": "v-vs-u-valley"
+        },
+        {
+          "type": "callout",
+          "title": "One sentence to remember",
+          "text": "A river cuts a line; a glacier carves a trough. Everything else — the V versus the U, the interlocking spur versus the truncated spur, the winding course versus the straight one — follows from that single difference in geometry.",
+          "tone": "exam"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two more features follow from the same logic. When a small tributary glacier joins a much larger trunk glacier, it cannot cut its floor down to the level of the trunk. The trunk is thicker, and it erodes deeper. So when the ice melts, the tributary valley is left hanging high above the main valley floor — a hanging valley. The stream that flows in it now has to fall, and it does so as a waterfall. Picture a side street that ends in a flight of steps above the main road: that is a hanging valley."
+        },
+        {
+          "type": "paragraph",
+          "text": "Push the same idea to the coast. If the sea invades a glacial trough, the result is a fjord — a deep, steep-sided, narrow inlet with a shallow sill at its mouth, formed by the moraine the glacier dumped at its snout. Norway's Sognefjord, New Zealand's Milford Sound and the fjords of Chile, Greenland and Antarctica are all drowned glacial valleys. India has no true fjords, but the upper Bhagirathi valley above Gangotri, and the valleys that drain the Zemu and the Siachen, carry the same broad, steep-walled signature."
+        },
+        {
+          "type": "paragraph",
+          "text": "One last tell-tale: the misfit stream. A small, gentle stream flowing in a valley far too large for it is a valley that was carved by something bigger — almost always ice. The stream is a relic, occupying a trough it could never have made."
+        }
+      ],
+      "refs": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "heading": "What the Ice Leaves Behind: Moraines, Drumlins, Eskers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Glaciers are not only destroyers. When the ice melts, it drops everything it was carrying. The material dumped directly by ice is called till, or boulder clay: an unsorted, unstratified mixture of clay, sand, gravel and boulders, with no regard for size. Material that is washed out by meltwater and then deposited is different: it is sorted and stratified, because water can carry small particles further than large ones. Hold on to that distinction — unsorted means ice, sorted means water — and half the questions in this section answer themselves."
+        },
+        {
+          "type": "paragraph",
+          "text": "A moraine is simply a landform made of till. Lateral moraines run along the sides of the glacier, built from rockfall off the valley walls. When two glaciers join, their two lateral moraines merge into a single medial moraine running down the middle of the combined ice. A terminal moraine is the ridge dumped across the snout at the glacier's maximum extent — it is the glacier's high-water mark. And if the ice pauses on its retreat, it leaves a smaller ridge behind the terminal moraine: a recessional moraine. A continuous sheet of till spread beneath the ice is called ground moraine."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other deposits are built by meltwater. A drumlin is a streamlined, oval mound of till, blunt end pointing upstream and tapering downstream, so that a field of drumlins — 'basket-of-eggs topography' — tells you the direction the ice was flowing. An esker is a long, winding ridge of sand and gravel, deposited by a stream flowing in a tunnel beneath or inside the ice; when the ice melts, the tunnel's filling is left standing as a ridge. A kame is a mound of similar material dropped at the ice margin. And beyond the terminal moraine, meltwater spreads the finest material into a broad, gently sloping outwash plain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two smaller details are worth remembering. Kettle holes are hollows left when buried blocks of ice melt out. And varves — the paired light-and-dark layers of clay laid down each year in a glacial lake — are a calendar. Count the varves and you can date the retreat of the ice. It is one of the simplest climate archives in geology."
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Reading the Ice Age — and Watching the Himalaya",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put all of this together and you have a tool for reading the past. During the Pleistocene, ice sheets repeatedly covered much of Europe and North America, and valley glaciers extended far below their present limits. They left erratics — boulders carried far from their parent rock — scattered across the Jura and the plains of northern Europe, striations on bedrock, till sheets, drumlins and the U-shaped valleys of Britain, Scandinavia and the Alps. When Louis Agassiz argued in 1840 that these features proved a former 'Ice Age', he was reading the landscape exactly as we are learning to read it."
+        },
+        {
+          "type": "paragraph",
+          "text": "India has its own ancient record. The Talchir boulder beds of the Permo-Carboniferous, found in the Son, Mahanadi and Godavari basins, are tillites — lithified glacial till, complete with striated pebbles and dropstones — the debris of a Gondwanan ice sheet that covered Peninsular India roughly 300 million years ago. The Himalaya, by contrast, carries a much younger record: moraines, cirques and glacial troughs that mark repeated advances and retreats through the Quaternary."
+        },
+        {
+          "type": "paragraph",
+          "text": "Today the same landforms are being made — and unmade — in the Himalaya. As glaciers retreat, meltwater collects behind the loose moraine ridges at their snouts, forming proglacial lakes. These moraine dams are weak: they are piles of unsorted rubble, not concrete. If an avalanche, a rockfall, a calving ice mass or an earthquake disturbs them, or if water simply seeps through and weakens them, the dam can fail catastrophically. The result is a glacial lake outburst flood, or GLOF: a wall of water, mud and boulders released in minutes, racing down the valley."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two Indian examples fix the idea. In June 2013, the Chorabari lake above Kedarnath — a moraine-dammed lake — breached during exceptionally heavy rain, and the flood that swept down the Mandakini valley caused devastation around the shrine. In October 2023, South Lhonak Lake in North Sikkim burst, sending a surge down the Teesta that destroyed the Chungthang dam and swept away bridges and roads far downstream. Neither event was a freak of nature alone: both were the logical outcome of a warming, melting, destabilising glacial system."
+        },
+        {
+          "type": "callout",
+          "title": "Why the GLOF hazard is growing",
+          "text": "Three reasons, and you should be able to list them. First, warming means more meltwater and more, larger proglacial lakes. Second, retreating glaciers are exposing steep, unconsolidated moraine slopes that are prone to collapse. Third — and most often forgotten — more people, roads, hydropower projects and pilgrims are moving into these valleys, so the same flood now meets far more exposure. The response has to be equally threefold: inventory and monitor the lakes, install early-warning systems and siphon or drain the most dangerous ones, and regulate what we build in the path of a flood that has not happened yet.",
+          "tone": "warning"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "alpine-glacier",
+      "kind": "diagram",
+      "title": "The alpine glacier system in long profile",
+      "caption": "Read this from left to right, the way the ice flows. The horn and arête are the high ground left standing between cirques; the cirque is the bowl at the head, with a tarn in its floor; the glacier tongue carries lateral moraines along its edges and a medial moraine down its middle where a tributary joins; the terminal moraine marks the snout; and beyond it meltwater spreads the outwash plain. Notice that the glacier is a conveyor belt — ice is added at the head and lost at the snout.",
+      "alt": "Schematic long profile of an alpine glacier showing a horn, arête, cirque with tarn, glacier tongue, lateral and medial moraines, terminal moraine and outwash plain.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 460\" role=\"img\" aria-label=\"Long profile of an alpine glacier system with horn, arete, cirque, tarn, glacier tongue, moraines and outwash plain\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"460\" fill=\"var(--paper-2)\"/><path d=\"M 0 440 L 0 220 L 40 150 L 110 80 L 150 140 L 200 175 L 240 130 L 270 120 L 300 160 L 330 215 L 400 225 L 430 205 L 500 240 L 600 285 L 700 320 L 800 350 L 800 440 Z\" fill=\"var(--rule)\" fill-opacity=\"0.45\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M 540 50 Q 570 140 600 235\" stroke=\"var(--accent)\" stroke-width=\"34\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.45\"/><path d=\"M 380 182 L 430 165 L 500 200 L 600 245 L 700 280 L 700 320 L 600 285 L 500 240 L 430 205 L 380 222 Z\" fill=\"var(--accent)\" fill-opacity=\"0.35\" stroke=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M 380 178 L 430 161 L 500 196 L 600 241 L 700 276\" stroke=\"var(--muted)\" stroke-width=\"4\" stroke-dasharray=\"10 6\" fill=\"none\"/><path d=\"M 600 240 L 700 280\" stroke=\"var(--ink)\" stroke-width=\"3\" stroke-dasharray=\"9 5\" fill=\"none\"/><path d=\"M 690 318 Q 715 293 748 326\" stroke=\"var(--muted)\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"352\" cy=\"210\" rx=\"20\" ry=\"7\" fill=\"var(--accent)\" fill-opacity=\"0.6\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><g font-family=\"system-ui, sans-serif\" font-size=\"15\" fill=\"var(--ink)\"><text x=\"14\" y=\"46\">Horn</text><line x1=\"60\" y1=\"52\" x2=\"104\" y2=\"82\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"132\" y=\"26\">Ar&#234;te</text><line x1=\"150\" y1=\"34\" x2=\"176\" y2=\"158\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"196\" y=\"300\">Cirque</text><line x1=\"240\" y1=\"292\" x2=\"338\" y2=\"220\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"286\" y=\"186\">Tarn</text><line x1=\"322\" y1=\"190\" x2=\"346\" y2=\"206\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"452\" y=\"96\">Glacier</text><line x1=\"490\" y1=\"104\" x2=\"524\" y2=\"208\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"556\" y=\"132\">Lateral moraine</text><line x1=\"580\" y1=\"142\" x2=\"566\" y2=\"228\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"676\" y=\"118\">Medial moraine</text><line x1=\"700\" y1=\"128\" x2=\"662\" y2=\"258\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"520\" y=\"404\">Terminal moraine</text><line x1=\"620\" y1=\"394\" x2=\"712\" y2=\"312\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"676\" y=\"424\">Outwash plain</text><line x1=\"720\" y1=\"414\" x2=\"762\" y2=\"344\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/></g><text x=\"14\" y=\"454\" font-family=\"system-ui, sans-serif\" font-size=\"12\" fill=\"var(--muted)\">Schematic long profile &#8212; not to scale</text></svg>"
+    },
+    {
+      "id": "v-vs-u-valley",
+      "kind": "diagram",
+      "title": "River valley versus glacial valley: the cross-section test",
+      "caption": "This is the comparison to carry into the exam hall. On the left, a river has cut a narrow V with steep sides and almost no floor. On the right, ice has widened the same valley into a broad U with a flat floor and straight walls. The dashed V inside the right-hand panel is the river valley that existed before glaciation — the ice has since removed both walls and the floor. Same landscape, two different agents, two unmistakable shapes.",
+      "alt": "Two cross-sections side by side: a narrow V-shaped river valley and a broad U-shaped glacial valley with a dashed V showing the former river valley inside it.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 400\" role=\"img\" aria-label=\"Cross-sections comparing a V-shaped river valley with a U-shaped glacial valley\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"400\" fill=\"var(--paper-2)\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"340\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"36\" y=\"48\" font-family=\"system-ui, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"var(--ink)\">River valley &#8212; V-shaped</text><path d=\"M 20 90 L 175 295 L 200 305 L 225 295 L 380 90 L 380 360 L 20 360 Z\" fill=\"var(--rule)\" fill-opacity=\"0.4\" stroke=\"var(--ink)\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"186\" y1=\"301\" x2=\"214\" y2=\"301\" stroke=\"var(--accent)\" stroke-width=\"4\"/><g font-family=\"system-ui, sans-serif\" font-size=\"14\" fill=\"var(--ink)\"><text x=\"46\" y=\"120\">Steep, straight sides</text><line x1=\"120\" y1=\"130\" x2=\"150\" y2=\"255\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"110\" y=\"348\">Narrow floor</text><line x1=\"170\" y1=\"338\" x2=\"196\" y2=\"310\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"240\" y=\"348\">River</text><line x1=\"252\" y1=\"338\" x2=\"222\" y2=\"306\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/></g><rect x=\"420\" y=\"20\" width=\"360\" height=\"340\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"1.5\"/><text x=\"436\" y=\"48\" font-family=\"system-ui, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"var(--ink)\">Glacial valley &#8212; U-shaped</text><path d=\"M 420 90 L 465 240 Q 480 295 540 295 L 660 295 Q 720 295 735 240 L 780 90 L 780 360 L 420 360 Z\" fill=\"var(--rule)\" fill-opacity=\"0.4\" stroke=\"var(--ink)\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 500 90 L 600 295 L 700 90\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/><g font-family=\"system-ui, sans-serif\" font-size=\"14\" fill=\"var(--ink)\"><text x=\"440\" y=\"120\">Steep, straight walls</text><line x1=\"520\" y1=\"130\" x2=\"482\" y2=\"245\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"490\" y=\"348\">Broad, flat floor</text><line x1=\"570\" y1=\"338\" x2=\"600\" y2=\"302\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"600\" y=\"140\">Former river valley</text><line x1=\"650\" y1=\"150\" x2=\"612\" y2=\"250\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/></g><text x=\"20\" y=\"388\" font-family=\"system-ui, sans-serif\" font-size=\"12\" fill=\"var(--muted)\">Cross-sections &#8212; schematic, not to scale</text></svg>"
+    },
+    {
+      "id": "glacier-budget",
+      "kind": "chart",
+      "title": "The glacier budget: accumulation, ablation and the ELA",
+      "caption": "Altitude runs up the left-hand side; the horizontal axis is the rate of gain or loss. The rising curve is accumulation — it grows with altitude because it is colder and snowier higher up. The falling curve is ablation — it grows as you descend, because it is warmer lower down. Where the two curves cross, gain equals loss: that is the equilibrium line altitude. Above it the glacier is gaining mass; below it the glacier is losing mass. Move the crossing point up or down and you have moved the glacier's health.",
+      "alt": "A chart with altitude on the vertical axis showing an accumulation curve rising with altitude and an ablation curve falling with altitude, crossing at the equilibrium line altitude.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 400\" role=\"img\" aria-label=\"Glacier mass balance chart showing accumulation and ablation curves crossing at the equilibrium line altitude\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"400\" fill=\"var(--paper-2)\"/><rect x=\"150\" y=\"40\" width=\"590\" height=\"150\" fill=\"var(--accent)\" fill-opacity=\"0.10\"/><rect x=\"150\" y=\"190\" width=\"590\" height=\"150\" fill=\"var(--muted)\" fill-opacity=\"0.10\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"340\" stroke=\"var(--ink)\" stroke-width=\"2\"/><line x1=\"150\" y1=\"340\" x2=\"740\" y2=\"340\" stroke=\"var(--ink)\" stroke-width=\"2\"/><line x1=\"150\" y1=\"190\" x2=\"740\" y2=\"190\" stroke=\"var(--ink)\" stroke-width=\"1.5\" stroke-dasharray=\"8 6\"/><path d=\"M 300 340 Q 450 190 600 40\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3.5\"/><path d=\"M 600 340 Q 450 190 300 40\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"3.5\"/><circle cx=\"450\" cy=\"190\" r=\"6\" fill=\"var(--ink)\"/><g font-family=\"system-ui, sans-serif\" font-size=\"15\" fill=\"var(--ink)\"><text x=\"612\" y=\"52\">Accumulation</text><text x=\"196\" y=\"52\">Ablation</text><text x=\"160\" y=\"178\">Equilibrium line (ELA)</text><text x=\"170\" y=\"100\" font-size=\"14\" fill=\"var(--muted)\">Zone of accumulation</text><text x=\"170\" y=\"300\" font-size=\"14\" fill=\"var(--muted)\">Zone of ablation</text><text x=\"118\" y=\"200\" font-size=\"13\" fill=\"var(--muted)\" transform=\"rotate(-90 118 200)\">Altitude</text><text x=\"540\" y=\"372\" font-size=\"13\" fill=\"var(--muted)\">Rate of gain / loss</text></g></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The hotel on the glacier",
+    "body": "In the summer of 1839, Louis Agassiz and a small party of friends camped on the Aar Glacier in the Bernese Alps, sheltering under a huge overhanging boulder that they named, with more wit than comfort, the Hôtel des Neuchâtelois. From this makeshift lodging they measured how far the ice moved and studied the polished, scratched bedrock beneath it. Agassiz had been convinced by the earlier work of Ignaz Venetz and Jean de Charpentier that the great boulders scattered on the slopes of the Jura, far from any glacier, had been carried there by ice that once covered far more ground. In 1840 he published his Études sur les glaciers, arguing for a former Ice Age. The idea was resisted for years. Today it is the foundation of glacial geology."
+  },
+  "exam": {
+    "prelims": [
+      "Match the landform to the process: cirque, arête and horn are erosional; lateral, medial, terminal and recessional moraines are depositional. A tarn is a lake in a cirque; a fjord is a drowned glacial trough.",
+      "Unsorted and unstratified means ice (till, moraine, drumlin); sorted and stratified means meltwater (esker, kame, outwash plain). This one distinction resolves most objective questions on glacial deposition.",
+      "A drumlin's blunt end faces upstream and its tapered end downstream — so a drumlin field records the direction of ice flow. An esker is a subglacial stream deposit; a kame is an ice-margin deposit.",
+      "A hanging valley is a tributary glacial trough whose floor stands above the main valley floor, producing a waterfall. A misfit stream is a small stream occupying a valley far too large for it — evidence of former glaciation.",
+      "GLOF: a glacial lake outburst flood, caused by the failure of a moraine dam. Indian examples to remember are the Chorabari lake breach above Kedarnath (2013) and the South Lhonak lake burst in Sikkim (2023).",
+      "The Talchir boulder beds of the Permo-Carboniferous, in the Son, Mahanadi and Godavari basins, are tillites — evidence of Gondwanan glaciation in Peninsular India."
+    ],
+    "mains": [
+      "Glacial landforms preserve a more complete record of past climate than fluvial landforms do. Discuss this statement with reference to moraines, varves and the equilibrium line altitude, and explain how Himalayan glaciers are used as climate indicators.",
+      "Explain the mechanism of a glacial lake outburst flood. Why is the GLOF hazard increasing in the Indian Himalaya, and what combination of monitoring, engineering and land-use measures would you recommend?",
+      "Compare and contrast the landforms produced by river erosion and glacial erosion in a mountain valley, and explain how the difference in the geometry of the two agents accounts for the differences you observe."
+    ],
+    "keyTerms": [
+      {
+        "term": "Glacier",
+        "meaning": "A mass of ice formed on land by the compaction and recrystallisation of snow, thick enough to move under its own weight."
+      },
+      {
+        "term": "Equilibrium line altitude (ELA)",
+        "meaning": "The altitude at which accumulation equals ablation; above it the glacier gains mass, below it the glacier loses mass."
+      },
+      {
+        "term": "Cirque",
+        "meaning": "A steep-walled, bowl-shaped hollow at the head of a glacial valley; called a corrie in Scotland and a cwm in Wales. A lake occupying one is a tarn."
+      },
+      {
+        "term": "Arête and horn",
+        "meaning": "An arête is a sharp ridge between two cirques; a horn is the pyramidal peak left where three or more arêtes meet."
+      },
+      {
+        "term": "Hanging valley",
+        "meaning": "A tributary glacial valley whose floor was not cut down to the level of the main valley, so its stream now falls as a waterfall."
+      },
+      {
+        "term": "Fjord",
+        "meaning": "A deep, steep-sided, narrow coastal inlet formed when the sea drowns a glacial trough; it usually has a shallow sill at its mouth."
+      },
+      {
+        "term": "Moraine",
+        "meaning": "A landform made of till: lateral and medial moraines form along and within the ice, terminal and recessional moraines mark the snout."
+      },
+      {
+        "term": "Drumlin",
+        "meaning": "A streamlined oval mound of till with a blunt upstream end and a tapered downstream end; a field of drumlins shows the direction of ice flow."
+      },
+      {
+        "term": "GLOF",
+        "meaning": "Glacial lake outburst flood — the sudden release of water when a moraine dam holding a proglacial lake fails."
+      }
+    ]
+  },
+  "recap": [
+    "A glacier is a system with a budget: accumulation at the top, ablation at the bottom, and an equilibrium line altitude in between. A retreating snout does not mean the ice has stopped flowing forward.",
+    "Ice erodes by plucking (tearing blocks from jointed bedrock) and abrasion (grinding the bed with embedded rock), producing rock flour, striations and roche moutonnée.",
+    "Erosional landforms: cirques and tarns, arêtes, horns, U-shaped troughs with truncated spurs, hanging valleys, riegels and fjords. The key contrast is that a river cuts a line while a glacier carves a trough.",
+    "Depositional landforms: till and moraines (lateral, medial, terminal, recessional, ground), drumlins, eskers, kames, outwash plains and kettle holes. Unsorted means ice; sorted means meltwater.",
+    "Glacial landforms are climate archives — erratics, striations, tillites and varves let us reconstruct past ice ages, including the Gondwanan glaciation recorded in the Talchir beds of Peninsular India.",
+    "In the Himalaya, retreating glaciers are building proglacial lakes behind weak moraine dams, and GLOFs such as Kedarnath (2013) and South Lhonak (2023) show why this is a growing hazard."
+  ],
+  "nextUp": "Ice is patient and heavy; wind is restless and light. Next time we leave the high mountains for the desert, and ask how a fluid with almost no density can still carve stone. We will look at deflation, abrasion and attrition, at pediments and inselbergs, at yardangs and ventifacts, and at the great family of dunes — barchans, seifs, stars, transverse and longitudinal — before turning to loess, desertification and the Indian desert, where the Thar and the Rann are shaped as much by the monsoon as by the wind.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "River",
+      "href": "https://en.wikipedia.org/wiki/River",
+      "kind": "wiki"
+    },
+    {
+      "label": "Glacier",
+      "href": "https://en.wikipedia.org/wiki/Glacier",
+      "kind": "wiki"
+    },
+    {
+      "label": "Aeolian processes",
+      "href": "https://en.wikipedia.org/wiki/Aeolian_processes",
+      "kind": "wiki"
+    },
+    {
+      "label": "Coast",
+      "href": "https://en.wikipedia.org/wiki/Coast",
+      "kind": "wiki"
+    },
+    {
+      "label": "Karst",
+      "href": "https://en.wikipedia.org/wiki/Karst",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-landforms",
+    "unitTitle": "Landforms: The Signature of Water, Ice, Wind and Sea",
+    "lessonId": "geo-landforms-2",
+    "lessonNumber": 2,
+    "lessonCount": 5,
+    "seriesLessonNumber": 14,
+    "syllabusNode": "Geography — Geomorphic processes and landforms"
+  },
+  "handoff": {
+    "covered": [
+      "Glaciers as systems: definition, snowline, valley glaciers versus ice sheets, Indian examples (Siachen, Gangotri, Zemu, Milam)",
+      "Accumulation, ablation, equilibrium line altitude and the glacier budget; the 'retreating snout is still flowing forward' trap",
+      "Glacial erosion: plucking/quarrying and abrasion; rock flour, striations, roche moutonnée",
+      "Erosional landforms: cirques and tarns, arêtes, horns, riegels, U-shaped troughs, truncated spurs, hanging valleys, fjords, misfit streams",
+      "Depositional landforms: till, lateral/medial/terminal/recessional/ground moraines, erratics, drumlins, eskers, kames, outwash plains, kettle holes, varves",
+      "Past glaciation and climate evidence: Pleistocene ice sheets, Agassiz, Talchir tillites of the Permo-Carboniferous in Peninsular India",
+      "Himalayan glaciers and GLOFs: mechanism, Kedarnath 2013, South Lhonak 2023, and the threefold reason the hazard is growing"
+    ],
+    "next": "Wind at Work: Desert and Aeolian Landforms — desert conditions and exhumation; deflation, abrasion and attrition; pediments, inselbergs, yardangs and ventifacts; barchans, seif, star, transverse and longitudinal dunes; loess; desertification and sand encroachment; the Thar and the Rann, and the role of the monsoon.",
+    "notes": "Three new figures were built. 'alpine-glacier' is the master long-profile figure for any question on cirques, arêtes, horns, moraines or the glacier as a conveyor belt — note that it deliberately shows a tributary glacier joining to create a medial moraine, which is the one feature students most often misplace. 'v-vs-u-valley' is the two-panel cross-section comparison and is the single most reusable figure in this lesson; the dashed V inside the right-hand panel is the deliberate design choice, because it shows the ice removing the pre-existing river valley rather than simply replacing it. 'glacier-budget' is the conceptual chart for accumulation, ablation and the ELA, and should be reused in any climate-change or glacier-health question. Callbacks paid: the river-system vocabulary from Lesson 13 (V-valley, interlocking spurs, base level) is used throughout as the contrast case, and the Himalayan thread from the soil and river lessons is picked up again in the GLOF section. Deliberately NOT done: the detailed Pleistocene chronology and Milankovitch cycles, the classification of glacier types beyond valley/ice sheet, periglacial and permafrost landforms, and any quantitative glacier-inventory figures — the GSI inventory is mentioned only qualitatively. The Agassiz anecdote is safe and well documented; keep the Hôtel des Neuchâtelois detail. The Kedarnath 2013 event should continue to be described as a moraine-dammed lake breach compounded by extreme rainfall, not as a pure GLOF, since the rainfall component matters. The Talchir tillite example is the one to reuse whenever a question asks for Indian evidence of ancient glaciation. Still unpaid: the Lehmann-to-Tharp women-in-science thread and the Coriolis preview from Lesson 4."
+  }
+}

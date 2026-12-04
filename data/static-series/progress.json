@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-03T06:25:52.821Z",
+  "updatedAt": "2026-12-04T03:14:04.847Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -67,24 +67,30 @@
       "lessonId": "geo-landforms-1",
       "unitId": "geo-landforms",
       "date": "2026-12-03"
+    },
+    {
+      "lessonId": "geo-landforms-2",
+      "unitId": "geo-landforms",
+      "date": "2026-12-04"
     }
   ],
   "current": {
     "unitId": "geo-landforms",
-    "lessonId": "geo-landforms-2"
+    "lessonId": "geo-landforms-3"
   },
   "lastHandoff": {
-    "date": "2026-12-03",
-    "lessonId": "geo-landforms-1",
+    "date": "2026-12-04",
+    "lessonId": "geo-landforms-2",
     "covered": [
-      "The River as a System: Water, Discharge and the Long Profile",
-      "Three Jobs, One Rule: Erosion, Transport and Deposition",
-      "The Upper Course: Cutting Downwards",
-      "The Middle Course: Meanders, Oxbows and Floodplains",
-      "The Lower Course and the Mouth: Fans, Deltas and Estuaries",
-      "Floods and River Management"
+      "Glaciers as systems: definition, snowline, valley glaciers versus ice sheets, Indian examples (Siachen, Gangotri, Zemu, Milam)",
+      "Accumulation, ablation, equilibrium line altitude and the glacier budget; the 'retreating snout is still flowing forward' trap",
+      "Glacial erosion: plucking/quarrying and abrasion; rock flour, striations, roche moutonnée",
+      "Erosional landforms: cirques and tarns, arêtes, horns, riegels, U-shaped troughs, truncated spurs, hanging valleys, fjords, misfit streams",
+      "Depositional landforms: till, lateral/medial/terminal/recessional/ground moraines, erratics, drumlins, eskers, kames, outwash plains, kettle holes, varves",
+      "Past glaciation and climate evidence: Pleistocene ice sheets, Agassiz, Talchir tillites of the Permo-Carboniferous in Peninsular India",
+      "Himalayan glaciers and GLOFs: mechanism, Kedarnath 2013, South Lhonak 2023, and the threefold reason the hazard is growing"
     ],
-    "next": "Ice at Work: Glacial Landforms — glaciers as systems; accumulation and ablation; erosion by plucking and abrasion; cirques, arêtes, horns, U-shaped valleys, hanging valleys and fjords; moraines, drumlins, eskers, kames and outwash plains; glacial lakes; past glaciation and climate evidence; Himalayan glaciers and GLOFs.",
-    "notes": "Three new figures were built. 'river-long-profile' is the master figure for any long profile, base level, graded profile, knick point or rejuvenation question — the deliberate design choice is that the solid actual profile sits BELOW the dashed graded curve in the upper course, which is the visual proof that a knick point exists; use it to teach that a graded profile is a tendency, not a state. 'meander-belt' is a two-panel before/after; the left panel doubles as the cut bank / point bar / neck diagram and the right panel carries the oxbow lake and levees, so it can be cropped into two separate figures if a revision piece needs only one. 'delta-types' is the three-panel comparison and should be shown alongside the Narmada–Tapi estuary point, because the whole lesson of the figure is that the same load gives three different landforms depending on tidal scour and shelf depth. Callbacks paid: the Himalayan foothills (Bhabar and Terai) reuse the Himalayan-alluvium thread from the soil lesson, and the Indo-Gangetic plain as one enormous floodplain closes the loop on the alluvium-to-soil chain. Deliberately NOT done: drainage patterns (dendritic, trellis, radial) and drainage basin morphometry, which belong to a separate lesson; the detailed classification of Indian rivers by origin and regime; the Hjulström curve beyond a one-line mention of clay cohesion; and any quantitative sediment-yield figures. The Lehmann-to-Tharp women-in-science thread and the Coriolis preview from Lesson 4 both remain unpaid. The Yamuna-capture hypothesis was flagged as a hypothesis in the text and must stay flagged — do not let a revision piece harden it into fact."
+    "next": "Wind at Work: Desert and Aeolian Landforms — desert conditions and exhumation; deflation, abrasion and attrition; pediments, inselbergs, yardangs and ventifacts; barchans, seif, star, transverse and longitudinal dunes; loess; desertification and sand encroachment; the Thar and the Rann, and the role of the monsoon.",
+    "notes": "Three new figures were built. 'alpine-glacier' is the master long-profile figure for any question on cirques, arêtes, horns, moraines or the glacier as a conveyor belt — note that it deliberately shows a tributary glacier joining to create a medial moraine, which is the one feature students most often misplace. 'v-vs-u-valley' is the two-panel cross-section comparison and is the single most reusable figure in this lesson; the dashed V inside the right-hand panel is the deliberate design choice, because it shows the ice removing the pre-existing river valley rather than simply replacing it. 'glacier-budget' is the conceptual chart for accumulation, ablation and the ELA, and should be reused in any climate-change or glacier-health question. Callbacks paid: the river-system vocabulary from Lesson 13 (V-valley, interlocking spurs, base level) is used throughout as the contrast case, and the Himalayan thread from the soil and river lessons is picked up again in the GLOF section. Deliberately NOT done: the detailed Pleistocene chronology and Milankovitch cycles, the classification of glacier types beyond valley/ice sheet, periglacial and permafrost landforms, and any quantitative glacier-inventory figures — the GSI inventory is mentioned only qualitatively. The Agassiz anecdote is safe and well documented; keep the Hôtel des Neuchâtelois detail. The Kedarnath 2013 event should continue to be described as a moraine-dammed lake breach compounded by extreme rainfall, not as a pure GLOF, since the rainfall component matters. The Talchir tillite example is the one to reuse whenever a question asks for Indian evidence of ancient glaciation. Still unpaid: the Lehmann-to-Tharp women-in-science thread and the Coriolis preview from Lesson 4."
   }
 }

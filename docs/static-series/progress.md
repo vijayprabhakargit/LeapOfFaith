@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 13 / 347 lessons complete.
-**Next up:** Ice at Work: Glacial Landforms (`geo-landforms-2`) — Geography, lesson 2 of 5.
+**Progress:** 14 / 347 lessons complete.
+**Next up:** Wind at Work: Desert and Aeolian Landforms (`geo-landforms-3`) — Geography, lesson 3 of 5.
 
 ## Subjects
 
-- **Geography** — 13/60 lessons (15 units)
+- **Geography** — 14/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -49,13 +49,13 @@ _Geography — Minerals, rocks, weathering, mass wasting and soil formation_
 - [x] Weathering and Mass Wasting: The Slow Demolition (`geo-rocks-2`) — 2026-12-01
 - [x] Soil: The Thin Skin That Sustains Civilisations (`geo-rocks-3`) — 2026-12-02
 
-### Landforms: The Signature of Water, Ice, Wind and Sea — 1/5 · in progress
+### Landforms: The Signature of Water, Ice, Wind and Sea — 2/5 · in progress
 
 _Geography — Geomorphic processes and landforms_
 
 - [x] Rivers at Work: Fluvial Landforms (`geo-landforms-1`) — 2026-12-03
-- [ ] Ice at Work: Glacial Landforms (`geo-landforms-2`) — **next**
-- [ ] Wind at Work: Desert and Aeolian Landforms (`geo-landforms-3`)
+- [x] Ice at Work: Glacial Landforms (`geo-landforms-2`) — 2026-12-04
+- [ ] Wind at Work: Desert and Aeolian Landforms (`geo-landforms-3`) — **next**
 - [ ] The Sea at Work: Coastal Landforms (`geo-landforms-4`)
 - [ ] Water Underground: Karst Topography (`geo-landforms-5`)
 

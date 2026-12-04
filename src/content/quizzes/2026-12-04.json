@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T03:14:53.816Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-28",
+  "windowEnd": "2026-12-04",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the recent passage of the delimitation-linked Bills:\n1. The Delimitation (Second) Bill, 2026 and the Constitution (132nd Amendment) Bill, 2026 were passed by the Lok Sabha and then by the Rajya Sabha.\n2. The Rajya Sabha approved the delimitation-linked measure by 177 votes to 65.\n3. The 84th Constitutional Amendment froze the allocation of Lok Sabha seats to States on the basis of the 1971 Census until the first Census after 2026.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answer": 0,
+      "explanation": "All three statements are correct. Parliament cleared the delimitation-linked Bills, with the Rajya Sabha approving the measure 177-65, and the 84th Amendment froze State-wise seat allocation on 1971 Census figures until the first Census after 2026. The 132nd Amendment Bill is a Constitution Amendment Bill, not an ordinary Bill.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding recent monetary and external-sector developments:\n1. The Reserve Bank of India asked oil marketing companies to meet part of their dollar requirements by tapping the market.\n2. A depreciation of the rupee against the dollar makes crude oil imports costlier in rupee terms.\n3. The Liquidity Adjustment Facility of the RBI includes Variable Rate Repo auctions.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct. The RBI asked oil marketing companies to tap the market for part of their dollar needs, rupee depreciation raises the rupee cost of crude imports, and VRR auctions are part of the RBI's Liquidity Adjustment Facility. A VRR auction injects liquidity, it does not absorb it.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding India's climate commitments:\n1. India's updated Nationally Determined Contribution targets a 45 per cent reduction in emissions intensity of GDP from 2005 levels by 2030.\n2. It targets 50 per cent installed non-fossil fuel capacity by 2030.\n3. Under the Paris Agreement, parties are required to submit Nationally Determined Contributions every five years.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three are correct. India's updated NDC has the 45 per cent emissions-intensity and 50 per cent non-fossil installed capacity targets, and the Paris Agreement requires five-yearly NDCs. The 50 per cent target is for installed capacity, not the share of electricity generated.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Strait of Hormuz, recently in the news due to US-Iran tensions, connects the Persian Gulf with which one of the following?",
+      "options": [
+        "Gulf of Aden",
+        "Gulf of Oman",
+        "Red Sea",
+        "Mediterranean Sea"
+      ],
+      "answer": 1,
+      "explanation": "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman. The Bab-el-Mandeb connects the Red Sea with the Gulf of Aden, and the Suez Canal links the Red Sea to the Mediterranean.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Bankim Chandra Chattopadhyay — Anandamath\n2. Vande Mataram — composed in Sanskritised Bengali\n3. Anandamath — set against the background of the Sannyasi Rebellion\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched. Vande Mataram was composed by Bankim Chandra Chattopadhyay in Sanskritised Bengali and published in Anandamath (1882), a novel set against the Sannyasi Rebellion. Vande Mataram is the national song, not the national anthem.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: Anthropic is reported to be setting up an applied frontier AI lab in India by early 2027.\nStatement-II: India's IndiaAI Mission includes promoting AI innovation and capacity building.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 1,
+      "explanation": "Both statements are correct, but Statement-II does not explain Statement-I. Anthropic's reported India lab is a private investment decision, while the IndiaAI Mission is a domestic policy framework that provides general context rather than the cause.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "After the BrahMos missile deal, the Philippines is exploring the purchase of which of the following from India?",
+      "options": [
+        "Rafale fighter aircraft and S-400 air defence systems",
+        "Tejas light combat aircraft and Akash surface-to-air missile systems",
+        "F-16 fighter aircraft and Patriot air defence systems",
+        "Gripen fighter aircraft and NASAMS air defence systems"
+      ],
+      "answer": 1,
+      "explanation": "The Philippines is exploring the Tejas light combat aircraft and Akash surface-to-air missile systems after the BrahMos deal, and is also interested in India's UPI platform and maritime patrol cooperation. Rafale, S-400, F-16, Patriot, Gripen and NASAMS are not Indian systems.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the recent Dr L M Singhvi Memorial Lecture:\n1. Chief Justice of India Kant described judicial review as a substitute for good governance.\n2. Justice Vikram Nath said that coups are the sole way to weaken democracy.\n3. Justice Nagarathna said that electoral victory is not an unlimited mandate to exercise power.\nWhich of the statements given above is/are NOT correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are not correct. CJI Kant described judicial review as a check on power rather than a substitute for good governance, and Justice Vikram Nath said coups are not the sole way to weaken democracy. Statement 3 is correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "US export controls on advanced AI chips to China are administered by which one of the following agencies?",
+      "options": [
+        "Office of Foreign Assets Control (OFAC)",
+        "Bureau of Industry and Security (BIS)",
+        "United States Trade Representative (USTR)",
+        "Federal Communications Commission (FCC)"
+      ],
+      "answer": 1,
+      "explanation": "The US Department of Commerce's Bureau of Industry and Security (BIS) administers export controls on advanced semiconductors. OFAC administers sanctions, while USTR handles trade policy and the FCC regulates communications.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following correctly represents the sequence of the river from Tibet to Bangladesh?",
+      "options": [
+        "Yarlung Tsangpo – Brahmaputra – Siang – Jamuna",
+        "Siang – Yarlung Tsangpo – Jamuna – Brahmaputra",
+        "Brahmaputra – Yarlung Tsangpo – Siang – Jamuna",
+        "Yarlung Tsangpo – Siang – Brahmaputra – Jamuna"
+      ],
+      "answer": 3,
+      "explanation": "The river is called Yarlung Tsangpo in Tibet, Siang in Arunachal Pradesh, Brahmaputra in Assam, and Jamuna in Bangladesh. Siang is the Arunachal stretch, not the Tibetan name.",
+      "topic": "Geography"
+    },
+    {
+      "id": 11,
+      "question": "Which Article of the Constitution provides for readjustment of seats in the Lok Sabha and State Legislative Assemblies after every Census?",
+      "options": [
+        "Article 82",
+        "Article 83",
+        "Article 84",
+        "Article 85"
+      ],
+      "answer": 0,
+      "explanation": "Article 82 provides for readjustment of seats in the Lok Sabha and State Legislative Assemblies after every Census. Article 83 deals with the duration of the Houses, Article 84 with qualifications for membership, and Article 85 with sessions, prorogation and dissolution.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "The inflation target of 4 per cent with a tolerance band of 2 to 6 per cent under India's monetary policy framework is set by which one of the following?",
+      "options": [
+        "The Reserve Bank of India alone",
+        "The Monetary Policy Committee alone",
+        "The Central Government in consultation with the Reserve Bank of India",
+        "The Finance Commission"
+      ],
+      "answer": 2,
+      "explanation": "The inflation target is notified by the Central Government in consultation with the RBI under the 2016 amendment to the RBI Act, 1934. The Monetary Policy Committee implements the framework but does not set the target on its own.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The Knesset, recently in the news in the context of coalition talks, is the parliament of which one of the following countries?",
+      "options": [
+        "Spain",
+        "Israel",
+        "Iran",
+        "Philippines"
+      ],
+      "answer": 1,
+      "explanation": "The Knesset is Israel's 120-member parliament, where a majority requires 61 seats. Spain's parliament is the Cortes Generales, and Iran's is the Islamic Consultative Assembly.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Which one of the following is NOT a short-lived climate pollutant?",
+      "options": [
+        "Methane",
+        "Black carbon",
+        "Tropospheric ozone",
+        "Carbon dioxide"
+      ],
+      "answer": 3,
+      "explanation": "Short-lived climate pollutants include methane, black carbon, tropospheric ozone and some hydrofluorocarbons. Carbon dioxide is a long-lived greenhouse gas, not a short-lived climate pollutant.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "The Giving Pledge, launched in 2010, commits signatories to give away the majority of their wealth. It was launched by which one of the following?",
+      "options": [
+        "Warren Buffett alone",
+        "Bill Gates, Melinda French Gates and Warren Buffett",
+        "Bill Gates and Mark Zuckerberg",
+        "The Bill and Melinda Gates Foundation and the World Economic Forum"
+      ],
+      "answer": 1,
+      "explanation": "The Giving Pledge was launched in 2010 by Bill Gates, Melinda French Gates and Warren Buffett. Buffett was a co-founder, not the sole founder.",
+      "topic": "Economy"
+    }
+  ]
+}
