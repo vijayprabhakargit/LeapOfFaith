@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:27:34.746Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-29",
+  "windowEnd": "2026-12-05",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the legislative process in Parliament:\n1. A Bill pending in the Rajya Sabha which has not been passed by the Lok Sabha lapses on the dissolution of the Lok Sabha.\n2. A Bill passed by both Houses of Parliament and pending the assent of the President does not lapse on the dissolution of the Lok Sabha.\n3. A Bill pending in the Lok Sabha lapses on the prorogation of the House.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Article 107(5) provides that a Bill pending in the Rajya Sabha which has not been passed by the Lok Sabha lapses on dissolution, while a Bill passed by both Houses and awaiting assent does not lapse. Prorogation only terminates a sitting; it does not lapse a Bill pending in the Lok Sabha — only dissolution does. The point is topical because the delimitation-linked Bills moved between the two Houses.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the recent monetary policy decision of the Reserve Bank of India:\n1. The Monetary Policy Committee raised the repo rate by 50 basis points to 6 per cent.\n2. October 2026 CPI inflation at 6.09 per cent was within the tolerance band of India's inflation-targeting framework.\n3. The rate hike is expected to raise borrowing costs for households and firms.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "CPI inflation of 6.09 per cent breached the 6 per cent upper tolerance limit of the 4±2 per cent framework, so statement 2 is incorrect. A repo hike raises the cost of credit and pushes up EMIs on home and auto loans; the MPC voted 5-1 for the 50 basis points hike to 6 per cent while retaining its 'calibrated tightening' stance.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. The World Meteorological Organization is a specialised agency of the United Nations.\n2. The WMO has warned that the ongoing El Niño will persist into 2027.\n3. El Niño conditions are generally associated with above-normal rainfall over India during the southwest monsoon.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "El Niño is associated with below-normal southwest monsoon rainfall over India, so statement 3 is incorrect. The WMO, a UN specialised agency headquartered in Geneva, has warned that the current El Niño will persist into 2027, prolonging extreme-weather and food-insecurity risks.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Musandam, recently in the news in the context of tensions in the Strait of Hormuz, is an exclave of which one of the following countries?",
+      "options": [
+        "United Arab Emirates",
+        "Qatar",
+        "Saudi Arabia",
+        "Oman"
+      ],
+      "answer": 3,
+      "explanation": "Musandam is an Omani governorate separated from the rest of Oman by the UAE; its port of Khasab lies close to the Strait of Hormuz, where three oil tankers reportedly struck naval mines.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Vande Mataram — first sung at the 1896 session of the Indian National Congress in Calcutta\n2. Jana Gana Mana — first sung at the 1911 session of the Indian National Congress in Calcutta\n3. Anandamath — a novel by Bankim Chandra Chattopadhyay\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched. Vande Mataram was first sung at the 1896 Calcutta session of the Congress, Jana Gana Mana on 27 December 1911 at the Calcutta session, and Anandamath (1882) is Bankim Chandra Chattopadhyay's novel in which Vande Mataram was published — the song figures in the Supreme Court's recent refusal to stay the Centre's memorandum on its full six-stanza version.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The Netherlands and Japan are critical nodes in the global semiconductor equipment supply chain.\nStatement-II: ASML of the Netherlands is the world's sole supplier of extreme ultraviolet (EUV) lithography machines, which are essential for fabricating the most advanced chips.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "ASML's monopoly over EUV lithography is precisely why the Netherlands is a critical node in the chip equipment chain, and Japan hosts firms such as Tokyo Electron — so Statement-II explains Statement-I. The point is central to the debate on US export controls on advanced chips to China.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Reko Diq, recently in the news after an attack by armed militants, is a copper-gold project located in which one of the following countries?",
+      "options": [
+        "Afghanistan",
+        "Pakistan",
+        "Iran",
+        "Turkmenistan"
+      ],
+      "answer": 1,
+      "explanation": "Reko Diq lies in Chagai district, Balochistan, near the Afghanistan border, and is operated by Canada's Barrick Gold. Chagai is also the site of Pakistan's 1998 nuclear tests.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Delimitation Commission:\n1. Its orders are laid before the Lok Sabha and the State Legislative Assemblies concerned, and no modifications can be made to them.\n2. Its orders can be called in question before the Supreme Court under Article 32 of the Constitution.\n3. Its chairperson is appointed by the Chief Justice of India.\nWhich of the statements given above is/are NOT correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The orders of a Delimitation Commission have the force of law and cannot be called in question before any court, so statement 2 is not correct. Its chairperson is a retired Supreme Court judge appointed by the Central Government, not by the Chief Justice of India, so statement 3 is also not correct; statement 1 correctly describes the laying of the orders.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "India has proposed that messaging applications bind user accounts to SIM cards, a requirement that WhatsApp has reportedly resisted ahead of a compliance deadline. Which one of the following best describes the principal regulatory objective of such a requirement?",
+      "options": [
+        "To enable the identification of the originator of a message for law-enforcement purposes",
+        "To prevent the interception of messages in transit by security agencies",
+        "To ensure that all messaging traffic is routed through servers located in India",
+        "To bring messaging applications within the purview of the goods and services tax"
+      ],
+      "answer": 0,
+      "explanation": "SIM-binding seeks traceability — linking an account to a verified mobile number so that the originator of a message can be identified. It does not by itself require data localisation or bar lawful interception, which is why the option about interception is a trap.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following countries does NOT have a coastline on the Red Sea?",
+      "options": [
+        "Egypt",
+        "Sudan",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "answer": 2,
+      "explanation": "Ethiopia became landlocked after Eritrea's independence in 1993 and has no Red Sea coastline. The Red Sea, along with the Bab-el-Mandeb and the Suez Canal, has been in the news over disruptions to shipping and attacks on ports such as Ras Isa.",
+      "topic": "Geography"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the reservation of seats for women in legislatures:\n1. The reservation does not extend to the Rajya Sabha and the State Legislative Councils.\n2. The reservation is to cease to have effect after fifteen years from the commencement of the 106th Constitutional Amendment Act.\n3. The reservation is to come into effect after the first census following the 106th Amendment and the delimitation that follows it.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "The 106th Amendment (2023) inserted Articles 330A and 332A for the Lok Sabha and the State Legislative Assemblies only, leaving the Rajya Sabha and the Legislative Councils untouched, with a fifteen-year sunset clause and effect after the first census following the amendment and the delimitation thereafter.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding monetary policy transmission in India:\n1. A reduction in the repo rate lowers the cost of funds for banks, which can lead to lower lending rates.\n2. Since October 2019, new floating-rate retail loans by banks have been benchmarked to the Marginal Cost of Funds-based Lending Rate (MCLR).\n3. An increase in the repo rate typically raises interest rates on new floating-rate loans benchmarked to the repo rate.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Since October 2019 the RBI has required new floating-rate retail loans to be benchmarked to an external benchmark, typically the repo rate, and not to MCLR — so statement 2 is incorrect. Statements 1 and 3 correctly describe the transmission channel, which matters after the recent 50 basis points hike to 6 per cent.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Consider the following statements regarding recent developments in the global artificial intelligence and semiconductor sector:\n1. Nvidia CEO Jensen Huang conceded before a US Senate committee that some Nvidia AI chips had been smuggled into China.\n2. A reported shortfall against OpenAI's revenue target was cited as a trigger for a global selloff in AI-linked stocks.\n3. Bill Gates urged the US Congress to make artificial intelligence its highest priority.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are as reported: Huang conceded chip smuggling before the Senate Banking, Housing and Urban Affairs Committee, the OpenAI revenue miss was cited as a trigger for a selloff in AI-linked stocks, and Gates asked Congress to treat AI as its highest priority.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 14,
+      "question": "At COP31, negotiators pushed for a breakthrough on 'super pollutants'. Which one of the following best describes them?",
+      "options": [
+        "Long-lived greenhouse gases such as carbon dioxide and nitrous oxide",
+        "Greenhouse gases and aerosols with a high warming impact but a short atmospheric lifetime",
+        "Ozone-depleting substances controlled under the Montreal Protocol",
+        "Particulate matter emitted only by volcanic eruptions"
+      ],
+      "answer": 1,
+      "explanation": "Super pollutants, or short-lived climate pollutants — methane, black carbon, tropospheric ozone precursors and some HFCs — trap far more heat per unit mass than carbon dioxide but persist for only days to decades, so cutting them can slow near-term warming. Carbon dioxide is long-lived, and ozone-depleting substances are a separate Montreal Protocol category.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Consider the following statements regarding rabi crops in India:\n1. Rabi crops are sown in winter and harvested in spring.\n2. Wheat is a major rabi crop in India.\n3. A warmer-than-normal winter with fewer cold-wave days is generally favourable for wheat yields.\nWhich of the statements given above is/are correct? Select the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Wheat needs cool temperatures during vegetative growth and grain filling, so a warmer winter with fewer cold-wave days can depress yields — statement 3 is incorrect. The point is topical: rabi sowing was down 9 per cent with wheat acreage falling 12 per cent even as the IMD forecast a warmer December.",
+      "topic": "Agriculture"
+    }
+  ]
+}
