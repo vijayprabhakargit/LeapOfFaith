@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:13:14.442Z",
+  "title": "The Sea at Work: Coastal Landforms",
+  "subtitle": "Waves, tides and currents are the weakest sculptors on Earth — and the most patient. Learn to read what they leave behind.",
+  "readMinutes": 14,
+  "hook": "Stand at the waterline at Puri and watch for ten minutes. The sea will do nothing dramatic: it will arrive, spend itself on the sand, and slide back. Now multiply that small, patient motion by ten thousand years. That is the entire secret of coastal geomorphology — the sea is the feeblest agent of erosion per blow and the most relentless agent per century. In this lesson we learn to read what it has written along the edge of the land.",
+  "sections": [
+    {
+      "heading": "Three tools: waves, tides and currents",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A wave is not water on the move; it is energy on the move through water. Wind drags across the sea surface, and the disturbance travels for thousands of kilometres while the water itself merely rises and falls in a small orbit. Three things decide how much energy arrives at your beach: the fetch (the distance of open water over which the wind blows), the wind speed, and how long the wind has been blowing. That is why the Konkan coast, facing the full sweep of the Arabian Sea during the south-west monsoon, receives a far more punishing wave climate in June than in February. When a wave reaches shallow water it slows, steepens and breaks. The rush up the beach is the swash; the slide back is the backwash."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the trick that explains half of coastal geography. Waves rarely arrive parallel to the shore. As a wave enters shallow water, the part of its crest already in shallow water slows down first, while the part still in deep water races ahead. The crest therefore bends until it is nearly parallel to the coastline. This is wave refraction. Its consequence is beautiful and slightly counter-intuitive: wave energy is concentrated on headlands and spread thin across bays. Headlands are attacked; bays are quietly filled. That single sentence explains why a coastline tends to straighten itself over geological time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tides are the second tool. The gravitational pull of the Moon and, to a lesser degree, the Sun raises the sea twice a day; when the two pull in line we get spring tides, and when they pull at right angles we get neap tides. Tides matter to landforms because they set the vertical band over which the sea can work. A coast with a large tidal range — the Gulf of Khambhat in Gujarat, where the spring range can approach ten metres — has a wide intertidal zone of mudflats and scouring tidal channels. A coast with a small range, like much of Lakshadweep, has a narrow one."
+        },
+        {
+          "type": "paragraph",
+          "text": "The third tool is the current. The one that sculpts coastlines most directly is longshore drift, or littoral drift: waves approaching the shore at an angle push sediment along the beach in a zig-zag — up the beach with the swash, down with the backwash, but always a little further along. The result is a river of sand flowing parallel to the coast, and it is the agent that builds spits and bars, which we shall meet shortly. Large-scale ocean currents are also deflected by the Coriolis force — to the right in the Northern Hemisphere — which is why the East India Coastal Current reverses with the monsoon and why the great ocean gyres curve the way they do."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "How the sea attacks: four processes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The sea erodes in four ways, and examiners love the list. Hydraulic action (also called wave quarrying) is the sheer physical force of water ramming a cliff face, compressing air trapped in joints and cracks; when the wave retreats, the compressed air expands explosively and prises the rock apart. Abrasion, or corrasion, is the sandpaper effect — rock fragments picked up by the waves are hurled against the cliff. Attrition is rock against rock: boulders and pebbles knock together in the surf, becoming smaller and rounder, and in the process manufacturing the sand and shingle of the beach itself. Solution, or corrosion, is chemical: slightly acidic seawater slowly dissolves limestone and chalk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Watch what these four processes do to a cliff. The base is attacked hardest, because that is where wave energy is greatest. A notch — the wave-cut notch — is carved at about high-tide level. The cliff above, now unsupported, overhangs and eventually collapses. The debris is then attacked by attrition and swept away by longshore drift. Repeat this a few thousand times and the cliff has retreated, leaving behind a gently sloping rock bench at about low-tide level: the wave-cut platform. The platform is the sea's footprint — proof of where the cliff used to stand."
+        },
+        {
+          "type": "paragraph",
+          "text": "How fast does this happen? It depends on three things: the resistance of the rock (granite resists, chalk crumbles), its structure (a heavily jointed or faulted rock is attacked along its weaknesses), and the energy of the waves. The red laterite cliffs at Varkala in Kerala, and the rocky cliffs of the Andaman and Nicobar Islands, are being undercut in exactly this way today. Where the rock is soft and the waves are strong, retreat can be measured in metres per year; where the rock is hard, in centimetres per century."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "The ruined arch: cave, arch, stack, stump",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now put the processes to work on a headland. A headland is a finger of resistant rock jutting into the sea, and it is precisely where wave refraction concentrates energy. If the headland has a line of weakness — a joint, a fault, a bedding plane — hydraulic action and abrasion will enlarge it into a sea cave: a hollow in the cliff, open to the sea."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep going. If the cave is eroded right through a narrow headland, or if two caves on opposite sides meet, you get a sea arch — a natural bridge of rock with the sea running beneath it. The arch is spectacular but temporary: its roof is unsupported and eventually collapses. What is left standing is a stack, an isolated pillar of rock offshore. The stack is then attacked at its own base, and in time reduced to a low, wave-washed stump, visible only at low tide. Cave, arch, stack, stump: four stages of one story, and you can often see all four along a single stretch of coast."
+        },
+        {
+          "type": "figure",
+          "figureId": "coastal-erosion-sequence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two related features are worth naming. A blowhole, or gloup, is a vertical shaft from a sea cave to the cliff top; at high tide, spray shoots out of it like a geyser. A geo is a long, narrow inlet cut along a fault line. The world's textbook examples are the Twelve Apostles in Victoria, Australia (stacks), Durdle Door in Dorset (an arch), and the Old Man of Hoy in Orkney (a stack). In India, the limestone headlands of Neil Island in the Andaman group carry a well-known natural rock arch, and the Andaman coast generally is a fine laboratory for caves and arches."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Where the sea gives back: beaches, spits, bars, tombolos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Erosion is only half the story. The material the sea tears away has to go somewhere, and where it settles we get depositional landforms. The simplest is the beach: a body of loose sediment — sand, shingle, cobbles — moved by waves and currents and deposited between high and low water. A beach is not a static pile; it is a dynamic system that changes with the seasons. In calm weather, constructive waves (low, long, gentle) push sediment up the beach and build a wide berm. In stormy weather, destructive waves (high, steep, closely spaced) drag it offshore into longshore bars. The beach you walk on in May is not the beach you walked on in December."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the two landforms students most often confuse. A spit is a ridge of sediment attached to the land at one end and free at the other, built out into the sea by longshore drift. It forms where the coast suddenly changes direction — at the mouth of a bay, or past a headland — so that the drifting sediment is carried into open water and dropped. If the free end is turned back by wave action, you get a hooked or recurved spit. A bar is the same ridge, but it has grown right across a bay or between two headlands, closing it off. The rule of thumb: a spit is attached at one end, a bar at both."
+        },
+        {
+          "type": "figure",
+          "figureId": "depositional-coast"
+        },
+        {
+          "type": "paragraph",
+          "text": "When a bar closes off a body of water behind it, that water becomes a lagoon — brackish, shallow, often separated from the sea by only a narrow strip of sand. India has two magnificent examples. Chilika in Odisha, the country's largest brackish-water lagoon, is separated from the Bay of Bengal by a sand bar breached by a narrow mouth; its salinity and its fishery depend on how open that mouth is. Pulicat, on the Andhra Pradesh–Tamil Nadu border, is the second largest. A tombolo is a bar that joins an island to the mainland, or two islands to each other; Chesil Beach in Dorset, which ties the Isle of Portland to the English coast, is the classic example."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Coasts rising and drowning: submergent and emergent",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Coastlines are not fixed. Land can rise, land can sink, and the sea can rise or fall. When the land sinks relative to the sea — or the sea rises — we get a submergent coast, and its signature is the drowned valley. A ria is a drowned river valley: funnel-shaped, widening seaward, with the river still flowing into its head. A fjord is a drowned glacial trough: deep, steep-sided, U-shaped, often with a shallow threshold at its mouth. A dalmatian coast is a set of drowned valleys running parallel to the shore, producing a line of long, narrow islands — the coast of Croatia is the type example."
+        },
+        {
+          "type": "paragraph",
+          "text": "When the land rises relative to the sea — or the sea falls — we get an emergent coast. Here the signature is the abandoned shoreline: raised beaches, marine terraces, old cliff lines now standing well above the water, and broad coastal plains. The classic Indian example is the eastern coastal plain, wide and delta-built, with the deltas of the Mahanadi, Godavari, Krishna and Kaveri. The western coastal plain, by contrast, is narrow, and its coast is generally described as submergent — the estuaries of the Narmada and Tapti, and the backwaters of Kerala, are drowned valleys. Treat this as a broad generalisation rather than a law; coastlines are complicated, and geologists still argue about the details."
+        },
+        {
+          "type": "paragraph",
+          "text": "Emergence and submergence are not only events of geological time. The Sumatra–Andaman earthquake of 26 December 2004 shifted parts of the Andaman and Nicobar coastline vertically by up to about a metre, drowning some beaches and lifting others clear of the water. Overnight, a coast that had been emergent became submergent. That is a useful reminder: the sea is not the only thing that moves."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Coral, mangroves and India's eroding coast",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Coral reefs are the sea's own architecture. They are built by tiny animals — polyps — that secrete calcium carbonate skeletons, and they host microscopic algae called zooxanthellae in their tissues. That partnership sets strict conditions: water warmer than about 20°C and cooler than about 30°C, shallow (generally less than 60 metres, ideally under 25), clear, saline and well-oxygenated. This is why reefs hug the tropics, avoid river mouths (silt chokes them) and die in fresh water. Three forms are recognised: the fringing reef, growing directly against the shore; the barrier reef, separated from the shore by a lagoon; and the atoll, a ring of reef enclosing a lagoon with no land in the middle."
+        },
+        {
+          "type": "paragraph",
+          "text": "How does an atoll form? Charles Darwin, in 1842, proposed subsidence. Imagine a volcanic island with a fringing reef. The island slowly sinks. The reef, which needs sunlight, grows upward at the same pace, so it stays at the surface. A lagoon opens between the retreating shore and the reef: this is a barrier reef. If subsidence continues until the island disappears entirely beneath the water, only the ring of coral remains — an atoll. Darwin's idea was disputed for a century. Then, in the early 1950s, drilling at Enewetak Atoll in the Marshall Islands passed through more than a kilometre of shallow-water coral limestone before striking volcanic rock. The reef had indeed grown upward while the island sank. Darwin was right."
+        },
+        {
+          "type": "figure",
+          "figureId": "atoll-formation"
+        },
+        {
+          "type": "paragraph",
+          "text": "India's reefs lie in the Gulf of Mannar, the Gulf of Kutch, the Andaman and Nicobar Islands, and Lakshadweep — the last being the country's only true atoll group. Mangroves are the other great coastal ecosystem. These are salt-tolerant trees with remarkable adaptations: stilt roots and pneumatophores (breathing roots that stick up out of the mud), and vivipary, in which the seed germinates while still attached to the parent tree. Mangroves matter for four reasons: they absorb wave energy and so protect the coast from cyclones and tsunamis; they are nurseries for fish and prawns; they trap sediment and build land; and they store carbon — 'blue carbon' — at rates far exceeding most terrestrial forests. The Sundarbans, shared between India and Bangladesh, is the world's largest mangrove forest; Bhitarkanika in Odisha, Pichavaram in Tamil Nadu and Coringa in Andhra Pradesh are other important Indian stands. India's total mangrove cover is roughly 5,000 square kilometres."
+        },
+        {
+          "type": "paragraph",
+          "text": "And yet India's coastline is in trouble. Studies by the National Centre for Coastal Research suggest that close to a third of the mainland coastline is eroding, a little over a quarter is accreting, and the rest is stable. The causes are a mixture of natural and human. Dams and barrages upstream trap the sediment that would otherwise rebuild the coast — a delta starved of silt begins to retreat. Ports, breakwaters and sea walls interrupt longshore drift, so erosion is transferred to the coast downdrift of the structure. Sand mining removes the beach itself. Add sea-level rise and more frequent cyclones, and you have a coast under pressure. Responses divide into hard engineering (sea walls, groynes, breakwaters, tetrapods) and soft engineering (beach nourishment, dune stabilisation, mangrove planting). Hard structures protect one stretch of coast by starving the next, which is why Coastal Regulation Zone rules and integrated coastal zone management matter as much as any engineering."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "coastal-erosion-sequence",
+      "kind": "diagram",
+      "title": "From cave to stump: the life of a headland",
+      "caption": "Four plan-view panels, read left to right. Notice that the coastline itself straightens as the headland is destroyed — the stack and stump are the last survivors of a promontory that once reached much further out to sea. This is the master figure for any question on cliff retreat or headland erosion.",
+      "alt": "Four-panel plan-view sequence showing a sea cave enlarging into an arch, then collapsing into a stack and finally a wave-washed stump, with the coastline straightening as the headland is destroyed.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' role='img' aria-label='Four-panel plan-view sequence showing a sea cave enlarging into an arch, then collapsing into a stack and finally a wave-washed stump'><text x='400' y='26' text-anchor='middle' font-size='17' font-weight='700' fill='var(--ink)'>From cave to stump: the life of a headland</text><text x='400' y='46' text-anchor='middle' font-size='12' fill='var(--muted)'>Plan view · not to scale · the cliff retreats left to right</text><g><rect x='20' y='70' width='175' height='250' fill='var(--paper-2)' stroke='var(--rule)'/><path d='M20,200 L20,320 L195,320 L195,200 C160,200 150,155 107,155 C65,155 55,200 20,200 Z' fill='var(--rule)' fill-opacity='0.45' stroke='var(--ink)' stroke-width='1.5'/><circle cx='95' cy='172' r='9' fill='var(--ink)'/><text x='107' y='345' text-anchor='middle' font-size='13' font-weight='700' fill='var(--ink)'>1. Sea cave</text><text x='107' y='362' text-anchor='middle' font-size='11' fill='var(--muted)'>a joint is quarried out</text></g><g><rect x='215' y='70' width='175' height='250' fill='var(--paper-2)' stroke='var(--rule)'/><path d='M215,200 L215,320 L390,320 L390,200 C355,200 345,155 302,155 C260,155 250,200 215,200 Z' fill='var(--rule)' fill-opacity='0.45' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='302' cy='180' rx='13' ry='17' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='1.5'/><text x='302' y='345' text-anchor='middle' font-size='13' font-weight='700' fill='var(--ink)'>2. Sea arch</text><text x='302' y='362' text-anchor='middle' font-size='11' fill='var(--muted)'>the cave cuts right through</text></g><g><rect x='410' y='70' width='175' height='250' fill='var(--paper-2)' stroke='var(--rule)'/><path d='M410,215 L410,320 L585,320 L585,215 C550,215 530,210 497,210 C465,210 445,215 410,215 Z' fill='var(--rule)' fill-opacity='0.45' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='497' cy='160' rx='17' ry='22' fill='var(--rule)' fill-opacity='0.45' stroke='var(--ink)' stroke-width='1.5'/><text x='497' y='345' text-anchor='middle' font-size='13' font-weight='700' fill='var(--ink)'>3. Stack</text><text x='497' y='362' text-anchor='middle' font-size='11' fill='var(--muted)'>the arch roof collapses</text></g><g><rect x='605' y='70' width='175' height='250' fill='var(--paper-2)' stroke='var(--rule)'/><path d='M605,215 L605,320 L780,320 L780,215 C745,215 725,210 692,210 C660,210 640,215 605,215 Z' fill='var(--rule)' fill-opacity='0.45' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='692' cy='196' rx='15' ry='8' fill='var(--rule)' fill-opacity='0.45' stroke='var(--ink)' stroke-width='1.5'/><text x='692' y='345' text-anchor='middle' font-size='13' font-weight='700' fill='var(--ink)'>4. Stump</text><text x='692' y='362' text-anchor='middle' font-size='11' fill='var(--muted)'>awash at low tide</text></g></svg>"
+    },
+    {
+      "id": "depositional-coast",
+      "kind": "diagram",
+      "title": "A depositional coast: spit, bar, lagoon and tombolo",
+      "caption": "The single most useful thing to notice is the difference in attachment. The spit on the left is joined to land at one end only, so the bay stays open. The bar on the right is joined at both ends, so the water behind it is trapped as a lagoon. The tombolo in the middle is a bar that happens to have caught an island.",
+      "alt": "Plan view of a depositional coast showing a beach along the shore, a spit growing across a bay, a bar enclosing a lagoon, and a tombolo joining an island to the mainland, with longshore drift arrows.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 440' role='img' aria-label='Plan view of a depositional coast showing a beach, a spit growing across a bay, a bar enclosing a lagoon, and a tombolo joining an island to the mainland'><text x='400' y='26' text-anchor='middle' font-size='17' font-weight='700' fill='var(--ink)'>A depositional coast: where the sea gives back</text><text x='400' y='46' text-anchor='middle' font-size='12' fill='var(--muted)'>Plan view · not to scale</text><rect x='0' y='60' width='800' height='280' fill='var(--paper-2)'/><path d='M0,180 L130,180 C155,180 165,215 200,235 C240,258 320,262 370,240 C405,224 420,185 450,180 L520,180 C545,180 555,205 585,218 C620,233 680,235 715,220 C745,207 755,185 780,180 L800,180 L800,440 L0,440 Z' fill='var(--rule)' fill-opacity='0.45' stroke='var(--ink)' stroke-width='1.5'/><path d='M0,188 L130,188 C155,188 165,223 200,243 C240,266 320,270 370,248 C405,232 420,193 450,188 L520,188 C545,188 555,213 585,226 C620,241 680,243 715,228 C745,215 755,193 780,188 L800,188' fill='none' stroke='var(--accent)' stroke-width='7' stroke-opacity='0.55'/><path d='M196,222 C250,232 300,240 345,242 L348,252 C300,250 250,242 196,232 Z' fill='var(--accent)' fill-opacity='0.5' stroke='var(--ink)' stroke-width='1.2'/><path d='M520,182 C600,196 700,196 780,182 L780,192 C700,206 600,206 520,192 Z' fill='var(--accent)' fill-opacity='0.5' stroke='var(--ink)' stroke-width='1.2'/><path d='M442,180 L444,138 L456,138 L458,180 Z' fill='var(--accent)' fill-opacity='0.5' stroke='var(--ink)' stroke-width='1.2'/><ellipse cx='450' cy='124' rx='24' ry='15' fill='var(--rule)' fill-opacity='0.6' stroke='var(--ink)' stroke-width='1.5'/><path d='M60,150 L180,150 M180,150 L168,143 M180,150 L168,157' fill='none' stroke='var(--ink)' stroke-width='2'/><path d='M560,150 L680,150 M680,150 L668,143 M680,150 L668,157' fill='none' stroke='var(--ink)' stroke-width='2'/><text x='120' y='132' text-anchor='middle' font-size='12' fill='var(--ink)'>Longshore drift</text><text x='620' y='132' text-anchor='middle' font-size='12' fill='var(--ink)'>Longshore drift</text><text x='55' y='250' font-size='12' fill='var(--ink)'>Beach</text><path d='M60,240 L60,192' stroke='var(--muted)' stroke-width='1'/><text x='250' y='200' font-size='12' fill='var(--ink)'>Spit</text><path d='M268,205 L285,238' stroke='var(--muted)' stroke-width='1'/><text x='650' y='160' text-anchor='middle' font-size='12' fill='var(--ink)'>Bar</text><path d='M650,168 L650,186' stroke='var(--muted)' stroke-width='1'/><text x='650' y='228' text-anchor='middle' font-size='12' fill='var(--ink)'>Lagoon</text><text x='520' y='150' font-size='12' fill='var(--ink)'>Tombolo</text><path d='M512,155 L460,160' stroke='var(--muted)' stroke-width='1'/><text x='450' y='92' text-anchor='middle' font-size='12' fill='var(--ink)'>Island</text></svg>"
+    },
+    {
+      "id": "atoll-formation",
+      "kind": "diagram",
+      "title": "How an atoll is born: Darwin's subsidence theory",
+      "caption": "Read the three panels as three moments in the life of one island. The coral (accent colour) never stops growing upward; the volcanic island (grey) never stops sinking. The lagoon is the gap that opens between them, and the atoll is what remains when the island has gone completely.",
+      "alt": "Three cross-sections showing an atoll forming as a volcanic island subsides while coral grows upward: fringing reef, barrier reef, and atoll.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 340' role='img' aria-label='Three cross-sections showing an atoll forming as a volcanic island subsides while coral grows upward: fringing reef, barrier reef, atoll'><text x='400' y='26' text-anchor='middle' font-size='17' font-weight='700' fill='var(--ink)'>How an atoll is born: Darwin's subsidence theory</text><text x='400' y='46' text-anchor='middle' font-size='12' fill='var(--muted)'>Cross-section · not to scale · arrows show subsidence</text><g><rect x='20' y='60' width='240' height='250' fill='var(--paper-2)' stroke='var(--rule)'/><line x1='20' y1='150' x2='260' y2='150' stroke='var(--muted)' stroke-width='1' stroke-dasharray='6 4'/><path d='M140,110 L70,250 L210,250 Z' fill='var(--rule)' fill-opacity='0.6' stroke='var(--ink)' stroke-width='1.5'/><path d='M120,150 L70,250' stroke='var(--accent)' stroke-width='9' stroke-opacity='0.75' stroke-linecap='round'/><path d='M160,150 L210,250' stroke='var(--accent)' stroke-width='9' stroke-opacity='0.75' stroke-linecap='round'/><path d='M140,78 L140,108 M140,108 L134,98 M140,108 L146,98' fill='none' stroke='var(--ink)' stroke-width='1.5'/><text x='140' y='330' text-anchor='middle' font-size='13' font-weight='700' fill='var(--ink)'>1. Fringing reef</text></g><g><rect x='280' y='60' width='240' height='250' fill='var(--paper-2)' stroke='var(--rule)'/><line x1='280' y1='150' x2='520' y2='150' stroke='var(--muted)' stroke-width='1' stroke-dasharray='6 4'/><path d='M400,180 L360,250 L440,250 Z' fill='var(--rule)' fill-opacity='0.6' stroke='var(--ink)' stroke-width='1.5'/><path d='M335,150 L315,250' stroke='var(--accent)' stroke-width='9' stroke-opacity='0.75' stroke-linecap='round'/><path d='M465,150 L485,250' stroke='var(--accent)' stroke-width='9' stroke-opacity='0.75' stroke-linecap='round'/><path d='M400,78 L400,108 M400,108 L394,98 M400,108 L406,98' fill='none' stroke='var(--ink)' stroke-width='1.5'/><text x='350' y='218' text-anchor='middle' font-size='11' fill='var(--muted)'>lagoon</text><text x='400' y='330' text-anchor='middle' font-size='13' font-weight='700' fill='var(--ink)'>2. Barrier reef</text></g><g><rect x='540' y='60' width='240' height='250' fill='var(--paper-2)' stroke='var(--rule)'/><line x1='540' y1='150' x2='780' y2='150' stroke='var(--muted)' stroke-width='1' stroke-dasharray='6 4'/><path d='M660,205 L625,250 L695,250 Z' fill='none' stroke='var(--muted)' stroke-width='1.5' stroke-dasharray='5 4'/><path d='M595,150 L575,250' stroke='var(--accent)' stroke-width='9' stroke-opacity='0.75' stroke-linecap='round'/><path d='M725,150 L745,250' stroke='var(--accent)' stroke-width='9' stroke-opacity='0.75' stroke-linecap='round'/><path d='M660,78 L660,108 M660,108 L654,98 M660,108 L666,98' fill='none' stroke='var(--ink)' stroke-width='1.5'/><text x='660' y='200' text-anchor='middle' font-size='11' fill='var(--muted)'>lagoon</text><text x='660' y='330' text-anchor='middle' font-size='13' font-weight='700' fill='var(--ink)'>3. Atoll</text></g></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "Darwin, the Cocos Islands, and a kilometre of coral",
+    "body": "In April 1836, HMS Beagle anchored off the Cocos (Keeling) Islands in the Indian Ocean — a ring of coral barely a few metres above the sea, enclosing a green lagoon. Darwin had already worked out his theory on the west coast of South America, before he had ever seen a true coral reef; here, at last, was the confirmation. Coral polyps need sunlight and shallow water, yet this reef rose from an ocean floor thousands of metres deep. His explanation, published in 1842, was subsidence: the ocean floor sinks, and the coral grows upward to keep pace. The idea was disputed for a century. Then, in the early 1950s, drilling at Enewetak Atoll in the Marshall Islands cut through more than a kilometre of shallow-water coral before striking volcanic rock. Darwin's intuition, written 130 years earlier, was proved right."
+  },
+  "exam": {
+    "prelims": [
+      "Wave refraction concentrates energy on headlands and disperses it in bays — which is why headlands are eroded and bays are filled, and why coastlines tend to straighten.",
+      "A spit is attached to land at one end only; a bar is attached at both ends or spans a bay; a tombolo joins an island to the mainland or two islands to each other.",
+      "Ria = drowned river valley; fjord = drowned glacial trough; dalmatian coast = drowned valleys running parallel to the shore.",
+      "Coral needs warm (roughly 20–30°C), shallow, clear, saline, well-oxygenated water; it avoids river mouths and cold currents.",
+      "Darwin's subsidence theory explains atolls; Daly's glacial-control theory is the main alternative.",
+      "Chilika (Odisha) is India's largest brackish-water lagoon; Pulicat is the second largest; Lakshadweep is India's only atoll group."
+    ],
+    "mains": [
+      "Explain the sequence of landform development along a rocky headland, from sea cave to stump. (150 words)",
+      "'Coastal erosion in India is as much a problem of sediment starvation as of wave energy.' Discuss with reference to dams, ports and longshore drift. (250 words)",
+      "Describe the conditions necessary for coral growth and evaluate the evidence in support of Darwin's subsidence theory of atoll formation. (250 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Fetch",
+        "meaning": "The uninterrupted distance of open water over which the wind blows, which determines wave height."
+      },
+      {
+        "term": "Hydraulic action",
+        "meaning": "Erosion by the sheer force of water compressing and explosively releasing air trapped in rock joints."
+      },
+      {
+        "term": "Attrition",
+        "meaning": "Erosion caused by rock fragments knocking against one another in the surf, becoming smaller and rounder."
+      },
+      {
+        "term": "Wave-cut platform",
+        "meaning": "A gently sloping rock bench left at about low-tide level as a cliff retreats inland."
+      },
+      {
+        "term": "Spit",
+        "meaning": "A ridge of sediment built by longshore drift, attached to land at one end and free at the other."
+      },
+      {
+        "term": "Tombolo",
+        "meaning": "A bar of sediment joining an island to the mainland, or two islands to each other."
+      },
+      {
+        "term": "Ria",
+        "meaning": "A drowned river valley on a submergent coast, funnel-shaped and widening seaward."
+      },
+      {
+        "term": "Atoll",
+        "meaning": "A ring-shaped coral reef enclosing a lagoon, formed as a subsiding volcanic island is overgrown by upward-growing coral."
+      }
+    ]
+  },
+  "recap": [
+    "Waves, tides and currents are the sea's three tools. Wave refraction concentrates energy on headlands and spreads it across bays, so headlands erode and bays fill.",
+    "The sea erodes by hydraulic action, abrasion, attrition and solution. Cliff retreat produces the wave-cut notch and the wave-cut platform.",
+    "On a headland, the sequence runs cave → arch → stack → stump. Each stage is the collapse of the one before it.",
+    "Deposition builds beaches, spits (attached at one end), bars (attached at both), lagoons (water trapped behind a bar) and tombolos (bars that catch islands).",
+    "Submergent coasts show rias, fjords and dalmatian coasts; emergent coasts show raised beaches and marine terraces. India's west coast is broadly submergent, its east coast broadly emergent.",
+    "Coral reefs need warm, shallow, clear, saline water; Darwin's subsidence theory explains atolls. Mangroves protect coasts, nurse fisheries and store blue carbon — and roughly a third of India's coastline is eroding."
+  ],
+  "nextUp": "We have followed water across the surface — down rivers, under glaciers, across deserts, and now along the shore. But water has a second life, one lived entirely underground. Next time we go beneath the surface into limestone country, where water does not flow in channels but dissolves its own plumbing: sinkholes, dolines, uvalas and poljes; caves hung with stalactites and stalagmites; streams that vanish into the ground and springs that appear from nowhere; and the tower karst of Guilin. We will end in India, at Borra, Belum and the limestone hills of Meghalaya. Bring the vocabulary of solution you have just met on the coast — carbonation is about to become the main event.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "River",
+      "href": "https://en.wikipedia.org/wiki/River",
+      "kind": "wiki"
+    },
+    {
+      "label": "Glacier",
+      "href": "https://en.wikipedia.org/wiki/Glacier",
+      "kind": "wiki"
+    },
+    {
+      "label": "Aeolian processes",
+      "href": "https://en.wikipedia.org/wiki/Aeolian_processes",
+      "kind": "wiki"
+    },
+    {
+      "label": "Coast",
+      "href": "https://en.wikipedia.org/wiki/Coast",
+      "kind": "wiki"
+    },
+    {
+      "label": "Karst",
+      "href": "https://en.wikipedia.org/wiki/Karst",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-landforms",
+    "unitTitle": "Landforms: The Signature of Water, Ice, Wind and Sea",
+    "lessonId": "geo-landforms-4",
+    "lessonNumber": 4,
+    "lessonCount": 5,
+    "seriesLessonNumber": 16,
+    "syllabusNode": "Geography — Geomorphic processes and landforms"
+  },
+  "handoff": {
+    "covered": [
+      "Waves as energy in transit; fetch, wind speed and duration; swash and backwash; constructive versus destructive waves",
+      "Wave refraction and the headland-erosion/bay-filling rule; tides (spring and neap) and tidal range; longshore drift; Coriolis force and the reversing East India Coastal Current",
+      "Erosion processes: hydraulic action, abrasion, attrition, solution; wave-cut notch and wave-cut platform; controls on cliff retreat rate; Varkala laterite cliffs",
+      "Headland sequence: sea cave → sea arch → stack → stump; blowhole/gloup and geo; Twelve Apostles, Durdle Door, Old Man of Hoy, Neil Island natural arch",
+      "Deposition: beach and its seasonal profile; spit (attached one end) versus bar (attached both); lagoon; tombolo; Chilika, Pulicat, Chesil Beach",
+      "Submergent versus emergent coasts: ria, fjord, dalmatian coast, raised beach, marine terrace; India's west coast submergent, east coast emergent; 2004 Sumatra–Andaman earthquake vertical displacement",
+      "Coral reefs: growth conditions, fringing/barrier/atoll; Darwin's subsidence theory and the Enewetak drilling; Indian reef locations; mangroves — adaptations, four functions, Sundarbans, Bhitarkanika, Pichavaram, Coringa, ~5,000 sq km cover; NCCR coastal erosion figures; hard versus soft engineering; CRZ"
+    ],
+    "next": "Water Underground: Karst Topography — limestone and dolomite; carbonation and solution; sinkholes, dolines, uvalas, poljes; caves, stalactites, stalagmites, pillars; disappearing streams; karst springs; tower karst; karst hazards; India's karst regions (Borra, Belum, Meghalaya).",
+    "notes": "Three figures were built. 'coastal-erosion-sequence' is a four-panel plan view deliberately ordered as a process sequence (cave → arch → stack → stump) and doubles as a revision chart; reuse it whole rather than cropping it. 'depositional-coast' is the reusable plan view for spit/bar/lagoon/tombolo and is drawn so that the spit is attached at one end and the bar at both — that asymmetry is the visual point of the whole figure. 'atoll-formation' is the three-stage Darwin cross-section and should be called back in any question on coral reefs or subsidence. Callbacks paid: the Coriolis preview promised since Lesson 4 is now discharged in Section 1 (longshore drift and the East India Coastal Current); the fluvial vocabulary of Lesson 13 is reused for rias and drowned valleys; the glacial lesson's U-shaped trough is reused for fjords. Deliberately NOT done: the full classification of coastal types (Shepard, Valentin, Inman–Nordstrom), the physics of wave generation and the wave spectrum, beach morphodynamics and the Dean number, eustatic versus isostatic sea-level change as a named distinction, and any quantitative erosion-rate figures for specific Indian stretches. The NCCR erosion figure is given qualitatively as 'close to a third' — do not let a later lesson harden it into a precise number without checking which NCCR report is being cited. The mangrove cover figure is given as 'roughly 5,000 square kilometres' — same caution. Still unpaid: the Lehmann-to-Tharp women-in-science thread from Lesson 4, which now has no natural home in this unit and should be picked up in the karst lesson if a suitable opening appears (Inge Lehmann's seismological work would sit well with karst hazards and sinkhole detection)."
+  }
+}

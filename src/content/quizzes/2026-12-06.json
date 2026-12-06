@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:14:54.655Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2026-12-06",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the reservation of seats for Scheduled Castes and Scheduled Tribes in legislatures:\n1. Articles 330 and 332 of the Constitution provide for the reservation of seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and in the State Legislative Councils.\n2. The 104th Constitutional Amendment Act extended the reservation of seats for Scheduled Castes and Scheduled Tribes in legislatures up to 2030.\n3. The number of seats reserved for Scheduled Castes and Scheduled Tribes in a State's Lok Sabha delegation is determined in proportion to their share in the population of that State.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: Articles 330 and 332 provide for reservation in the Lok Sabha and the State Legislative Assemblies, not the Legislative Councils. The 104th Amendment (2019) extended SC/ST legislative reservation up to 2030, and Article 330(2) fixes the reserved seats in proportion to a State's SC/ST population — the principle behind reports that Tamil Nadu may get about 70 SC and four ST Assembly seats under the coming delimitation.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the effect of a sustained rise in international crude oil prices on the Indian economy:\n1. India is the world's third-largest consumer of crude oil and imports more than 80 per cent of its requirement.\n2. A sustained rise in crude oil prices worsens India's current account balance.\n3. A sustained rise in crude oil prices tends to strengthen the rupee against the US dollar.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statement 3 is incorrect: a higher crude import bill increases dollar demand and generally puts depreciation pressure on the rupee, not appreciation. India is the third-largest oil consumer and imports over 80 per cent of its crude, which is why the OPEC+ deadlock and Strait of Hormuz disruption were flagged as risks to the rupee.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. Attribution studies quantify the extent to which human-induced climate change has altered the likelihood or intensity of a specific extreme weather event.\n2. The Intergovernmental Panel on Climate Change (IPCC) conducts original climate research and publishes attribution studies on individual extreme events.\n3. India's National Action Plan on Climate Change includes a National Mission for Sustaining the Himalayan Ecosystem.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statement 2 is incorrect: the IPCC does not conduct original research; it assesses published scientific literature. Event-attribution studies — such as the finding that human-caused climate change made a powerful 'super El Niño' 6.5 times more likely — are produced by research groups such as World Weather Attribution, while the Himalayan ecosystem mission is one of the eight missions under India's NAPCC.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Zaporizhzhia, which figured in the news following Russian strikes, is a city located on the banks of which one of the following rivers?",
+      "options": [
+        "Danube",
+        "Dniester",
+        "Don",
+        "Dnieper"
+      ],
+      "answer": 3,
+      "explanation": "Zaporizhzhia stands on the Dnieper (Dnipro), which flows through Belarus and Ukraine before emptying into the Black Sea. The Danube, Dniester and Don do not pass through the city.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Vande Mataram — Bankim Chandra Chattopadhyay\n2. Sare Jahan Se Achha — Muhammad Iqbal\n3. Raghupati Raghav Raja Ram — Rabindranath Tagore\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Pair 3 is incorrectly matched: 'Raghupati Raghav Raja Ram' is a traditional devotional hymn popularised by Mahatma Gandhi, not a composition of Rabindranath Tagore. Vande Mataram was composed by Bankim Chandra Chattopadhyay and 'Sare Jahan Se Achha' by Muhammad Iqbal.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The head of Britain's MI6 has warned that artificial intelligence is amplifying Russian disinformation.\nStatement-II: Generative AI tools can produce and disseminate synthetic text, images and audio at scale and at very low cost.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct, and the second explains the first: the cheap, high-volume generation of synthetic content is precisely why the MI6 chief, speaking at a security conference in Doha, warned that AI is amplifying Russian disinformation and that Western governments face a difficult year ahead.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Bangladesh's International Crimes Tribunal, recently in the news in the context of Sheikh Hasina, was originally established to try crimes committed during which one of the following?",
+      "options": [
+        "The 1971 Liberation War",
+        "The 2024 student-led protests",
+        "The Chittagong Hill Tracts insurgency",
+        "The 1975 political assassinations"
+      ],
+      "answer": 0,
+      "explanation": "The International Crimes Tribunal was set up in 2010 to prosecute crimes against humanity and genocide committed during Bangladesh's 1971 Liberation War. It has more recently also tried cases arising from the 2024 crackdown, in which Sheikh Hasina — in India since August 2024 — has been convicted in absentia.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding Constitution Benches of the Supreme Court:\n1. A Constitution Bench is constituted under Article 145(3) of the Constitution to decide a substantial question of law as to the interpretation of the Constitution.\n2. The minimum number of judges who may sit to decide such a question is five.\n3. The Chief Justice of India has no discretion in referring a case to a Constitution Bench.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "3 only"
+      ],
+      "answer": 3,
+      "explanation": "Only statement 3 is incorrect: it is the Chief Justice of India who constitutes Constitution Benches and decides which cases are referred to them. Article 145(3) requires a minimum of five judges for a substantial question of constitutional interpretation — the provision under which a five-judge Bench was recently constituted to hear the challenge to the Election Commissioner Appointments Act.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "Parliament passes a constitutional amendment providing for 33 per cent reservation for women in the Lok Sabha and the State Legislative Assemblies. Which one of the following correctly describes the procedure required for such an amendment to come into force?",
+      "options": [
+        "A special majority in each House of Parliament alone is sufficient",
+        "A special majority in each House of Parliament plus ratification by the legislatures of at least half of the States",
+        "A special majority in each House of Parliament plus the approval of the Supreme Court",
+        "A simple majority in each House of Parliament plus ratification by all the States"
+      ],
+      "answer": 1,
+      "explanation": "Because the amendment alters representation in the State Legislative Assemblies, it attracts the proviso to Article 368(2) and requires ratification by the legislatures of not less than half the States. This is why seven NDA-ruled States convened special sessions to ratify the women's reservation amendment after its passage by Parliament.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "The term 'exclave', used in the context of Musandam in the Strait of Hormuz, refers to which one of the following?",
+      "options": [
+        "A part of a State's territory that is geographically separated from its main territory by the territory of another State",
+        "A territory administered by one State under a mandate of the United Nations",
+        "A strip of territory that provides a landlocked State with access to the sea",
+        "A territory over which two or more States exercise joint sovereignty"
+      ],
+      "answer": 0,
+      "explanation": "An exclave is a detached portion of a State's territory surrounded by foreign territory; Musandam, an Omani governorate separated from the rest of Oman by the UAE and commanding the southern shore of the Strait of Hormuz, is a textbook example. Seen from the surrounding State's perspective, the same territory is an enclave.",
+      "topic": "Geography"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding reservation in public employment in India:\n1. Article 16(4) permits the State to make provision for reservation in appointments in favour of any backward class of citizens not adequately represented in the services under the State, subject to a ceiling of 50 per cent expressly laid down in the Constitution.\n2. Article 16(4A) enables the State to make provision for reservation in matters of promotion in favour of Scheduled Castes and Scheduled Tribes.\n3. The expression 'meritorious reserved candidates' refers to candidates belonging to reserved categories who are selected against unreserved vacancies on the basis of their own merit.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: the 50 per cent ceiling is a judicial doctrine laid down in Indra Sawhney v. Union of India (1992), not a figure expressly written into Article 16(4). Article 16(4A), inserted by the 77th Amendment, permits reservation in promotion for SCs and STs, and the treatment of meritorious reserved candidates was at issue in the Allahabad High Court's ruling on UPPSC recruitment.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding India's external sector:\n1. A depreciation of the rupee against the US dollar tends to make India's exports more competitive in price terms.\n2. A depreciation of the rupee raises the rupee cost of India's crude oil imports.\n3. India's foreign exchange reserves consist only of foreign currency assets and gold.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "Statement 3 is incorrect: India's foreign exchange reserves comprise foreign currency assets, gold, Special Drawing Rights and the reserve tranche position with the IMF. The rupee's movement and the oil import bill were in focus after the RBI asked oil marketing companies to meet part of their dollar requirements by tapping the market.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Consider the following statements regarding the BrahMos supersonic cruise missile:\n1. BrahMos Aerospace is a joint venture between India's Defence Research and Development Organisation and Russia's NPO Mashinostroyeniya.\n2. India's accession to the Missile Technology Control Regime in 2016 enabled the extension of the BrahMos range and its export to third countries.\n3. The BrahMos is a subsonic cruise missile that flies at speeds below the speed of sound.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statement 3 is incorrect: BrahMos is a supersonic cruise missile flying at roughly Mach 2.8-3. The UAE is reported to be in advanced talks for an approximately $800 million BrahMos purchase, which would be India's largest defence export order yet, following the Philippines' earlier acquisition.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the international climate change architecture:\n1. The United Nations Framework Convention on Climate Change was adopted at the Rio Earth Summit in 1992 and entered into force in 1994.\n2. The Kyoto Protocol set binding emission reduction targets only for Annex I parties.\n3. The Paris Agreement replaced the UNFCCC.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statement 3 is incorrect: the Paris Agreement is an instrument adopted under the UNFCCC and does not replace it — the Convention remains in force. The Kyoto Protocol's quantified emission limitation and reduction commitments applied only to Annex I (developed) parties, which is why the WMO's warnings on El Niño persistence feed into the wider climate regime debate.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "The Reserve Bank of India has asked oil marketing companies to meet part of their dollar requirements by tapping the market. Which one of the following is the most likely objective of this measure?",
+      "options": [
+        "To reduce the RBI's own intervention in the foreign exchange market and allow greater market determination of the rupee's value",
+        "To increase the RBI's foreign exchange reserves",
+        "To reduce the Union government's fiscal deficit",
+        "To lower the yield on government securities"
+      ],
+      "answer": 0,
+      "explanation": "By directing oil marketing companies to source dollars from the market instead of through a centralised RBI window, the RBI reduces its own dollar sales and lets demand and supply play a greater role in price discovery of the rupee. The measure was reported alongside the rupee's weakening and the $46.7 billion rise in forex reserves in the first half of FY27.",
+      "topic": "Economy"
+    }
+  ]
+}

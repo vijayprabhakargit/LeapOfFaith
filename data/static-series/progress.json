@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-05T05:24:25.582Z",
+  "updatedAt": "2026-12-06T03:13:14.443Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -77,25 +77,30 @@
       "lessonId": "geo-landforms-3",
       "unitId": "geo-landforms",
       "date": "2026-12-05"
+    },
+    {
+      "lessonId": "geo-landforms-4",
+      "unitId": "geo-landforms",
+      "date": "2026-12-06"
     }
   ],
   "current": {
     "unitId": "geo-landforms",
-    "lessonId": "geo-landforms-4"
+    "lessonId": "geo-landforms-5"
   },
   "lastHandoff": {
-    "date": "2026-12-05",
-    "lessonId": "geo-landforms-3",
+    "date": "2026-12-06",
+    "lessonId": "geo-landforms-4",
     "covered": [
-      "Desert conditions: moisture deficit as the defining criterion, subtropical highs, rain shadows, continentality, cold offshore currents; dominance of mechanical and salt weathering; exhumation and relict landforms",
-      "Wind erosion: deflation (blowouts, deflation hollows, lag deposits, desert pavement/reg/gobi), abrasion (yardangs, ventifacts, dreikanter, mushroom and pedestal rocks, the basal limit of sandblasting), attrition (rounding, frosting, manufacture of silt)",
-      "Arid basin landforms: alluvial fan, bajada, pediment and pediplanation, inselberg and bornhardt, playa, bolson, wadi; Indian examples — Sambhar, Didwana, Pachpadra, the Rann of Kutch, the Karnataka and Tamil Nadu inselbergs",
-      "Dunes: saltation, suspension and creep; barchan, transverse, seif/longitudinal, star, parabolic, reversing and dome forms; the horns rule; the Thar's seif and barchan fields",
-      "Loess: definition, properties, glacial-outwash and desert-dust sources, the Chinese Loess Plateau and the Hwang Ho, other loess belts, Bodélé-to-Amazon dust, Thar and Rann dust over the Indo-Gangetic plain and the Arabian Sea",
-      "Desertification and sand encroachment: UNCCD definition, causes, ISRO atlas figure, COP14 New Delhi 2019 and the 26 million hectare pledge, the Indira Gandhi Canal and its waterlogging and salinity, CAZRI Jodhpur, shelterbelts, sewan grass and khejri",
-      "The Thar and the monsoon: the four reasons for Thar aridity, the Aravalli's parallel alignment, Holocene lake high stands, post-4,000 BP dune reactivation, the Ghaggar-Hakra palaeochannel"
+      "Waves as energy in transit; fetch, wind speed and duration; swash and backwash; constructive versus destructive waves",
+      "Wave refraction and the headland-erosion/bay-filling rule; tides (spring and neap) and tidal range; longshore drift; Coriolis force and the reversing East India Coastal Current",
+      "Erosion processes: hydraulic action, abrasion, attrition, solution; wave-cut notch and wave-cut platform; controls on cliff retreat rate; Varkala laterite cliffs",
+      "Headland sequence: sea cave → sea arch → stack → stump; blowhole/gloup and geo; Twelve Apostles, Durdle Door, Old Man of Hoy, Neil Island natural arch",
+      "Deposition: beach and its seasonal profile; spit (attached one end) versus bar (attached both); lagoon; tombolo; Chilika, Pulicat, Chesil Beach",
+      "Submergent versus emergent coasts: ria, fjord, dalmatian coast, raised beach, marine terrace; India's west coast submergent, east coast emergent; 2004 Sumatra–Andaman earthquake vertical displacement",
+      "Coral reefs: growth conditions, fringing/barrier/atoll; Darwin's subsidence theory and the Enewetak drilling; Indian reef locations; mangroves — adaptations, four functions, Sundarbans, Bhitarkanika, Pichavaram, Coringa, ~5,000 sq km cover; NCCR coastal erosion figures; hard versus soft engineering; CRZ"
     ],
-    "next": "The Sea at Work: Coastal Landforms — waves, tides and currents; erosion (hydraulic action, abrasion, attrition, solution); cliffs, wave-cut platforms, sea caves, arches, stacks; deposition (beaches, spits, bars, tombolos, lagoons); coastal classification (submergent vs emergent); coral reefs and atolls; mangroves; coastal erosion and India's coastline.",
-    "notes": "Three figures were built. 'dune-morphology' is the master figure for any dune question — the four panels are deliberately ordered by wind regime (one wind with little sand, one wind with much sand, two winds, many winds), so it doubles as a revision chart; reuse it whole rather than cropping it. 'desert-landscape' is the reusable arid-basin cross-section and should be called back in any question on pediplanation, inselbergs or playas. 'thar-monsoon' is the schematic map for the Indian section and is drawn so that the Thar's eastern edge hugs the Aravalli, which is the visual point of the whole figure. Callbacks paid: the fluvial vocabulary from Lesson 13 (alluvial fan, bajada, wadi, sheet wash, base level) is used as the contrast case throughout, and the glacial lesson's rock flour is picked up as one of the two sources of loess. Deliberately NOT done: the full Davisian arid cycle with its named stages, the classification of draas and megadunes, the physics of saltation thresholds and fluid threshold velocities, and any quantitative dust-flux figures. The Khejarli anecdote is well documented and safe; keep the 363 figure and the Bishnoi decree. The ISRO desertification figure is given qualitatively as 'close to 30 per cent' — do not let a later lesson harden it into a precise number without checking which edition of the atlas is being cited. Still unpaid: the Lehmann-to-Tharp women-in-science thread from Lesson 4, and the Coriolis preview, which is now overdue — the coastal lesson is its natural home, since longshore drift and the Ekman spiral both need it."
+    "next": "Water Underground: Karst Topography — limestone and dolomite; carbonation and solution; sinkholes, dolines, uvalas, poljes; caves, stalactites, stalagmites, pillars; disappearing streams; karst springs; tower karst; karst hazards; India's karst regions (Borra, Belum, Meghalaya).",
+    "notes": "Three figures were built. 'coastal-erosion-sequence' is a four-panel plan view deliberately ordered as a process sequence (cave → arch → stack → stump) and doubles as a revision chart; reuse it whole rather than cropping it. 'depositional-coast' is the reusable plan view for spit/bar/lagoon/tombolo and is drawn so that the spit is attached at one end and the bar at both — that asymmetry is the visual point of the whole figure. 'atoll-formation' is the three-stage Darwin cross-section and should be called back in any question on coral reefs or subsidence. Callbacks paid: the Coriolis preview promised since Lesson 4 is now discharged in Section 1 (longshore drift and the East India Coastal Current); the fluvial vocabulary of Lesson 13 is reused for rias and drowned valleys; the glacial lesson's U-shaped trough is reused for fjords. Deliberately NOT done: the full classification of coastal types (Shepard, Valentin, Inman–Nordstrom), the physics of wave generation and the wave spectrum, beach morphodynamics and the Dean number, eustatic versus isostatic sea-level change as a named distinction, and any quantitative erosion-rate figures for specific Indian stretches. The NCCR erosion figure is given qualitatively as 'close to a third' — do not let a later lesson harden it into a precise number without checking which NCCR report is being cited. The mangrove cover figure is given as 'roughly 5,000 square kilometres' — same caution. Still unpaid: the Lehmann-to-Tharp women-in-science thread from Lesson 4, which now has no natural home in this unit and should be picked up in the karst lesson if a suitable opening appears (Inge Lehmann's seismological work would sit well with karst hazards and sinkhole detection)."
   }
 }
