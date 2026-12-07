@@ -253,12 +253,12 @@
   "references": [
     {
       "label": "NCERT Class XI — Fundamentals of Physical Geography",
-      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "href": "https://ncert.nic.in/textbook.php?kegy2=0-14",
       "kind": "official"
     },
     {
       "label": "NCERT Class XI — India: Physical Environment",
-      "href": "https://ncert.nic.in/textbook/pdf/kegy301.pdf",
+      "href": "https://ncert.nic.in/textbook.php?kegy1=0-6",
       "kind": "official"
     },
     {
