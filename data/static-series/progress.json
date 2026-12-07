@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-06T03:13:14.443Z",
+  "updatedAt": "2026-12-07T02:20:14.180Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -82,25 +82,32 @@
       "lessonId": "geo-landforms-4",
       "unitId": "geo-landforms",
       "date": "2026-12-06"
+    },
+    {
+      "lessonId": "geo-landforms-5",
+      "unitId": "geo-landforms",
+      "date": "2026-12-07"
     }
   ],
   "current": {
-    "unitId": "geo-landforms",
-    "lessonId": "geo-landforms-5"
+    "unitId": "geo-atmosphere",
+    "lessonId": "geo-atmosphere-1"
   },
   "lastHandoff": {
-    "date": "2026-12-06",
-    "lessonId": "geo-landforms-4",
+    "date": "2026-12-07",
+    "lessonId": "geo-landforms-5",
     "covered": [
-      "Waves as energy in transit; fetch, wind speed and duration; swash and backwash; constructive versus destructive waves",
-      "Wave refraction and the headland-erosion/bay-filling rule; tides (spring and neap) and tidal range; longshore drift; Coriolis force and the reversing East India Coastal Current",
-      "Erosion processes: hydraulic action, abrasion, attrition, solution; wave-cut notch and wave-cut platform; controls on cliff retreat rate; Varkala laterite cliffs",
-      "Headland sequence: sea cave → sea arch → stack → stump; blowhole/gloup and geo; Twelve Apostles, Durdle Door, Old Man of Hoy, Neil Island natural arch",
-      "Deposition: beach and its seasonal profile; spit (attached one end) versus bar (attached both); lagoon; tombolo; Chilika, Pulicat, Chesil Beach",
-      "Submergent versus emergent coasts: ria, fjord, dalmatian coast, raised beach, marine terrace; India's west coast submergent, east coast emergent; 2004 Sumatra–Andaman earthquake vertical displacement",
-      "Coral reefs: growth conditions, fringing/barrier/atoll; Darwin's subsidence theory and the Enewetak drilling; Indian reef locations; mangroves — adaptations, four functions, Sundarbans, Bhitarkanika, Pichavaram, Coringa, ~5,000 sq km cover; NCCR coastal erosion figures; hard versus soft engineering; CRZ"
+      "Limestone and dolomite as soluble rocks; the three conditions for karst (soluble mineral, jointing/permeability, rainfall); why granite and sandstone do not give karst; gypsum and rock salt as fast-dissolving exceptions",
+      "Carbonation and solution; the reversible reaction CaCO3 + H2O + CO2 to Ca(HCO3)2, with forward = solution (cave cutting) and reverse = deposition (dripstone)",
+      "Surface karst: doline/sinkhole (solution and collapse types), uvala, polje, and the size ladder between them; terra rossa as the insoluble residue",
+      "Disappearing streams: swallow hole/ponor, blind valley, underground flow along the water table, and karst springs/resurgences; dye tracing as the field method",
+      "Caves: phreatic tubes formed below the water table, vadose canyons cut after the water table falls; two-phase cave development",
+      "Dripstone: stalactite (ceiling), stalagmite (floor), pillar/column, collectively speleothems; growth rates of a fraction of a millimetre per year and the use of speleothems as climate archives",
+      "Tower karst: climatic control on solution intensity, fenglin versus fengcong, Guilin and Yangshuo on the Li river, Ha Long Bay as drowned karst towers",
+      "India's karst regions: Borra caves (Ananthagiri hills, Visakhapatnam district, Andhra Pradesh; Gosthani river), Belum caves (Erramala hills, Kurnool district; longest cave system in the Indian plains), Kutumsar caves in Kanger Valley National Park, Bastar; Meghalaya karst (Mawsmai, Mawmluh, Siju, Krem Liat Prah in the Jaintia Hills, the longest cave in India)",
+      "Karst hazards and vulnerability: conduit flow with little filtration, rapid contaminant transport to springs, acid mine drainage in Meghalaya, quarrying and tourism pressure on show caves, sinkhole collapse induced by water-table lowering, engineering problems with dams and tunnels, geophysical void detection, polje flooding, and the non-renewability of karst features"
     ],
-    "next": "Water Underground: Karst Topography — limestone and dolomite; carbonation and solution; sinkholes, dolines, uvalas, poljes; caves, stalactites, stalagmites, pillars; disappearing streams; karst springs; tower karst; karst hazards; India's karst regions (Borra, Belum, Meghalaya).",
-    "notes": "Three figures were built. 'coastal-erosion-sequence' is a four-panel plan view deliberately ordered as a process sequence (cave → arch → stack → stump) and doubles as a revision chart; reuse it whole rather than cropping it. 'depositional-coast' is the reusable plan view for spit/bar/lagoon/tombolo and is drawn so that the spit is attached at one end and the bar at both — that asymmetry is the visual point of the whole figure. 'atoll-formation' is the three-stage Darwin cross-section and should be called back in any question on coral reefs or subsidence. Callbacks paid: the Coriolis preview promised since Lesson 4 is now discharged in Section 1 (longshore drift and the East India Coastal Current); the fluvial vocabulary of Lesson 13 is reused for rias and drowned valleys; the glacial lesson's U-shaped trough is reused for fjords. Deliberately NOT done: the full classification of coastal types (Shepard, Valentin, Inman–Nordstrom), the physics of wave generation and the wave spectrum, beach morphodynamics and the Dean number, eustatic versus isostatic sea-level change as a named distinction, and any quantitative erosion-rate figures for specific Indian stretches. The NCCR erosion figure is given qualitatively as 'close to a third' — do not let a later lesson harden it into a precise number without checking which NCCR report is being cited. The mangrove cover figure is given as 'roughly 5,000 square kilometres' — same caution. Still unpaid: the Lehmann-to-Tharp women-in-science thread from Lesson 4, which now has no natural home in this unit and should be picked up in the karst lesson if a suitable opening appears (Inge Lehmann's seismological work would sit well with karst hazards and sinkhole detection)."
+    "next": "The Atmosphere: Composition, Structure and Temperature — composition (nitrogen, oxygen, argon, CO2, water vapour, aerosols); vertical structure (troposphere, stratosphere, mesosphere, thermosphere, exosphere); lapse rate; temperature inversion; insolation and the heat budget; albedo; land-sea heating differences; urban heat islands.",
+    "notes": "Three figures were built, all original. 'karst-cross-section' is the master diagram for the whole unit and shows the doline, swallow hole, cave, dripstone, underground stream and karst spring in one frame; its teaching point is that the dripstone sits ABOVE the underground stream in age, not in space — the cave was cut first and decorated later. 'carbonation-cycle' is a two-column flow diagram deliberately laid out as solution on the left and deposition on the right, with a double-headed arrow between them; reuse it whole for any question on cave formation or on the reversibility of the reaction. 'tower-karst' carries a side panel explaining the climatic control and should be paired with the previous unit's coastal figure if Ha Long Bay comes up. Callbacks paid: the Inge Lehmann women-in-science thread promised in Lesson 4 is discharged in Section 6, where seismic refraction for void detection is linked to Lehmann's use of seismic waves; the coastal lesson is called back through drowned tower karst at Ha Long Bay. Deliberately NOT done: the full classification of karst (fluviokarst, glaciokarst, polygonal or cockpit karst), the karst cycle of erosion and its stages, the treatment of karst as a complete hydrological system with recharge and discharge zones, cave biology, karst in the Himalaya, the specific surveying bodies and the exact surveyed length of Krem Liat Prah, and any quantitative denudation or speleothem growth rates in numbers. Figures given are qualitative and must not be hardened without checking: Belum as 'more than three kilometres', Krem Liat Prah as 'tens of kilometres', Borra's limestone as simply 'ancient'. The Meghalayan Age anecdote (Mawmluh speleothem, 4,200 years before present, ratified 2018) is reusable in any later lesson on the Holocene, on palaeoclimate proxies, or on the 4.2 ka event and Harappan decline — the wording there is hedged deliberately, so keep the hedge."
   }
 }

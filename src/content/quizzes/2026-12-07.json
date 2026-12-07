@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:22:02.502Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-01",
+  "windowEnd": "2026-12-07",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the appointment of the Chief Election Commissioner and other Election Commissioners in India:\n1. Under the Election Commissioner Appointments Act, the selection committee consists of the Prime Minister, the Leader of Opposition in the Lok Sabha and the Chief Justice of India.\n2. The Chief Election Commissioner can be removed from office only in the manner and on the grounds prescribed for a judge of the Supreme Court.\n3. The Supreme Court has constituted a five-judge Constitution Bench to examine the validity of the Election Commissioner Appointments Act.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect because the Act provides for a Union Cabinet Minister nominated by the Prime Minister in place of the Chief Justice of India. Statements 2 and 3 are correct: the CEC has Supreme Court judge-like removal protection, and the Supreme Court has constituted a Constitution Bench to hear the challenge to the Act.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the Reserve Bank of India's Liquidity Adjustment Facility (LAF):\n1. The LAF includes repo and reverse repo operations.\n2. A Variable Rate Repo auction is used by the RBI to inject liquidity into the banking system.\n3. The Marginal Standing Facility allows banks to borrow overnight from the RBI against government securities.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The LAF comprises repo and reverse repo operations; Variable Rate Repo auctions are used to inject liquidity; and the Marginal Standing Facility is an overnight borrowing window against government securities.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. El Niño is characterised by above-average sea surface temperatures in the central and eastern equatorial Pacific.\n2. El Niño is generally associated with weaker monsoon rainfall over India.\n3. La Niña is the cool phase of the El Niño-Southern Oscillation.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three statements are correct. El Niño warms the central and eastern equatorial Pacific, tends to weaken the Indian summer monsoon, and La Niña is the cool phase of the ENSO cycle.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Gwadar port, the flagship project of the China-Pakistan Economic Corridor, is located in which one of the following provinces of Pakistan?",
+      "options": [
+        "Sindh",
+        "Balochistan",
+        "Punjab",
+        "Khyber Pakhtunkhwa"
+      ],
+      "answer": 1,
+      "explanation": "Gwadar port is located in Balochistan, Pakistan's largest province by area. The news brief identifies Gwadar as the CPEC flagship project located in Balochistan.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. National Anthem — Jana Gana Mana\n2. National Song — Vande Mataram\n3. National Calendar — Saka calendar\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched. Jana Gana Mana is the National Anthem, Vande Mataram is the National Song, and the Saka calendar is the National Calendar of India.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: US export controls on advanced AI chips are aimed at limiting China's access to high-end semiconductors.\nStatement-II: Advanced AI chips have both commercial and military applications, including in AI supercomputing and advanced weapons systems.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct, and Statement-II explains Statement-I. The dual-use nature of advanced AI chips — their commercial and military potential — is the rationale behind US export controls, as highlighted by the Nvidia congressional testimony.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The Taiwan Strait, which separates Taiwan from mainland China, is at its narrowest point adjacent to which one of the following Chinese provinces?",
+      "options": [
+        "Guangdong",
+        "Zhejiang",
+        "Fujian",
+        "Hainan"
+      ],
+      "answer": 2,
+      "explanation": "The Taiwan Strait is about 130 km wide at its narrowest point, separating Taiwan from Fujian province on the mainland. The brief specifically notes the strait's proximity to Fujian.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Bilkis Bano case:\n1. Bilkis Bano has moved the Supreme Court challenging the grant of bail to convicts in her case on the ground that she was not heard before the relief was granted.\n2. Her petition invokes the principles of natural justice and victim participation in bail proceedings.\n3. The Supreme Court's original jurisdiction over such a petition is exercised under Article 131 of the Constitution.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "3 only"
+      ],
+      "answer": 3,
+      "explanation": "Only statement 3 is NOT correct. Original writ jurisdiction for enforcement of fundamental rights lies under Article 32, while Article 131 deals with disputes between the Union and States. Statements 1 and 2 are correct as per the news brief.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "Operation Urja Suraksha, recently in the news, is associated with which one of the following?",
+      "options": [
+        "Indian Army evacuation of citizens from Sudan",
+        "Indian Navy escorting merchant vessels through the Strait of Hormuz",
+        "Indian Air Force joint exercise with the UAE",
+        "Indian Coast Guard anti-piracy patrol in the Gulf of Aden"
+      ],
+      "answer": 1,
+      "explanation": "Operation Urja Suraksha refers to the Indian Navy's escort of merchant vessels through the Strait of Hormuz, with about 20 warships deployed in the Western Arabian Sea and 33 vessels escorted.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following best describes the RBI's monetary policy stance of 'calibrated tightening'?",
+      "options": [
+        "The RBI will keep the repo rate unchanged regardless of inflation",
+        "The RBI may raise the policy rate further if inflation remains high",
+        "The RBI will rely only on open market operations and not on the repo rate",
+        "The RBI will reduce the repo rate to boost growth even if inflation rises"
+      ],
+      "answer": 1,
+      "explanation": "'Calibrated tightening' signals that the RBI may increase policy rates in a measured manner if inflation pressures persist. The MPC retained this stance while raising the repo rate by 50 basis points to 6 per cent.",
+      "topic": "Economy"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Dharavi Redevelopment Project:\n1. The Supreme Court has dismissed a challenge to the award of the project to the Adani Group.\n2. Dharavi is located in Mumbai, Maharashtra.\n3. Dharavi is among the largest informal settlements in Asia.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The Supreme Court cleared the Adani Group's award of the Dharavi Redevelopment Project, and Dharavi in Mumbai is one of Asia's largest informal settlements.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding the Monetary Policy Committee (MPC) of the Reserve Bank of India:\n1. The MPC has six members.\n2. The RBI Governor has a casting vote in case of a tie.\n3. The MPC is chaired by the Union Finance Minister.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct: the MPC has six members and the RBI Governor has a casting vote. Statement 3 is incorrect because the MPC is chaired by the RBI Governor, not the Finance Minister.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Which one of the following States announced a special assembly session to ratify the women's quota-linked Delimitation Bill?",
+      "options": [
+        "Chhattisgarh",
+        "Bihar",
+        "Assam",
+        "Manipur"
+      ],
+      "answer": 0,
+      "explanation": "Chhattisgarh announced a special assembly session to ratify the women's quota-linked Delimitation Bill, as mentioned in the news brief. This was part of the state ratification process following the Bill's passage in Parliament.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 14,
+      "question": "The term 'acute food insecurity', recently in the news in the context of El Niño, is best described by which one of the following?",
+      "options": [
+        "A situation when a person's inability to consume adequate food puts their life or livelihood in immediate danger",
+        "A chronic shortage of dietary diversity leading to micronutrient deficiencies",
+        "A seasonal decline in food production caused by rainfall variability",
+        "A permanent condition of poverty that limits access to food over decades"
+      ],
+      "answer": 0,
+      "explanation": "Acute food insecurity refers to a severe, immediate lack of adequate food that endangers lives or livelihoods. The WMO warned that El Niño could push an additional 49 million people into acute food insecurity by the end of 2027.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Consider the following statements regarding the passage of a Constitution Amendment Bill in Parliament:\n1. It can be introduced in either House of Parliament.\n2. It must be passed in each House by a majority of the total membership of that House and a majority of not less than two-thirds of the members present and voting.\n3. There is no provision for a joint sitting of both Houses to resolve a disagreement on a Constitution Amendment Bill.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. A Constitution Amendment Bill can be introduced in either House, requires the special majority in each House separately, and there is no provision for a joint sitting if the Houses disagree.",
+      "topic": "Polity & Governance"
+    }
+  ]
+}

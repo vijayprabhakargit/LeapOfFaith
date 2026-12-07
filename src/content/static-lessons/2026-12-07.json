@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:20:14.178Z",
+  "title": "Water Underground: Karst Topography",
+  "subtitle": "Rainwater is a weak acid and limestone is its favourite meal — learn to read the hollows, the caves and the rivers that vanish.",
+  "readMinutes": 14,
+  "hook": "Stand on a scrubby ridge in Kurnool district and nothing about the country looks dramatic. Then the rock opens, and you walk for more than three kilometres underground through Belum, past chambers hung with stone, along a stream that no map of the surface shows. No glacier carved this, no wind, no wave. Rain did it, one drop at a time, by dissolving the hill from the inside.",
+  "sections": [
+    {
+      "heading": "The rock that dissolves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For four lessons water has been an agent of force. It has hurled pebbles at a cliff, ground a river bed with sand, and dragged a longshore current past a headland. Now it is going to work without touching anything at all. It will dissolve a hill from the inside out. Karst is the landscape that results, and its agent is chemistry rather than impact — which is why the quietest process in this unit produces some of its strangest scenery."
+        },
+        {
+          "type": "paragraph",
+          "text": "The name is a place name. Karst comes from the Kras, the limestone plateau around Trieste where the border of Slovenia and Italy runs — the 'classical karst', where European geologists first puzzled over funnel-shaped hollows, caves and rivers that vanished into the ground. The word is now generic: any landscape shaped chiefly by the solution of rock is called karst, whether it lies in Guangxi or in Meghalaya."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the chemistry, and I want you to carry one equation through the rest of this lesson. Rainwater is not pure. Falling through the air it absorbs carbon dioxide; seeping through soil it picks up far more from decaying leaves, roots and soil microbes. That makes a weak acid — carbonic acid. When it reaches limestone, the calcium carbonate is converted into calcium bicarbonate, which is soluble and is carried away in solution."
+        },
+        {
+          "type": "callout",
+          "title": "The one equation to remember",
+          "text": "CaCO₃ + H₂O + CO₂ ⇌ Ca(HCO₃)₂. Look at the arrow: it has two heads. Left to right, limestone goes into solution and rock is removed — that is what carves a cave. Right to left, the bicarbonate breaks down and calcite is deposited — that is what builds dripstone. One reaction, two landforms, and you will meet both in the next two sections.",
+          "tone": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "So why limestone, and not granite or sandstone? Three conditions must come together. The rock must be soluble in weak acid, and calcite is. Water must be able to get inside the rock, which means joints, bedding planes and fractures; a massive, unjointed limestone simply sheds the rain. And there must be enough rainfall to keep water moving through the system. Where all three meet, you get karst. Granite and sandstone are essentially insoluble in carbonic acid; they weather by other processes and produce entirely different landforms. Dolomite — calcium magnesium carbonate — dissolves the same way but more slowly, leaving a magnesium-rich residue, so its karst is usually more subdued. Gypsum and rock salt dissolve faster still, but they rarely survive long at the surface."
+        }
+      ],
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "heading": "Reading the surface: hollows, and rivers that vanish",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Once solution begins along a joint, the ground above it starts to sag. The smallest result is a doline — called a sinkhole in most Indian textbooks — a closed, roughly circular or funnel-shaped hollow, from a few metres to a couple of hundred metres across, floored with reddish residual clay, which is simply the insoluble impurity the limestone left behind. Some dolines are pure solution features, eaten downwards by water; others are collapse dolines, formed when the roof of a cave below gives way. Seen from the air, a karst plateau looks pockmarked, like the moon in miniature."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dolines enlarge, and neighbours merge. When two or more coalesce into one larger irregular hollow, the result is an uvala. Push the process further and you reach a polje — a big, flat-floored depression kilometres across, with steep rocky sides and a floor covered in sediment. A polje almost always carries a stream across its floor that disappears at one end. That is the signature of karst: hollows with no surface outlet, because the outlet is underground."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Doline (sinkhole) — a single closed solution hollow, metres to a few hundred metres across.",
+            "Uvala — two or more dolines coalesced into a larger irregular hollow.",
+            "Polje — a large, flat-floored karst basin, kilometres across, usually with a stream that vanishes into it."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "paragraph",
+          "text": "This next idea is the one students find hardest to picture, so let me tell it as a story. A stream flows over impermeable rock, reaches the edge of the limestone, and simply disappears — down an opening called a swallow hole, or ponor. The valley downstream of that point is dry; geographers call it a blind valley. Underground, the water travels along joints and bedding planes near the water table. Somewhere further down the valley, where the valley floor has cut down to the level of that water table, the water comes back out as a spring — a karst spring, or resurgence. Rivers in karst country are traced not by walking their banks but by putting a harmless dye into a swallow hole and waiting at the springs."
+        },
+        {
+          "type": "figure",
+          "figureId": "karst-cross-section"
+        }
+      ],
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "heading": "The cave and its ornaments",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cave begins as a joint. Water moving below the water table, where every crack is full and the water is under pressure, dissolves the limestone along its pathway in all directions; the result is a phreatic tube, often roughly circular in cross-section. Later, if the land is uplifted or the valley deepens, the water table falls, the cave drains, and a stream now runs along its floor, cutting a canyon downwards. Most large cave systems show both phases at once: round upper passages that the water has abandoned, and a trench cut into the floor of the lower ones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the reaction reverses, and the cave decorates itself. Once the cave is air-filled, the water arriving from above is saturated with calcium bicarbonate. A drop hangs from the ceiling, a thin film of it exposed to the cave air. Carbon dioxide escapes from that film, the water becomes supersaturated, and a microscopic ring of calcite is deposited where the drop clings. Drip after drip, ring upon ring, the deposit grows downwards into a stalactite — the 'tite' holds tight to the ceiling. Water that falls to the floor deposits there instead, building a stalagmite upwards: the 'mite' might reach the ceiling. Where the two eventually meet, they fuse into a pillar, or column. All such cave deposits are called speleothems."
+        },
+        {
+          "type": "paragraph",
+          "text": "Growth is glacial by human standards — often a fraction of a millimetre a year — so a stalagmite a metre high may be tens of thousands of years old. That slowness is precisely why it matters scientifically. Each layer locks in the chemistry of the water that formed it, and therefore of the rainfall and the climate at the time. A broken stalagmite is not a rock. It is a damaged archive."
+        },
+        {
+          "type": "figure",
+          "figureId": "carbonation-cycle"
+        }
+      ],
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "heading": "Tower karst: when the climate turns up the heat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Karst is unusually sensitive to climate, because two of the three conditions for solution — how much water passes through, and how acid it is — are climatic. In the humid tropics both are at a maximum. Rainfall may exceed 2,000 millimetres a year, and the soil is warm, wet and full of rapidly decomposing organic matter, so the water reaching the limestone is loaded with CO₂ and is chemically aggressive. Solution proceeds quickly, and the limestone is eaten away along its joints until only the least-jointed masses are left standing."
+        },
+        {
+          "type": "paragraph",
+          "text": "What remains is tower karst: steep-sided residual hills of limestone rising abruptly from a flat alluvial plain, their bases undercut by solution, their flanks fluted by runnels. Where the towers stand isolated, the Chinese name is fenglin, 'peak forest' — the landscape of Guilin and Yangshuo on the Li river in Guangxi, painted so often that it has become the world's mental image of karst. Where the towers are still joined at the base, it is fengcong, 'peak cluster'. In Ha Long Bay in Vietnam the same towers have been drowned by the sea, giving karst meeting the coast — a direct handshake with the previous lesson."
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare that with a cool, temperate limestone country. There the same rock gives soft, soil-covered hollows and modest caves, because less rain falls and the soil produces less CO₂. Same rock, same equation, different climate, very different landscape. This is one of the cleanest demonstrations in physical geography that landforms are the product of process and climate together, not of rock alone."
+        },
+        {
+          "type": "callout",
+          "title": "Exam note",
+          "text": "If a question asks why tropical karst is so much more spectacular than temperate karst, do not answer 'because it is hotter'. Answer with water: more rainfall means more throughflow, and warmer, wetter soils mean more biogenic CO₂, so the same limestone dissolves faster. Heat works through chemistry, not directly.",
+          "tone": "exam"
+        },
+        {
+          "type": "figure",
+          "figureId": "tower-karst"
+        }
+      ],
+      "refs": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "heading": "India's karst country",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has no Guilin, but it has real karst. Start in the Eastern Ghats. The Borra caves lie in the Ananthagiri hills of Visakhapatnam district, Andhra Pradesh, cut into ancient limestone on the edge of the Araku valley. They are a classic show cave: a large chamber hung with stalactites and floored with stalagmites, with the Gosthani river rising in the same limestone country and draining east to the coast near Visakhapatnam. Borra is the example to quote when a question asks for a limestone cave in peninsular India."
+        },
+        {
+          "type": "paragraph",
+          "text": "Further west, in the Erramala hills of Kurnool district, lies Belum — more than three kilometres of passages, the longest cave system in the Indian plains, with a perennial underground stream and large chambers. It is a working reminder that in karst, the drainage is not where the surface map puts it. In Bastar, Chhattisgarh, the Kutumsar caves in Kanger Valley National Park show the same dripstone assemblage on a smaller scale. All three sit in ancient limestone belts of the peninsula that have been dissolving quietly for millions of years."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then there is Meghalaya, which is India's finest karst province and deserves to be remembered as such. The Shillong plateau is capped by thick limestone, and it receives some of the heaviest rainfall on the planet, so solution is fast and underground drainage is enormous. Mawsmai and Mawmluh caves near Cherrapunji are the best known; Siju cave in the Garo Hills is another; and Krem Liat Prah in the Jaintia Hills is the longest cave in India, with tens of kilometres of surveyed passages. Villages on the plateau depend on karst springs for their water — which is why the next section matters as much as this one."
+        }
+      ],
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "heading": "Fragile ground: hazards and vulnerable water",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is the point that turns karst from a curiosity into a policy problem. In a sandstone aquifer, water seeps through countless tiny pores; it may move a metre a day, and the rock filters and slows whatever travels with it. In a karst aquifer, water moves through open conduits — pipes, fissures and caves that may be metres across — at hundreds of metres, sometimes kilometres, a day. There is almost no filtration and almost no time for contaminants to break down. Whatever enters a swallow hole reappears at a spring, often within hours, essentially unchanged. Karst groundwater is therefore both abundant and extremely vulnerable."
+        },
+        {
+          "type": "paragraph",
+          "text": "In India the sources of that pollution are easy to list and hard to police. Fertiliser and pesticide applied to the thin soils above limestone go straight down. Untreated sewage from settlements on the plateau does the same. Limestone quarrying sends dust and blast vibrations into the fracture system. In Meghalaya, coal mining has left a legacy of acid mine drainage — water high in iron, sulphate and acidity — that emerges at the very springs villages drink from. And tourism is itself a pressure: in a show cave like Borra or Mawsmai, the breath of visitors raises humidity and carbon dioxide, slowly dulling dripstone that took millennia to build."
+        },
+        {
+          "type": "callout",
+          "title": "A cave is not a hole in a rock",
+          "text": "It is a plumbing system with an entrance. Everything that enters the system upstream reaches the tap downstream, usually within a day. That single sentence is the whole argument for karst-specific groundwater protection.",
+          "tone": "warning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Karst also fails physically. A sinkhole can open suddenly when a cave roof collapses, or when the water table is lowered by over-extraction so that the buoyant support of the water is removed from sediment filling a void. Leaking pipes, heavy buildings and reservoir impoundment all trigger collapse. Engineering in karst is notoriously difficult: dams leak through conduits that may run for kilometres, tunnels intersect water-filled caves, roads subside. This is why voids are mapped before construction, using microgravity, ground-penetrating radar and seismic refraction. And there is a thread back to Lesson 4 here — the same seismic waves that let Inge Lehmann locate the Earth's inner core are used by engineers to find empty space beneath a proposed dam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finally, karst floods in a peculiar way. A polje or a doline can fill like a bathtub when the swallow holes are blocked or the water table is high, and drain again within days. And karst is not renewable on human timescales: a cave destroyed by a quarry cannot be rebuilt, and a stalagmite grows back at a fraction of a millimetre a year. In karst, damage is effectively permanent."
+        }
+      ],
+      "refs": [
+        1,
+        6
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "karst-cross-section",
+      "kind": "diagram",
+      "title": "Karst: the surface and what lies beneath",
+      "caption": "Notice the two-way traffic of water. At the surface a doline has formed, and the stream flowing into it disappears down a swallow hole. Underground, that water has dissolved a cave along the joints and bedding planes, and it flows along the cave floor as an underground stream until the valley on the right cuts down to its level — where it re-emerges as a karst spring. Stalactites hang from the ceiling, stalagmites rise from the floor, and where they meet they form a pillar. Caves are cut while the water table is high; the dripstone is added after the cave drains.",
+      "alt": "Cross-section of karst terrain showing a doline and swallow hole on the surface, a cave with stalactites, stalagmites and a pillar, an underground stream and a karst spring emerging at a valley",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 460\" role=\"img\" aria-label=\"Cross-section of karst terrain showing a doline and swallow hole on the surface, a cave with stalactites, stalagmites and a pillar, an underground stream and a karst spring emerging at a valley\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"460\" fill=\"var(--paper-2)\"/><path d=\"M0,150 L120,146 L155,152 L190,196 L235,210 L275,196 L310,158 L345,150 L620,146 L650,190 L675,250 L700,300 L740,310 L800,312 L800,460 L0,460 Z\" fill=\"var(--rule)\" fill-opacity=\"0.18\"/><g stroke=\"var(--rule)\" stroke-width=\"1\" stroke-dasharray=\"7 6\"><line x1=\"0\" y1=\"232\" x2=\"628\" y2=\"230\"/><line x1=\"0\" y1=\"272\" x2=\"660\" y2=\"270\"/><line x1=\"0\" y1=\"312\" x2=\"694\" y2=\"308\"/><line x1=\"0\" y1=\"360\" x2=\"800\" y2=\"360\"/><line x1=\"0\" y1=\"410\" x2=\"800\" y2=\"410\"/></g><g stroke=\"var(--ink)\" stroke-width=\"1\" stroke-dasharray=\"4 5\" opacity=\"0.45\"><line x1=\"120\" y1=\"146\" x2=\"120\" y2=\"460\"/><line x1=\"300\" y1=\"152\" x2=\"300\" y2=\"460\"/><line x1=\"500\" y1=\"147\" x2=\"500\" y2=\"460\"/><line x1=\"730\" y1=\"308\" x2=\"730\" y2=\"460\"/></g><path d=\"M355,325 C345,300 355,275 385,262 C420,247 470,242 520,248 C565,254 605,258 635,266 C665,274 682,286 678,302 C672,322 630,334 585,338 C530,344 450,346 410,342 C385,339 365,336 355,325 Z\" fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><g fill=\"var(--accent)\"><polygon points=\"413,251 427,251 420,280\"/><polygon points=\"472,246 486,246 479,282\"/><polygon points=\"548,250 562,250 555,276\"/><polygon points=\"600,257 612,257 606,273\"/><polygon points=\"405,340 419,340 412,312\"/><polygon points=\"485,343 499,343 492,311\"/><polygon points=\"565,337 579,337 572,318\"/><polygon points=\"618,331 630,331 624,315\"/></g><rect x=\"636\" y=\"266\" width=\"10\" height=\"66\" fill=\"var(--accent)\"/><path d=\"M240,214 C244,254 280,296 330,316 C380,334 460,342 530,338 C590,334 640,314 662,296\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"/><line x1=\"676\" y1=\"292\" x2=\"688\" y2=\"277\" stroke=\"var(--accent)\" stroke-width=\"3\"/><circle cx=\"688\" cy=\"276\" r=\"5\" fill=\"var(--accent)\"/><polygon points=\"230,198 244,198 237,214\" fill=\"var(--accent)\"/><g fill=\"var(--ink)\" font-size=\"13\"><text x=\"100\" y=\"125\">doline and swallow hole</text><text x=\"30\" y=\"440\">limestone: jointed and bedded</text><text x=\"438\" y=\"292\" font-size=\"14\">cave</text><text x=\"330\" y=\"222\">stalactite</text><text x=\"292\" y=\"374\">stalagmite</text><text x=\"582\" y=\"230\">pillar</text><text x=\"430\" y=\"394\">underground stream</text><text x=\"690\" y=\"250\">karst spring</text></g><g stroke=\"var(--muted)\" stroke-width=\"1\"><line x1=\"240\" y1=\"132\" x2=\"233\" y2=\"200\"/><line x1=\"395\" y1=\"226\" x2=\"421\" y2=\"264\"/><line x1=\"365\" y1=\"368\" x2=\"415\" y2=\"326\"/><line x1=\"622\" y1=\"236\" x2=\"641\" y2=\"272\"/><line x1=\"500\" y1=\"386\" x2=\"500\" y2=\"346\"/><line x1=\"700\" y1=\"256\" x2=\"690\" y2=\"271\"/></g><text x=\"700\" y=\"450\" font-size=\"11\" fill=\"var(--muted)\">not to scale</text></svg>"
+    },
+    {
+      "id": "carbonation-cycle",
+      "kind": "diagram",
+      "title": "One reaction, running in both directions",
+      "caption": "This is the whole lesson on one page. The left column is solution: acidic water attacks the limestone along its joints and carries the rock away in solution, which is how a cave is carved. The right column is deposition: when the same water meets the open air of the cave, carbon dioxide escapes, the reaction reverses, and calcite is laid down — which is how a stalactite or stalagmite is built. Erosion and deposition here are not two processes but two directions of one chemical reaction.",
+      "alt": "Flow diagram showing the reversible carbonation reaction: acidic water dissolving limestone to carve a cave, and the reverse reaction depositing calcite to build dripstone",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 400\" role=\"img\" aria-label=\"Flow diagram of the reversible carbonation reaction showing solution carving a cave and deposition building dripstone\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"400\" fill=\"var(--paper-2)\"/><text x=\"190\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ink)\">Stage 1: Solution - the cave is carved</text><text x=\"610\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ink)\">Stage 2: Deposition - the ornaments grow</text><g fill=\"var(--paper-2)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"><rect x=\"30\" y=\"60\" width=\"320\" height=\"72\" rx=\"10\"/><rect x=\"30\" y=\"164\" width=\"320\" height=\"72\" rx=\"10\"/><rect x=\"30\" y=\"268\" width=\"320\" height=\"72\" rx=\"10\"/><rect x=\"450\" y=\"60\" width=\"320\" height=\"72\" rx=\"10\"/><rect x=\"450\" y=\"164\" width=\"320\" height=\"72\" rx=\"10\"/><rect x=\"450\" y=\"268\" width=\"320\" height=\"72\" rx=\"10\"/></g><g fill=\"var(--ink)\" font-size=\"13\" text-anchor=\"middle\"><text x=\"190\" y=\"90\">Rainwater absorbs CO2 from the air</text><text x=\"190\" y=\"110\">and from decaying matter in the soil.</text><text x=\"190\" y=\"194\">The weak carbonic acid seeps down</text><text x=\"190\" y=\"214\">joints and bedding planes in the limestone.</text><text x=\"190\" y=\"298\">CaCO3 + H2CO3 gives Ca(HCO3)2</text><text x=\"190\" y=\"318\">The rock leaves in solution; the voids widen.</text><text x=\"610\" y=\"90\">Saturated water drips into the open</text><text x=\"610\" y=\"110\">cave air and begins to lose its CO2.</text><text x=\"610\" y=\"194\">The reaction reverses:</text><text x=\"610\" y=\"214\">Ca(HCO3)2 gives CaCO3 + H2O + CO2</text><text x=\"610\" y=\"298\">A microscopic ring of calcite is left behind;</text><text x=\"610\" y=\"318\">drip after drip builds stalactites and stalagmites.</text></g><g stroke=\"var(--ink)\" stroke-width=\"2\"><line x1=\"190\" y1=\"134\" x2=\"190\" y2=\"158\"/><line x1=\"190\" y1=\"238\" x2=\"190\" y2=\"262\"/><line x1=\"610\" y1=\"134\" x2=\"610\" y2=\"158\"/><line x1=\"610\" y1=\"238\" x2=\"610\" y2=\"262\"/></g><g fill=\"var(--ink)\"><polygon points=\"185,158 195,158 190,166\"/><polygon points=\"185,262 195,262 190,270\"/><polygon points=\"605,158 615,158 610,166\"/><polygon points=\"605,262 615,262 610,270\"/></g><line x1=\"360\" y1=\"200\" x2=\"440\" y2=\"200\" stroke=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"360,196 360,204 352,200\" fill=\"var(--accent)\"/><polygon points=\"440,196 440,204 448,200\" fill=\"var(--accent)\"/><text x=\"400\" y=\"230\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">the same</text><text x=\"400\" y=\"244\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">reaction,</text><text x=\"400\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted)\">reversed</text><text x=\"400\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">Solution removes the rock; deposition puts it back. Both are geomorphic processes.</text></svg>"
+    },
+    {
+      "id": "tower-karst",
+      "kind": "diagram",
+      "title": "Tower karst: the tropical version",
+      "caption": "These are the Guilin towers, drawn from memory rather than from a survey. Notice three things. The towers are steep and isolated, standing on a flat plain of their own eroded debris. Their bases are undercut and their sides fluted, because solution works hardest where water lingers. And the plain is a plain precisely because everything between the towers has already been dissolved and carried away in solution — the towers are what is left, not what was built. This landscape needs heavy rain and CO2-rich soil, which is why it belongs to the humid tropics.",
+      "alt": "Sketch of tower karst showing steep limestone towers rising from a flat alluvial plain crossed by a river",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 400\" role=\"img\" aria-label=\"Sketch of tower karst with steep limestone towers rising from a flat alluvial plain crossed by a river\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"400\" fill=\"var(--paper-2)\"/><rect x=\"0\" y=\"340\" width=\"800\" height=\"60\" fill=\"var(--rule)\" fill-opacity=\"0.18\"/><line x1=\"0\" y1=\"340\" x2=\"800\" y2=\"340\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M120,340 C118,290 108,230 130,190 C145,162 175,158 192,182 C215,215 208,280 205,340 Z\" fill=\"var(--rule)\" fill-opacity=\"0.45\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M300,340 C298,270 288,180 305,130 C315,102 340,100 352,128 C368,168 362,265 358,340 Z\" fill=\"var(--rule)\" fill-opacity=\"0.45\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M470,340 C468,300 462,250 478,215 C490,190 515,190 528,218 C542,250 538,300 535,340 Z\" fill=\"var(--rule)\" fill-opacity=\"0.45\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M630,340 C628,310 624,280 636,258 C646,242 662,242 672,260 C682,280 678,310 676,340 Z\" fill=\"var(--rule)\" fill-opacity=\"0.45\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><g stroke=\"var(--rule)\" stroke-width=\"1\"><line x1=\"150\" y1=\"200\" x2=\"150\" y2=\"338\"/><line x1=\"175\" y1=\"192\" x2=\"175\" y2=\"338\"/><line x1=\"318\" y1=\"140\" x2=\"318\" y2=\"338\"/><line x1=\"340\" y1=\"146\" x2=\"340\" y2=\"338\"/><line x1=\"492\" y1=\"226\" x2=\"492\" y2=\"338\"/><line x1=\"512\" y1=\"230\" x2=\"512\" y2=\"338\"/><line x1=\"650\" y1=\"266\" x2=\"650\" y2=\"338\"/></g><path d=\"M0,372 C150,364 260,382 400,374 C550,366 680,382 800,372\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"6\" opacity=\"0.6\"/><rect x=\"555\" y=\"20\" width=\"230\" height=\"152\" rx=\"10\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\"/><text x=\"570\" y=\"44\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ink)\">Why the tropics?</text><text x=\"570\" y=\"64\" font-size=\"11\" fill=\"var(--ink)\">Heavy rain plus CO2-rich soil make</text><text x=\"570\" y=\"80\" font-size=\"11\" fill=\"var(--ink)\">solution fast, so the limestone is</text><text x=\"570\" y=\"96\" font-size=\"11\" fill=\"var(--ink)\">eaten away between its joints,</text><text x=\"570\" y=\"112\" font-size=\"11\" fill=\"var(--ink)\">leaving steep residual towers.</text><text x=\"570\" y=\"134\" font-size=\"11\" fill=\"var(--muted)\">Guilin and Yangshuo, China;</text><text x=\"570\" y=\"150\" font-size=\"11\" fill=\"var(--muted)\">Ha Long Bay, Vietnam.</text><text x=\"30\" y=\"40\" font-size=\"13\" fill=\"var(--ink)\">fenglin: isolated limestone towers</text><text x=\"30\" y=\"362\" font-size=\"12\" fill=\"var(--ink)\">flat alluvial floor</text><text x=\"700\" y=\"358\" font-size=\"12\" fill=\"var(--ink)\">river</text><text x=\"30\" y=\"392\" font-size=\"11\" fill=\"var(--muted)\">not to scale</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The stalagmite that named an age",
+    "body": "In 2018 the International Commission on Stratigraphy did something quietly astonishing: it drew a line in geological time using a single cave deposit. The specimen came from Mawmluh cave in Meghalaya, and its layers recorded a sharp change in oxygen isotopes around 4,200 years ago — the signature of a drought that many researchers link to the decline of Bronze Age societies from Mesopotamia to the Indus. The geological time unit beginning at that line is officially called the Meghalayan Age, the youngest slice of the Holocene. A state famous for the wettest place on Earth now names a dry spell in the geological calendar, and the evidence is a cave ornament that grew one thin ring of calcite at a time."
+  },
+  "exam": {
+    "prelims": [
+      "Karst needs three things together: a soluble rock (limestone or dolomite), a well-jointed structure so water can enter, and enough rainfall. Granite and sandstone do not produce karst, because quartz and feldspar are essentially insoluble in carbonic acid.",
+      "Learn the size ladder in order: doline (a single solution hollow) becomes uvala (coalesced dolines) becomes polje (a large flat-floored basin, usually with a stream that disappears into it).",
+      "Caves are erosional; dripstone is depositional. Stalactite hangs from the ceiling, stalagmite rises from the floor, and a pillar forms where the two meet. All of them are speleothems.",
+      "A surface stream vanishes down a swallow hole (ponor), flows underground, and reappears at a karst spring (resurgence) where the valley has cut down to the water table. The valley between is a blind valley.",
+      "Tower karst (fenglin) is a humid-tropical feature — Guilin and Yangshuo in Guangxi, China, and Ha Long Bay in Vietnam. India's karst examples are Borra and Belum in Andhra Pradesh and the Meghalaya caves (Mawsmai, Mawmluh, Krem Liat Prah)."
+    ],
+    "mains": [
+      "Karst is a landscape built by subtraction. Explain the chemical process that creates karst landforms, and show how the same process running in reverse produces cave dripstone. (250 words)",
+      "Karst aquifers are among the most productive and the most vulnerable groundwater systems in the world. Discuss with reference to India's karst regions, and outline what a karst-specific groundwater protection policy would need to include. (250 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Karst",
+        "meaning": "A landscape developed on soluble rock, chiefly limestone, in which solution dominates and drainage is largely underground."
+      },
+      {
+        "term": "Carbonation",
+        "meaning": "The reversible reaction in which weak carbonic acid dissolves calcium carbonate to calcium bicarbonate; the central geomorphic process of karst."
+      },
+      {
+        "term": "Doline (sinkhole)",
+        "meaning": "A closed, roughly circular surface hollow in limestone, formed either by solution from above or by collapse of a cave roof below."
+      },
+      {
+        "term": "Uvala",
+        "meaning": "A larger irregular hollow formed when two or more adjacent dolines coalesce."
+      },
+      {
+        "term": "Polje",
+        "meaning": "A large, flat-floored karst basin with steep sides, usually crossed by a stream that disappears at one end."
+      },
+      {
+        "term": "Swallow hole (ponor)",
+        "meaning": "The opening through which a surface stream passes underground, leaving a dry or blind valley downstream."
+      },
+      {
+        "term": "Speleothem",
+        "meaning": "Any mineral deposit formed inside a cave — stalactite, stalagmite, pillar or flowstone — built by deposition of calcite from dripping water."
+      },
+      {
+        "term": "Tower karst (fenglin)",
+        "meaning": "A humid-tropical karst landscape of steep residual limestone towers rising from a flat alluvial plain, as at Guilin in China."
+      }
+    ]
+  },
+  "recap": [
+    "Karst is a chemistry landscape. Slightly acidic rainwater dissolves limestone along its joints, so the scenery is made by removal rather than by impact — which is why no river, glacier or wave is needed to explain it.",
+    "On the surface, solution hollows grow in a ladder: doline, then uvala, then polje. Streams vanish down swallow holes and re-emerge as karst springs where a valley has cut down to the water table.",
+    "Underground, caves are cut while the water table is high. Once the cave drains and fills with air, the same reaction reverses and deposits calcite, building stalactites, stalagmites and pillars.",
+    "Tower karst is the tropical version: maximum rainfall plus maximum soil CO2 gives maximum solution, leaving fenglin towers standing above a flat plain — Guilin in China, Ha Long Bay in Vietnam.",
+    "India's karst is real: Borra and Belum in Andhra Pradesh, Kutumsar in Bastar, and the Meghalaya caves, including Krem Liat Prah, the longest cave in the country.",
+    "Karst aquifers are fast, unfiltered and fragile. Contaminants reach springs within hours, the ground itself can collapse, and the dripstone that is destroyed cannot be regrown on any human timescale."
+  ],
+  "nextUp": "That completes the unit on landforms — water, ice, wind, sea and now chemistry, all five agents of erosion read as authors of landscape. From the next lesson we change subject entirely and look up. Lesson 18 begins the atmosphere: what it is made of, how it is layered, why temperature falls as you climb and sometimes rises instead, and how the planet balances the energy it receives from the Sun. Karst taught you to read a landscape as the record of a process. The atmosphere will teach you to read a single number — a temperature — as the record of a balance.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+      "kind": "official"
+    },
+    {
+      "label": "River",
+      "href": "https://en.wikipedia.org/wiki/River",
+      "kind": "wiki"
+    },
+    {
+      "label": "Glacier",
+      "href": "https://en.wikipedia.org/wiki/Glacier",
+      "kind": "wiki"
+    },
+    {
+      "label": "Aeolian processes",
+      "href": "https://en.wikipedia.org/wiki/Aeolian_processes",
+      "kind": "wiki"
+    },
+    {
+      "label": "Coast",
+      "href": "https://en.wikipedia.org/wiki/Coast",
+      "kind": "wiki"
+    },
+    {
+      "label": "Karst",
+      "href": "https://en.wikipedia.org/wiki/Karst",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-landforms",
+    "unitTitle": "Landforms: The Signature of Water, Ice, Wind and Sea",
+    "lessonId": "geo-landforms-5",
+    "lessonNumber": 5,
+    "lessonCount": 5,
+    "seriesLessonNumber": 17,
+    "syllabusNode": "Geography — Geomorphic processes and landforms"
+  },
+  "handoff": {
+    "covered": [
+      "Limestone and dolomite as soluble rocks; the three conditions for karst (soluble mineral, jointing/permeability, rainfall); why granite and sandstone do not give karst; gypsum and rock salt as fast-dissolving exceptions",
+      "Carbonation and solution; the reversible reaction CaCO3 + H2O + CO2 to Ca(HCO3)2, with forward = solution (cave cutting) and reverse = deposition (dripstone)",
+      "Surface karst: doline/sinkhole (solution and collapse types), uvala, polje, and the size ladder between them; terra rossa as the insoluble residue",
+      "Disappearing streams: swallow hole/ponor, blind valley, underground flow along the water table, and karst springs/resurgences; dye tracing as the field method",
+      "Caves: phreatic tubes formed below the water table, vadose canyons cut after the water table falls; two-phase cave development",
+      "Dripstone: stalactite (ceiling), stalagmite (floor), pillar/column, collectively speleothems; growth rates of a fraction of a millimetre per year and the use of speleothems as climate archives",
+      "Tower karst: climatic control on solution intensity, fenglin versus fengcong, Guilin and Yangshuo on the Li river, Ha Long Bay as drowned karst towers",
+      "India's karst regions: Borra caves (Ananthagiri hills, Visakhapatnam district, Andhra Pradesh; Gosthani river), Belum caves (Erramala hills, Kurnool district; longest cave system in the Indian plains), Kutumsar caves in Kanger Valley National Park, Bastar; Meghalaya karst (Mawsmai, Mawmluh, Siju, Krem Liat Prah in the Jaintia Hills, the longest cave in India)",
+      "Karst hazards and vulnerability: conduit flow with little filtration, rapid contaminant transport to springs, acid mine drainage in Meghalaya, quarrying and tourism pressure on show caves, sinkhole collapse induced by water-table lowering, engineering problems with dams and tunnels, geophysical void detection, polje flooding, and the non-renewability of karst features"
+    ],
+    "next": "The Atmosphere: Composition, Structure and Temperature — composition (nitrogen, oxygen, argon, CO2, water vapour, aerosols); vertical structure (troposphere, stratosphere, mesosphere, thermosphere, exosphere); lapse rate; temperature inversion; insolation and the heat budget; albedo; land-sea heating differences; urban heat islands.",
+    "notes": "Three figures were built, all original. 'karst-cross-section' is the master diagram for the whole unit and shows the doline, swallow hole, cave, dripstone, underground stream and karst spring in one frame; its teaching point is that the dripstone sits ABOVE the underground stream in age, not in space — the cave was cut first and decorated later. 'carbonation-cycle' is a two-column flow diagram deliberately laid out as solution on the left and deposition on the right, with a double-headed arrow between them; reuse it whole for any question on cave formation or on the reversibility of the reaction. 'tower-karst' carries a side panel explaining the climatic control and should be paired with the previous unit's coastal figure if Ha Long Bay comes up. Callbacks paid: the Inge Lehmann women-in-science thread promised in Lesson 4 is discharged in Section 6, where seismic refraction for void detection is linked to Lehmann's use of seismic waves; the coastal lesson is called back through drowned tower karst at Ha Long Bay. Deliberately NOT done: the full classification of karst (fluviokarst, glaciokarst, polygonal or cockpit karst), the karst cycle of erosion and its stages, the treatment of karst as a complete hydrological system with recharge and discharge zones, cave biology, karst in the Himalaya, the specific surveying bodies and the exact surveyed length of Krem Liat Prah, and any quantitative denudation or speleothem growth rates in numbers. Figures given are qualitative and must not be hardened without checking: Belum as 'more than three kilometres', Krem Liat Prah as 'tens of kilometres', Borra's limestone as simply 'ancient'. The Meghalayan Age anecdote (Mawmluh speleothem, 4,200 years before present, ratified 2018) is reusable in any later lesson on the Holocene, on palaeoclimate proxies, or on the 4.2 ka event and Harappan decline — the wording there is hedged deliberately, so keep the hedge."
+  }
+}

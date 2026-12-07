@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 16 / 347 lessons complete.
-**Next up:** Water Underground: Karst Topography (`geo-landforms-5`) — Geography, lesson 5 of 5.
+**Progress:** 17 / 347 lessons complete.
+**Next up:** The Atmosphere: Composition, Structure and Temperature (`geo-atmosphere-1`) — Geography, lesson 1 of 5.
 
 ## Subjects
 
-- **Geography** — 16/60 lessons (15 units)
+- **Geography** — 17/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -49,7 +49,7 @@ _Geography — Minerals, rocks, weathering, mass wasting and soil formation_
 - [x] Weathering and Mass Wasting: The Slow Demolition (`geo-rocks-2`) — 2026-12-01
 - [x] Soil: The Thin Skin That Sustains Civilisations (`geo-rocks-3`) — 2026-12-02
 
-### Landforms: The Signature of Water, Ice, Wind and Sea — 4/5 · in progress
+### Landforms: The Signature of Water, Ice, Wind and Sea — 5/5 · ✓ complete
 
 _Geography — Geomorphic processes and landforms_
 
@@ -57,13 +57,13 @@ _Geography — Geomorphic processes and landforms_
 - [x] Ice at Work: Glacial Landforms (`geo-landforms-2`) — 2026-12-04
 - [x] Wind at Work: Desert and Aeolian Landforms (`geo-landforms-3`) — 2026-12-05
 - [x] The Sea at Work: Coastal Landforms (`geo-landforms-4`) — 2026-12-06
-- [ ] Water Underground: Karst Topography (`geo-landforms-5`) — **next**
+- [x] Water Underground: Karst Topography (`geo-landforms-5`) — 2026-12-07
 
 ### The Ocean of Air: Weather, Climate and Storms — 0/5 · not started
 
 _Geography — Atmosphere, weather, climate and geophysical phenomena_
 
-- [ ] The Atmosphere: Composition, Structure and Temperature (`geo-atmosphere-1`)
+- [ ] The Atmosphere: Composition, Structure and Temperature (`geo-atmosphere-1`) — **next**
 - [ ] Pressure, Winds and the Great Circulation (`geo-atmosphere-2`)
 - [ ] Moisture, Clouds and Rain (`geo-atmosphere-3`)
 - [ ] Storms: Cyclones, Thunderstorms and Tornadoes (`geo-atmosphere-4`)
