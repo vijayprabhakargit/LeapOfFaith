@@ -72,21 +72,24 @@ function L(
 // section cites.
 const R = {
   ncertHub: ref("NCERT textbooks (official, free)", "https://ncert.nic.in/textbook.php"),
+  // Book-level NCERT pages (chapters are sublinks on each page). The codes are
+  // NCERT's own: on the current site kegy1 is India: Physical Environment and
+  // kegy2 is Fundamentals of Physical Geography (likewise legy1/legy2).
   ncertPhysical: ref(
     "NCERT Class XI — Fundamentals of Physical Geography",
-    "https://ncert.nic.in/textbook/pdf/kegy101.pdf",
+    "https://ncert.nic.in/textbook.php?kegy2=0-14",
   ),
   ncertIndiaPhysical: ref(
     "NCERT Class XI — India: Physical Environment",
-    "https://ncert.nic.in/textbook/pdf/kegy301.pdf",
+    "https://ncert.nic.in/textbook.php?kegy1=0-6",
   ),
   ncertHuman: ref(
     "NCERT Class XII — Fundamentals of Human Geography",
-    "https://ncert.nic.in/textbook/pdf/legy101.pdf",
+    "https://ncert.nic.in/textbook.php?legy1=0-8",
   ),
   ncertIndiaPeople: ref(
     "NCERT Class XII — India: People and Economy",
-    "https://ncert.nic.in/textbook/pdf/legy301.pdf",
+    "https://ncert.nic.in/textbook.php?legy2=0-9",
   ),
   imd: ref("India Meteorological Department", "https://mausam.imd.gov.in/"),
   survey: ref("Survey of India", "https://surveyofindia.gov.in/"),
