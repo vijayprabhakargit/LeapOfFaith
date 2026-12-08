@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T03:13:45.349Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-02",
+  "windowEnd": "2026-12-08",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the ratification of the Constitution (132nd Amendment) Bill, 2026 by State legislatures:\n1. The Bill, which links women's reservation to delimitation, required ratification by not less than one-half of the State legislatures before it could receive the President's assent.\n2. A State legislature may ratify a Constitution Amendment Bill subject to conditions it wishes to impose.\n3. The requirement of ratification by State legislatures applies to amendments affecting the representation of States in Parliament.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The proviso to Article 368(2) requires ratification by not less than one-half of the State legislatures for amendments affecting the representation of States in Parliament, and several Assemblies (Andhra Pradesh, Bihar, Madhya Pradesh) duly ratified the 132nd Amendment Bill. Statement 2 is wrong because a State legislature must ratify a Constitution Amendment Bill in toto; it cannot attach conditions or suggest amendments.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding India's foreign exchange reserves:\n1. The Reserve Bank of India is the custodian of India's foreign exchange reserves.\n2. India's foreign exchange reserves comprise foreign currency assets, gold, Special Drawing Rights and the reserve position in the International Monetary Fund.\n3. A depreciation of the rupee against the US dollar reduces the rupee value of India's foreign currency assets.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The RBI holds and manages the reserves, which consist of foreign currency assets, gold, SDRs and the IMF reserve position. Statement 3 is wrong: a weaker rupee raises, not lowers, the rupee value of foreign currency assets — which is why reserves rose in H1 FY27 even as valuation losses were reported.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. During an El Niño event, the Walker circulation weakens and the zone of convection shifts eastward towards the central and eastern Pacific.\n2. El Niño events are typically associated with drought conditions in Indonesia and eastern Australia.\n3. The Indian Ocean Dipole has no influence on the Indian summer monsoon rainfall.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 correctly describe El Niño dynamics and its teleconnections. Statement 3 is wrong: the Indian Ocean Dipole is an important modulator of the Indian summer monsoon and can offset or reinforce the effect of ENSO.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Khasab, recently in the news in the context of attacks on oil tankers in the Strait of Hormuz, is a port located in which one of the following countries?",
+      "options": [
+        "Oman",
+        "United Arab Emirates",
+        "Iran",
+        "Qatar"
+      ],
+      "answer": 0,
+      "explanation": "Khasab is a port in Oman's Musandam exclave, on the southern side of the Strait of Hormuz; two of the reported mine incidents occurred north of Khasab port.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Hornbill Festival — Nagaland\n2. Bihu — Assam\n3. Sangai Festival — Manipur\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched: the Hornbill Festival is Nagaland's premier cultural festival, Bihu is the harvest festival of Assam, and the Sangai Festival is Manipur's state festival.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: India and Russia are discussing the deployment of fourth-generation fast-neutron reactors to support India's 100 GW nuclear capacity target.\nStatement-II: Fast-neutron reactors can use plutonium and depleted uranium as fuel and extract far more energy from nuclear fuel than light-water reactors.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct. The superior fuel utilisation and ability of fast-neutron reactors to burn plutonium and depleted uranium is precisely the reason they are being discussed as a route to a large nuclear capacity target, so Statement-II explains Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Under Article 94 of the Charter of the United Nations, the enforcement of judgments of the International Court of Justice rests with which one of the following?",
+      "options": [
+        "The United Nations General Assembly",
+        "The United Nations Secretariat",
+        "The Permanent Court of Arbitration",
+        "The United Nations Security Council"
+      ],
+      "answer": 3,
+      "explanation": "Article 94 of the UN Charter provides that each Member undertakes to comply with ICJ decisions and that a party may have recourse to the Security Council if the other fails to comply — which is why enforcement of the ICJ's Rohingya genocide ruling is politically constrained by the P5 veto.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements:\n1. Article 32 of the Constitution provides for the right to constitutional remedies and is itself a fundamental right.\n2. Article 226 empowers the High Courts to issue writs only for the enforcement of fundamental rights.\n3. The appellate jurisdiction of the Supreme Court under Article 136 is exercisable only upon a certificate granted by the High Court concerned.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Article 226 is wider than Article 32: High Courts may issue writs for the enforcement of fundamental rights as well as for any other legal right. Article 136 confers a discretionary special leave jurisdiction on the Supreme Court and requires no certificate from the High Court, so statements 2 and 3 are not correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "A consortium led by an Indian company has won a ₹15,000-crore contract for the production of the Advanced Medium Combat Aircraft (AMCA). Under India's defence procurement framework, which one of the following best describes the 'Strategic Partnership' model?",
+      "options": [
+        "Selection of an Indian private company as a strategic partner to manufacture a platform in collaboration with a foreign original equipment manufacturer",
+        "Procurement of defence equipment directly through a government-to-government agreement",
+        "Award of a contract to the lowest bidder without any transfer of technology",
+        "Procurement of defence equipment exclusively through the Defence Research and Development Organisation"
+      ],
+      "answer": 0,
+      "explanation": "Under the Strategic Partnership model, an Indian private entity is chosen as a strategic partner to build a platform with a foreign OEM, with the aim of building domestic manufacturing capability — as in the Bharat Forge-led consortium's AMCA production contract.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "The term 'gerrymandering', recently used in the debate over delimitation, refers to which one of the following?",
+      "options": [
+        "The rotation of reserved constituencies after every general election",
+        "The redrawing of constituency boundaries strictly in proportion to population",
+        "The manipulation of constituency boundaries to favour a particular political party",
+        "The reservation of constituencies for Scheduled Castes and Scheduled Tribes"
+      ],
+      "answer": 2,
+      "explanation": "Gerrymandering is the deliberate manipulation of constituency boundaries to advantage a particular party or group. Concerns about it have been raised in the current delimitation debate, alongside the north-south representation question.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the doctrine of basic structure:\n1. The doctrine was propounded by the Supreme Court in Kesavananda Bharati v. State of Kerala (1973).\n2. It holds that Parliament cannot amend the Constitution so as to destroy or damage its essential features.\n3. The doctrine has been applied by the Supreme Court to strike down a constitutional amendment, including the 99th Constitutional Amendment.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The doctrine was laid down in Kesavananda Bharati (1973), limits Parliament's amending power under Article 368, and was applied to strike down the 99th Amendment (NJAC) in 2015 — a reminder of the judicial review theme in the recent Singhvi Memorial Lecture.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding India's balance of payments:\n1. The current account includes trade in goods and services, primary income and secondary income.\n2. A current account deficit must be financed by net capital inflows.\n3. India's foreign exchange reserves are recorded in the current account.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The current account covers goods, services, primary income and secondary income, and a deficit on it has to be financed by net capital inflows. Statement 3 is wrong: reserve assets are recorded in the financial account, not the current account.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Consider the following statements regarding the Ganga Waters Treaty between India and Bangladesh:\n1. The Treaty was signed in 1996 and is valid for thirty years, expiring in December 2026.\n2. It provides for the sharing of the waters of the Ganga at Farakka during the lean season.\n3. India and Bangladesh share 54 common rivers.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The 1996 Treaty, valid for 30 years and expiring in December 2026, covers lean-season sharing at Farakka, and India and Bangladesh share 54 common rivers — the context for India's assurance of urgency on renewal talks.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the El Niño–Southern Oscillation (ENSO):\n1. ENSO is a naturally occurring ocean-atmosphere phenomenon centred on the tropical Pacific Ocean.\n2. The Indian summer monsoon is driven solely by the differential heating of land and sea and is unaffected by ENSO.\n3. The Indian Ocean Dipole can modulate the impact of ENSO on the Indian summer monsoon.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "ENSO is a tropical Pacific ocean-atmosphere phenomenon and the Indian Ocean Dipole can modulate its effect on the monsoon. Statement 2 is wrong: ENSO is a major driver of Indian monsoon variability, which is why the WMO's warning of El Niño persisting into 2027 matters for India.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Under the United Nations Convention on the Law of the Sea, 1982, which one of the following best describes 'transit passage'?",
+      "options": [
+        "The right of continuous and expeditious passage through straits used for international navigation, which cannot be suspended by the coastal State",
+        "The right of innocent passage through the territorial sea, which the coastal State may suspend temporarily",
+        "The right of an archipelagic State to designate sea lanes and air routes through its waters",
+        "The freedom of all States to fish on the high seas"
+      ],
+      "answer": 0,
+      "explanation": "Transit passage applies to straits used for international navigation, such as the Strait of Hormuz, and is non-suspendable — unlike innocent passage through the territorial sea, which a coastal State may temporarily suspend.",
+      "topic": "International Relations"
+    }
+  ]
+}

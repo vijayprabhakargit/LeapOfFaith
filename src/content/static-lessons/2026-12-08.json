@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T03:12:36.261Z",
+  "title": "The Atmosphere: Composition, Structure and Temperature",
+  "subtitle": "A thin shell of gas, stacked in layers, heated from below — and why that one fact explains fog, frost, smog and the height of the tropopause.",
+  "readMinutes": 14,
+  "hook": "Look up on a clear night and you are staring through a hundred kilometres of gas that weighs almost nothing — and yet it holds up every cloud, every aircraft and every monsoon. The atmosphere is barely a shell: if the Earth were an apple, the part that matters would be thinner than the skin. Today we begin the physics of that shell — what it is made of, how it is stacked, and why it is warm at the bottom and cold at the top.",
+  "sections": [
+    {
+      "heading": "The Air We Breathe",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Start with the recipe. Dry air is roughly 78 per cent nitrogen, 21 per cent oxygen, and about 1 per cent argon. Carbon dioxide sits at roughly 0.04 per cent — four parts in ten thousand. Then there are the trace gases: neon, helium, krypton, ozone. And finally two ingredients that are not fixed at all: water vapour and aerosols. Notice something important here. The atmosphere is a mixture, not a compound. Each gas keeps its own identity; nothing is chemically bonded to anything else. That is why we can talk about 'the amount of CO2' as a separate thing at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now notice the roles. Nitrogen is the bulk, but it is chemically lazy — it just fills space. Oxygen is the reactive one; it drives combustion and respiration. Argon is a noble gas that does nothing at all. Carbon dioxide is a trace gas by volume but it is the planet's thermostat, because it absorbs outgoing infrared radiation. And water vapour is the weather-maker: it is the raw material of every cloud, every raindrop, every hailstorm. It varies wildly — nearly absent over the Thar in May, close to 4 per cent over the Kerala coast in June."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aerosols deserve a moment. These are tiny solid or liquid particles — dust, smoke, sea salt, pollen, sulphate droplets. They are the seeds of every raindrop: water vapour needs a surface to condense on, and aerosols provide it. Without them, clouds would need absurd levels of supersaturation to form. India gives you three vivid examples. Dust blows off the Thar into the Gangetic plain. Sea salt sprays off the Arabian Sea onto the Konkan coast. And every November, stubble-burning smoke from Punjab and Haryana drifts east and sits over Delhi — an aerosol load you can see from space."
+        },
+        {
+          "type": "callout",
+          "title": "A detail that pays off later",
+          "text": "Up to about 80 km, the gases are thoroughly mixed — this is the homosphere. Above that, gravity begins to sort them by molecular weight: heavier nitrogen and oxygen below, lighter hydrogen and helium above. This upper region is the heterosphere. Ozone, too, is not spread evenly — it is concentrated in the stratosphere, which is exactly why the stratosphere behaves the way it does.",
+          "tone": "note"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "The Layered Sky",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is the trick to remembering the layers: they are defined by how temperature behaves with height, not by what the air is made of. The composition is broadly the same all the way up through the homosphere. What changes is the temperature curve — and that curve is the whole story. Five layers, from the ground up: troposphere, stratosphere, mesosphere, thermosphere, exosphere."
+        },
+        {
+          "type": "paragraph",
+          "text": "The troposphere is where we live. It averages about 13 km deep, but that average hides a lot: roughly 8 km over the poles and about 18 km over the equator. It holds some three-quarters of the atmosphere's mass and virtually all of its water vapour and aerosols. Every cloud, every storm, every fog, every monsoon depression happens here. The Greek root 'tropos' means turning or mixing — this is the turbulent, churning layer. Temperature falls with height throughout it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Above it lies the stratosphere, extending to about 50 km. Between roughly 15 and 35 km sits the ozone layer. Ozone absorbs ultraviolet radiation from the Sun, and that absorption warms the air — so in the stratosphere, temperature rises with height instead of falling. This is a profound consequence. A layer that gets warmer with height is stable: warm air above cold air does not rise. So the stratosphere has no convection, no clouds, no weather. That is precisely why commercial jets cruise there — smooth air, less drag. It is also why volcanic sulphate aerosols injected into the stratosphere linger for years and cool the planet, while the same material in the troposphere would wash out in weeks."
+        },
+        {
+          "type": "paragraph",
+          "text": "The mesosphere runs from 50 to about 85 km, and temperature falls again — this is the coldest part of the atmosphere. Meteors burn up here, which is why we see shooting stars. Above that, the thermosphere (85 to roughly 600 km) sees temperature rise sharply, but do not be fooled by the number: the air is so thin that a spacecraft there would still be freezing. Temperature measures the kinetic energy of molecules, not how much heat there is. The ionosphere lies within the thermosphere and reflects radio waves back to Earth — the reason shortwave radio can travel beyond the horizon. Auroras glow here. Finally, the exosphere: the outermost, faintest fringe, where hydrogen and helium slowly escape to space."
+        },
+        {
+          "type": "figure",
+          "figureId": "atmosphere-layers"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "The Lapse Rate and the Tropopause",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Why does temperature fall with height in the troposphere? Here is the trick, and it is the single most important idea in this lesson. The atmosphere is heated from below. Sunlight arrives as visible light, and the atmosphere is almost transparent to visible light — it lets the beam pass through without absorbing much. The Earth's surface absorbs it instead, warms up, and re-radiates the energy as longwave infrared. Greenhouse gases — water vapour, carbon dioxide, methane — absorb that infrared. So the heat source is the ground, and heat must travel upward from it by conduction, convection and radiation. The further you go from the source, the cooler it gets."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine standing on a terrace in Nagpur in May. The tiles burn through your chappals. The air a metre above your head is uncomfortable but bearable. The air on the roof of a ten-storey building is noticeably better. That gradient is the lapse rate, felt on your skin. On average it is about 6.5°C per kilometre — the normal or environmental lapse rate. It is not a law of nature; it varies by place, season and time of day. Over the dry, blazing Thar it can be steeper. Over humid coastal air it is gentler."
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow the falling temperature upward and you eventually reach a level where it stops falling. That level is the tropopause, and it is the boundary between troposphere and stratosphere. Now the question every aspirant should be able to answer: why is the tropopause higher over the Equator — about 18 km — than over the poles, where it is only about 8 km? Because the Equator receives far more insolation, the surface is intensely heated, and convection carries that heat to much greater heights. The troposphere literally bulges at the Equator and sags at the poles. It is also higher in summer than in winter, for the same reason."
+        },
+        {
+          "type": "paragraph",
+          "text": "The tropopause is not just a line on a diagram. It is a lid. Because temperature stops falling there — and then starts rising — the layer is stable and resists vertical motion. Weather systems pile up against it. Jet streams flow just below it. And the flat, spreading anvil top of a cumulonimbus cloud is the tropopause made visible: the thunderstorm has hit the ceiling and can go no higher, so it spreads sideways instead."
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Temperature Inversion: The Pollution Trap",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Normally, temperature falls with height. A temperature inversion is when it does the opposite — when temperature rises with height instead. The normal lapse rate is reversed. Cold air sits at the bottom, warm air sits on top, and because warm air is lighter, nothing wants to move. The atmosphere becomes a sealed jar."
+        },
+        {
+          "type": "paragraph",
+          "text": "There are several ways this happens. The commonest is the radiation inversion. On a clear, calm winter night, the ground radiates its heat away to space very efficiently. The air in contact with it cools. Cold air is denser, so it stays put. A second type is the valley or air-drainage inversion: at night, cold air slides down the slopes and pools on the valley floor. This is why Shimla's ridge can be milder than the valley below it, and why apple orchards in Himachal Pradesh are planted on slopes rather than on the valley floor — the floor gets the frost. A third type is the subsidence inversion: in a high-pressure area, air sinks from above and warms as it descends, creating a warm layer aloft. A fourth is the frontal inversion, where warm air rides up over a cold air mass."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the consequence that matters for public health. The warm layer above acts as a lid. Vertical mixing stops. Smoke, dust, vehicle exhaust and stubble-burning smoke cannot rise past the inversion and cannot disperse sideways if the winds are calm. They simply accumulate below it. This is exactly the mechanism behind the winter smog of Delhi, Kanpur, Lucknow and the whole Indo-Gangetic Plain. Add the Himalayan foothills, which block the prevailing winds, and you have a bowl of stagnant air from late October to January. The same physics gives you the winter fog that grounds flights at Delhi's airport, and the valley fog of Kashmir and Himachal."
+        },
+        {
+          "type": "figure",
+          "figureId": "inversion-trap"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Insolation, the Heat Budget and Albedo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Insolation is simply incoming solar radiation. The amount arriving at the top of the atmosphere is roughly constant — the solar constant, about 1,366 watts per square metre. What reaches the ground, however, varies enormously with latitude, season, time of day and the transparency of the air. The tropics receive more because the Sun is more nearly overhead: the same beam of light is concentrated on a smaller area. At high latitudes the beam arrives at a slant and is spread thin. This is the original uneven heating that the whole unit is about."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the heat budget. The Earth is neither heating up indefinitely nor cooling down indefinitely — it is in radiative balance. Take 100 units of incoming solar radiation. About 35 units are reflected straight back to space before they ever reach the ground. The remaining 65 units are absorbed: 14 units within the atmosphere and 51 units by the Earth's surface. The surface then radiates 51 units back as longwave terrestrial radiation. Of that, 17 units escape directly to space and 34 units are absorbed by the atmosphere. The atmosphere, having absorbed 14 plus 34 — that is 48 units — radiates 48 units back to space. Total returned: 17 plus 48, which is 65. In equals out. That is the heat budget."
+        },
+        {
+          "type": "paragraph",
+          "text": "Albedo is the fraction of incoming radiation that a surface reflects. The Earth's average albedo is about 30 per cent. But the range is enormous, and it explains a lot of geography. Fresh snow reflects 80 to 90 per cent — which is why the Himalayan snowfields in winter look blindingly white and stay bitterly cold. Deserts reflect roughly 30 to 40 per cent. Forests reflect only about 10 to 15 per cent; they absorb most of what falls on them. Asphalt reflects barely 5 to 10 per cent, which is why city roads become griddles by afternoon. And this is why the poles are cold: ice and snow bounce sunlight back, the surface never warms enough to melt, and the ice persists. That self-reinforcing loop is the ice-albedo feedback."
+        },
+        {
+          "type": "paragraph",
+          "text": "One more piece of the budget deserves naming: the greenhouse effect. The atmosphere is transparent to visible light but partly opaque to infrared. Sunlight reaches the ground; the heat trying to leave is partly intercepted by water vapour, carbon dioxide and methane. This is why the Earth's average surface temperature is about 15°C rather than the roughly −18°C it would be without any atmosphere. The greenhouse effect is not a defect — it is the reason the planet is habitable. The problem is its intensification by human emissions, which is a story for another unit."
+        },
+        {
+          "type": "figure",
+          "figureId": "earth-heat-budget"
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Land, Sea and City: Differential Heating",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Land heats and cools faster than water. Four reasons, and they are worth knowing as a set. First, water has a much higher specific heat capacity — roughly four to five times that of soil — so it takes far more energy to raise its temperature. Second, sunlight penetrates water to some depth, spreading the heat through a thicker layer, while land is opaque and the heat piles up at the surface. Third, evaporation from water consumes energy and cools the surface. Fourth, currents and waves mix the warm surface layer with cooler water below, further diluting the heat."
+        },
+        {
+          "type": "paragraph",
+          "text": "The consequences are everywhere once you start looking. Sea breeze by day, land breeze by night. Continentality: Nagpur and Delhi swing from scorching summers to cold winters, while Mumbai and Chennai are cushioned by the sea and barely notice the extremes. And, at the largest scale, the seasonal reversal of land-sea heating is the engine of the monsoon — a planetary-scale sea breeze that flips direction twice a year. We will build that properly in the next lesson."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now add cities on top. An urban heat island is the tendency of a city to be warmer than its rural surroundings — typically by 2 to 5°C, and more at night. The causes are a neat list. Concrete and asphalt have high heat capacity and low albedo: they soak up heat all day and release it slowly after sunset. Vegetation is cleared, so evaporative cooling is lost. Vehicles, air conditioners and industry add waste heat directly. The 'urban canyon' geometry of tall buildings traps radiation between walls. And the roughness of the built-up surface slows the wind that would otherwise carry heat away."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indian cities are now acting on this. Ahmedabad launched India's first heat action plan in 2013, in the wake of the severe 2010 heat wave, and other cities have followed with cool roofs, tree planting and cooling centres. The urban heat island is a useful reminder that climate is not only a global phenomenon. It is also local — and we build it ourselves, street by street."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "atmosphere-layers",
+      "kind": "diagram",
+      "title": "The layered atmosphere and its temperature profile",
+      "caption": "Notice the zigzag. Temperature falls through the troposphere, rises through the stratosphere (ozone is absorbing ultraviolet radiation), falls again through the mesosphere, and then shoots up in the thermosphere. The red dashed line is the tropopause — the lid on weather. Vertical scale is schematic, not to scale.",
+      "alt": "A diagram showing the troposphere, stratosphere, mesosphere, thermosphere and exosphere as horizontal bands, with a temperature curve on the right that zigzags between cold and warm at each layer boundary.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 480\" role=\"img\" aria-label=\"Layered diagram of the atmosphere with a temperature profile\"><rect width=\"800\" height=\"480\" fill=\"var(--paper-2, #f7f7f5)\"/><text x=\"400\" y=\"26\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--ink, #1a1a1a)\">The layered atmosphere (vertical scale not to scale)</text><text x=\"52\" y=\"424\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted, #666)\">0 km</text><text x=\"52\" y=\"354\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted, #666)\">12 km</text><text x=\"52\" y=\"254\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted, #666)\">50 km</text><text x=\"52\" y=\"164\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted, #666)\">85 km</text><text x=\"52\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted, #666)\">100 km</text><rect x=\"60\" y=\"50\" width=\"220\" height=\"40\" fill=\"#e8eef7\" stroke=\"var(--rule, #bbb)\"/><text x=\"170\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">Exosphere</text><rect x=\"60\" y=\"90\" width=\"220\" height=\"74\" fill=\"#dbe6f5\" stroke=\"var(--rule, #bbb)\"/><text x=\"170\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">Thermosphere</text><text x=\"170\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">ionosphere within; auroras</text><rect x=\"60\" y=\"164\" width=\"220\" height=\"90\" fill=\"#e6e0f0\" stroke=\"var(--rule, #bbb)\"/><text x=\"170\" y=\"200\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">Mesosphere</text><text x=\"170\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">meteors burn up here</text><rect x=\"60\" y=\"254\" width=\"220\" height=\"100\" fill=\"#dff0e6\" stroke=\"var(--rule, #bbb)\"/><text x=\"170\" y=\"288\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">Stratosphere</text><rect x=\"60\" y=\"300\" width=\"220\" height=\"26\" fill=\"#b7e0c4\" stroke=\"var(--rule, #bbb)\"/><text x=\"170\" y=\"317\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ink, #1a1a1a)\">ozone layer (15-35 km)</text><rect x=\"60\" y=\"354\" width=\"220\" height=\"66\" fill=\"#f7e6d5\" stroke=\"var(--rule, #bbb)\"/><text x=\"170\" y=\"382\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">Troposphere</text><text x=\"170\" y=\"402\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">all weather; most of the mass</text><line x1=\"60\" y1=\"354\" x2=\"740\" y2=\"354\" stroke=\"var(--accent, #c0392b)\" stroke-width=\"2\" stroke-dasharray=\"7 4\"/><text x=\"740\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--accent, #c0392b)\">tropopause</text><line x1=\"320\" y1=\"420\" x2=\"320\" y2=\"50\" stroke=\"var(--ink, #1a1a1a)\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"420\" x2=\"740\" y2=\"420\" stroke=\"var(--ink, #1a1a1a)\" stroke-width=\"1.5\"/><text x=\"530\" y=\"444\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted, #666)\">Temperature</text><text x=\"306\" y=\"235\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted, #666)\" transform=\"rotate(-90 306 235)\">Altitude</text><polyline points=\"560,420 400,354 520,254 350,164 690,100 700,60\" fill=\"none\" stroke=\"var(--accent, #c0392b)\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"420\" r=\"4\" fill=\"var(--accent, #c0392b)\"/><text x=\"560\" y=\"438\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">~15C</text><circle cx=\"400\" cy=\"354\" r=\"4\" fill=\"var(--accent, #c0392b)\"/><text x=\"392\" y=\"344\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">-60C</text><circle cx=\"520\" cy=\"254\" r=\"4\" fill=\"var(--accent, #c0392b)\"/><text x=\"520\" y=\"244\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">0C</text><circle cx=\"350\" cy=\"164\" r=\"4\" fill=\"var(--accent, #c0392b)\"/><text x=\"350\" y=\"154\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">-90C</text><circle cx=\"690\" cy=\"100\" r=\"4\" fill=\"var(--accent, #c0392b)\"/><text x=\"690\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted, #666)\">very hot</text><text x=\"600\" y=\"392\" font-size=\"11\" fill=\"var(--muted, #666)\">falls with height</text><text x=\"560\" y=\"300\" font-size=\"11\" fill=\"var(--muted, #666)\">rises (ozone absorbs UV)</text><text x=\"560\" y=\"205\" font-size=\"11\" fill=\"var(--muted, #666)\">falls again</text><text x=\"600\" y=\"145\" font-size=\"11\" fill=\"var(--muted, #666)\">rises sharply</text></svg>"
+    },
+    {
+      "id": "earth-heat-budget",
+      "kind": "diagram",
+      "title": "Earth's annual heat budget in 100 units",
+      "caption": "Notice the symmetry. Of 100 units of insolation, about 35 are reflected back to space and 65 are absorbed. The Earth returns exactly 65 units — 17 directly from the surface and 48 via the atmosphere. In equals out, which is why the planet is neither heating up nor cooling down on its own.",
+      "alt": "A flow diagram showing 100 units of solar radiation arriving, 35 units reflected to space, 51 units absorbed by the Earth's surface, and 65 units returning to space as longwave radiation.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 470\" role=\"img\" aria-label=\"Diagram of Earth's annual heat budget\"><defs><marker id=\"ahGold\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 z\" fill=\"#d4a017\"/></marker><marker id=\"ahGrey\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 z\" fill=\"#7f8c8d\"/></marker><marker id=\"ahRed\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 z\" fill=\"#c0392b\"/></marker></defs><rect width=\"800\" height=\"470\" fill=\"var(--paper-2, #f7f7f5)\"/><text x=\"400\" y=\"26\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--ink, #1a1a1a)\">Earth's heat budget - 100 units of insolation</text><circle cx=\"70\" cy=\"150\" r=\"32\" fill=\"#f5c542\" stroke=\"#d4a017\" stroke-width=\"2\"/><text x=\"70\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted, #666)\">Sun</text><line x1=\"106\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#d4a017\" stroke-width=\"4\" marker-end=\"url(#ahGold)\"/><text x=\"215\" y=\"140\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">100 units in</text><rect x=\"330\" y=\"80\" width=\"440\" height=\"70\" fill=\"#dbe6f5\" stroke=\"var(--rule, #bbb)\"/><text x=\"550\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">Atmosphere</text><text x=\"550\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted, #666)\">absorbs 14 units of insolation</text><line x1=\"345\" y1=\"110\" x2=\"170\" y2=\"72\" stroke=\"#7f8c8d\" stroke-width=\"3\" marker-end=\"url(#ahGrey)\"/><text x=\"255\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted, #666)\">35 units reflected to space</text><text x=\"255\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted, #666)\">(albedo - clouds, snow, ice)</text><rect x=\"330\" y=\"330\" width=\"440\" height=\"44\" fill=\"#e8d9c0\" stroke=\"var(--rule, #bbb)\"/><text x=\"550\" y=\"357\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink, #1a1a1a)\">Earth's surface</text><line x1=\"560\" y1=\"150\" x2=\"560\" y2=\"325\" stroke=\"#d4a017\" stroke-width=\"4\" marker-end=\"url(#ahGold)\"/><text x=\"575\" y=\"235\" font-size=\"12\" fill=\"var(--ink, #1a1a1a)\">51 units absorbed</text><text x=\"575\" y=\"251\" font-size=\"12\" fill=\"var(--ink, #1a1a1a)\">by the surface</text><line x1=\"450\" y1=\"325\" x2=\"450\" y2=\"155\" stroke=\"#c0392b\" stroke-width=\"3\" marker-end=\"url(#ahRed)\"/><text x=\"435\" y=\"235\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--accent, #c0392b)\">51 units terrestrial</text><text x=\"435\" y=\"251\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--accent, #c0392b)\">radiation out</text><line x1=\"700\" y1=\"80\" x2=\"700\" y2=\"42\" stroke=\"#7f8c8d\" stroke-width=\"3\" marker-end=\"url(#ahGrey)\"/><text x=\"700\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted, #666)\">65 units back to space</text><text x=\"400\" y=\"420\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink, #1a1a1a)\">Balance: 65 absorbed (14 atmosphere + 51 surface) = 65 returned (17 direct + 48 via atmosphere)</text><text x=\"400\" y=\"442\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted, #666)\">Numbers follow the standard NCERT heat-budget accounting; not to scale.</text></svg>"
+    },
+    {
+      "id": "inversion-trap",
+      "kind": "diagram",
+      "title": "Temperature inversion in a valley at night",
+      "caption": "Notice the two panels together. On the left, cold air drains down the slopes and pools on the valley floor while warm air sits above it; smoke and dust cannot escape. On the right, the red curve shows temperature rising with height inside the inversion layer — the exact opposite of the normal blue dashed lapse rate.",
+      "alt": "A valley cross-section at night showing cold air draining down slopes into the valley floor, warm air aloft, and trapped smoke, alongside a graph comparing a normal lapse rate with an inverted temperature profile.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\" role=\"img\" aria-label=\"Temperature inversion in a valley trapping pollution\"><defs><marker id=\"ahBlue\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 z\" fill=\"#3b7dd8\"/></marker></defs><rect width=\"800\" height=\"520\" fill=\"var(--paper-2, #f7f7f5)\"/><text x=\"400\" y=\"26\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"var(--ink, #1a1a1a)\">Temperature inversion: the lid that traps pollution</text><rect x=\"20\" y=\"50\" width=\"430\" height=\"380\" fill=\"#eaf2fb\"/><rect x=\"20\" y=\"150\" width=\"430\" height=\"100\" fill=\"#f7d9a0\" opacity=\"0.65\"/><text x=\"235\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8a5a00\">WARM AIR ALOFT</text><path d=\"M 20,430 L 140,190 L 240,340 L 340,190 L 450,430 Z\" fill=\"#c9b79c\" stroke=\"#8a7a63\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"250\" width=\"108\" height=\"90\" fill=\"#cfe3f7\" opacity=\"0.9\"/><text x=\"240\" y=\"278\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1a4a7a\">cold, dense</text><text x=\"240\" y=\"293\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1a4a7a\">air pools</text><line x1=\"165\" y1=\"230\" x2=\"205\" y2=\"285\" stroke=\"#3b7dd8\" stroke-width=\"3\" marker-end=\"url(#ahBlue)\"/><line x1=\"315\" y1=\"230\" x2=\"275\" y2=\"285\" stroke=\"#3b7dd8\" stroke-width=\"3\" marker-end=\"url(#ahBlue)\"/><line x1=\"20\" y1=\"250\" x2=\"450\" y2=\"250\" stroke=\"#c0392b\" stroke-width=\"2\" stroke-dasharray=\"7 4\"/><text x=\"235\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" fill=\"#c0392b\">inversion top - mixing stops here</text><circle cx=\"215\" cy=\"315\" r=\"7\" fill=\"#6b6b6b\" opacity=\"0.55\"/><circle cx=\"240\" cy=\"310\" r=\"9\" fill=\"#6b6b6b\" opacity=\"0.5\"/><circle cx=\"265\" cy=\"316\" r=\"7\" fill=\"#6b6b6b\" opacity=\"0.55\"/><text x=\"240\" y=\"332\" text-anchor=\"middle\" font-size=\"10\" fill=\"#444\">smoke + dust</text><rect x=\"470\" y=\"50\" width=\"310\" height=\"380\" fill=\"#ffffff\" stroke=\"var(--rule, #bbb)\"/><text x=\"625\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink, #1a1a1a)\">Temperature profile</text><line x1=\"510\" y1=\"390\" x2=\"780\" y2=\"390\" stroke=\"#888\"/><line x1=\"510\" y1=\"390\" x2=\"510\" y2=\"110\" stroke=\"#888\"/><text x=\"645\" y=\"412\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted, #666)\">Temperature</text><text x=\"496\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted, #666)\" transform=\"rotate(-90 496 250)\">Altitude</text><rect x=\"510\" y=\"280\" width=\"270\" height=\"110\" fill=\"#fdecea\" opacity=\"0.7\"/><line x1=\"750\" y1=\"390\" x2=\"590\" y2=\"120\" stroke=\"#3b7dd8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"600,390 730,280 590,120\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"680\" y=\"370\" text-anchor=\"middle\" font-size=\"11\" fill=\"#c0392b\">inversion layer</text><text x=\"520\" y=\"384\" font-size=\"10\" fill=\"var(--muted, #666)\">surface</text><line x1=\"480\" y1=\"455\" x2=\"510\" y2=\"455\" stroke=\"#3b7dd8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"518\" y=\"459\" font-size=\"11\" fill=\"var(--muted, #666)\">normal lapse rate</text><line x1=\"480\" y1=\"483\" x2=\"510\" y2=\"483\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"518\" y=\"487\" font-size=\"11\" fill=\"var(--muted, #666)\">inverted: temperature rises with height</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "Five days that changed Britain's air",
+    "body": "In December 1952 an anticyclone settled over southern England. The winds died. A temperature inversion formed over London, and the city's coal smoke — from millions of domestic fires and factories — had nowhere to go. From 5 to 9 December it mixed with fog into a thick yellow-black 'pea-souper' that cut visibility to a few metres. Buses stopped. Ambulances were guided by someone walking ahead with a lamp. Theatres closed because the audience could not see the stage. Hospitals filled with people struggling to breathe. Around 4,000 deaths were attributed at the time; later studies suggest the true toll was far higher. The outcry led to Britain's Clean Air Act of 1956. The lesson is blunt: an inversion is not a weather curiosity. It is a lid, and what it traps can kill."
+  },
+  "exam": {
+    "prelims": [
+      "Composition of dry air: nitrogen about 78 per cent, oxygen about 21 per cent, argon about 0.93 per cent, carbon dioxide about 0.04 per cent. Water vapour is highly variable, roughly 0 to 4 per cent by volume.",
+      "The ozone layer lies in the stratosphere, between about 15 and 35 km. Because ozone absorbs ultraviolet radiation, temperature rises with height there — which is why the stratosphere is stable and weather-free.",
+      "The normal (environmental) lapse rate in the troposphere averages about 6.5°C per kilometre.",
+      "Tropopause height: roughly 18 km over the Equator and about 8 km over the poles; higher in summer than in winter.",
+      "Meteors burn up in the mesosphere; the ionosphere (within the thermosphere) reflects radio waves; auroras occur in the thermosphere.",
+      "Earth's average albedo is about 30 per cent. Fresh snow has the highest albedo (80-90 per cent); forests and asphalt have low albedo."
+    ],
+    "mains": [
+      "Explain why the troposphere is heated from below. How does this single fact account for both the normal lapse rate and the formation of temperature inversions? (150 words)",
+      "Discuss the role of temperature inversion in the winter smog episodes of the Indo-Gangetic Plain. What structural and policy measures can reduce the resulting health burden? (250 words)",
+      "What is the Earth's heat budget? Explain how albedo and the differential heating of land and water shape regional climates, with Indian examples. (250 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Insolation",
+        "meaning": "Incoming solar radiation reaching the Earth; varies with latitude, season, time of day and atmospheric transparency."
+      },
+      {
+        "term": "Albedo",
+        "meaning": "The fraction of incoming radiation reflected by a surface; Earth's average is about 30 per cent."
+      },
+      {
+        "term": "Lapse rate",
+        "meaning": "The rate at which temperature falls with height in the troposphere; the normal average is about 6.5°C per kilometre."
+      },
+      {
+        "term": "Tropopause",
+        "meaning": "The boundary between troposphere and stratosphere, where temperature stops falling; higher over the Equator than the poles."
+      },
+      {
+        "term": "Temperature inversion",
+        "meaning": "A reversal of the normal lapse rate, in which temperature rises instead of falling with height."
+      },
+      {
+        "term": "Urban heat island",
+        "meaning": "The tendency of a city to be warmer than its rural surroundings, typically by 2-5°C and more at night."
+      },
+      {
+        "term": "Aerosols",
+        "meaning": "Tiny solid or liquid particles suspended in air; they act as condensation nuclei and also scatter and absorb radiation."
+      },
+      {
+        "term": "Heat budget",
+        "meaning": "The balance between incoming solar radiation and outgoing terrestrial radiation, which keeps the planet's average temperature stable."
+      }
+    ]
+  },
+  "recap": [
+    "The atmosphere is a mixture, not a compound: nitrogen about 78 per cent, oxygen about 21 per cent, argon about 1 per cent, carbon dioxide about 0.04 per cent, plus variable water vapour and aerosols.",
+    "It is layered by temperature behaviour, not composition: troposphere (all weather), stratosphere (ozone, stable, jets cruise here), mesosphere (meteors), thermosphere (ionosphere, auroras), exosphere.",
+    "The troposphere is heated from below, so temperature falls with height at about 6.5°C per kilometre — the normal lapse rate.",
+    "The tropopause is higher over the Equator (about 18 km) than over the poles (about 8 km) because equatorial convection is far stronger.",
+    "A temperature inversion reverses the lapse rate and acts as a lid, trapping smoke and dust — the mechanism behind winter smog over North India and valley frost in the hills.",
+    "Of 100 units of insolation, about 35 are reflected (albedo) and 65 absorbed; the Earth returns 65 units to space, keeping the heat budget in balance.",
+    "Land heats and cools faster than water, producing sea breezes, continentality and the monsoon; cities add an urban heat island on top of all this."
+  ],
+  "nextUp": "Next time we take all that heat and turn it into motion. Uneven heating creates pressure differences; pressure differences create winds; and the Coriolis force bends them. We will build the global pressure belts, the trade winds and westerlies, the Hadley, Ferrel and Polar cells, the jet streams and the ITCZ — and then watch the great ocean-atmosphere dance of El Niño, La Niña and the Indian Ocean Dipole. By the end of it you will see why the monsoon is a planetary-scale phenomenon and not a local breeze.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook.php?kegy2=0-14",
+      "kind": "official"
+    },
+    {
+      "label": "India Meteorological Department",
+      "href": "https://mausam.imd.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Atmosphere of Earth",
+      "href": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "kind": "wiki"
+    },
+    {
+      "label": "Monsoon",
+      "href": "https://en.wikipedia.org/wiki/Monsoon",
+      "kind": "wiki"
+    },
+    {
+      "label": "NASA Earth Observatory",
+      "href": "https://earthobservatory.nasa.gov/",
+      "kind": "official"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-atmosphere",
+    "unitTitle": "The Ocean of Air: Weather, Climate and Storms",
+    "lessonId": "geo-atmosphere-1",
+    "lessonNumber": 1,
+    "lessonCount": 5,
+    "seriesLessonNumber": 18,
+    "syllabusNode": "Geography — Atmosphere, weather, climate and geophysical phenomena"
+  },
+  "handoff": {
+    "covered": [
+      "Composition of the atmosphere: nitrogen, oxygen, argon, carbon dioxide, trace gases; the distinction between fixed gases and variable ones (water vapour, aerosols)",
+      "The role of aerosols as condensation nuclei, with Indian examples (Thar dust, Arabian Sea salt spray, stubble-burning smoke over the Indo-Gangetic Plain)",
+      "Homosphere versus heterosphere, and the concentration of ozone in the stratosphere",
+      "Vertical structure defined by the temperature curve: troposphere, stratosphere, mesosphere, thermosphere, exosphere; ozone layer at 15-35 km; ionosphere within the thermosphere; meteors burning up in the mesosphere",
+      "Why the troposphere is heated from below (transparent to visible light, surface re-radiates longwave absorbed by greenhouse gases)",
+      "Normal lapse rate of about 6.5°C per km, and its variability",
+      "Tropopause height: about 18 km at the Equator, about 8 km at the poles, higher in summer; the tropopause as a stable lid on weather",
+      "Temperature inversion: radiation, valley/air-drainage, subsidence and frontal types; the inversion as a pollution trap and the mechanism behind winter smog and valley frost",
+      "Insolation and the heat budget in 100 units (35 reflected, 65 absorbed as 14 + 51; 65 returned as 17 + 48)",
+      "Albedo: Earth average about 30 per cent, fresh snow 80-90 per cent, forests 10-15 per cent, asphalt 5-10 per cent; the ice-albedo feedback",
+      "The greenhouse effect as a natural and necessary process, with the surface at about 15°C rather than about -18°C",
+      "Differential heating of land and water (specific heat, penetration depth, evaporation, mixing) and its consequences: sea breeze, continentality, monsoon",
+      "Urban heat islands: causes (low-albedo concrete, loss of vegetation, waste heat, urban canyon geometry, reduced wind) and Indian policy response (Ahmedabad Heat Action Plan, 2013)"
+    ],
+    "next": "Pressure, Winds and the Great Circulation — atmospheric pressure and its measurement; pressure belts; the Coriolis effect; geostrophic and gradient winds; trade winds, westerlies and polar easterlies; jet streams; Hadley, Ferrel and Polar cells; the ITCZ; Walker circulation; El Niño, La Niña and the Indian Ocean Dipole; and why the monsoon is a planetary-scale phenomenon.",
+    "notes": "Three original figures were built. 'atmosphere-layers' is the master diagram for the whole unit: a banded cross-section with a zigzag temperature curve, the ozone band inside the stratosphere, and the tropopause marked as a red dashed lid. Its teaching point is that the layers are defined by the temperature curve, not by composition — reuse it whole for any question on vertical structure. 'earth-heat-budget' uses the standard NCERT accounting (100 in; 35 reflected; 65 absorbed as 14 atmosphere + 51 surface; 65 returned as 17 direct + 48 via atmosphere) and should be reused for any question on the heat budget, albedo or the greenhouse effect. 'inversion-trap' is a two-panel figure — valley cross-section on the left, temperature profile on the right — and is the figure to reuse for winter smog, valley frost, fog-related aviation delays, or any question on atmospheric stability. Callbacks paid: the aerosol thread connects forward to the monsoon and to air-quality policy; the urban heat island thread connects forward to the climate-change unit and to heat action planning. Deliberately NOT done: adiabatic lapse rates (dry and saturated), atmospheric stability and instability, the environmental lapse rate's role in cloud development, the detailed chemistry of ozone depletion, the quantitative energy balance of the greenhouse effect, and any treatment of atmospheric pressure or winds — all of these belong to the next lesson or later. The London 1952 anecdote is reusable in any lesson on air pollution, urban health or environmental legislation; the death toll is deliberately hedged ('around 4,000 attributed at the time; later studies suggest far higher') and must not be hardened into a single figure. The Ahmedabad Heat Action Plan date (2013, following the 2010 heat wave) is stated plainly and can be reused in the climate-change and disaster-management units."
+  }
+}
