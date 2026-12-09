@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-08T03:12:36.263Z",
+  "updatedAt": "2026-12-09T05:38:15.408Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -92,31 +92,35 @@
       "lessonId": "geo-atmosphere-1",
       "unitId": "geo-atmosphere",
       "date": "2026-12-08"
+    },
+    {
+      "lessonId": "geo-atmosphere-2",
+      "unitId": "geo-atmosphere",
+      "date": "2026-12-09"
     }
   ],
   "current": {
     "unitId": "geo-atmosphere",
-    "lessonId": "geo-atmosphere-2"
+    "lessonId": "geo-atmosphere-3"
   },
   "lastHandoff": {
-    "date": "2026-12-08",
-    "lessonId": "geo-atmosphere-1",
+    "date": "2026-12-09",
+    "lessonId": "geo-atmosphere-2",
     "covered": [
-      "Composition of the atmosphere: nitrogen, oxygen, argon, carbon dioxide, trace gases; the distinction between fixed gases and variable ones (water vapour, aerosols)",
-      "The role of aerosols as condensation nuclei, with Indian examples (Thar dust, Arabian Sea salt spray, stubble-burning smoke over the Indo-Gangetic Plain)",
-      "Homosphere versus heterosphere, and the concentration of ozone in the stratosphere",
-      "Vertical structure defined by the temperature curve: troposphere, stratosphere, mesosphere, thermosphere, exosphere; ozone layer at 15-35 km; ionosphere within the thermosphere; meteors burning up in the mesosphere",
-      "Why the troposphere is heated from below (transparent to visible light, surface re-radiates longwave absorbed by greenhouse gases)",
-      "Normal lapse rate of about 6.5°C per km, and its variability",
-      "Tropopause height: about 18 km at the Equator, about 8 km at the poles, higher in summer; the tropopause as a stable lid on weather",
-      "Temperature inversion: radiation, valley/air-drainage, subsidence and frontal types; the inversion as a pollution trap and the mechanism behind winter smog and valley frost",
-      "Insolation and the heat budget in 100 units (35 reflected, 65 absorbed as 14 + 51; 65 returned as 17 + 48)",
-      "Albedo: Earth average about 30 per cent, fresh snow 80-90 per cent, forests 10-15 per cent, asphalt 5-10 per cent; the ice-albedo feedback",
-      "The greenhouse effect as a natural and necessary process, with the surface at about 15°C rather than about -18°C",
-      "Differential heating of land and water (specific heat, penetration depth, evaporation, mixing) and its consequences: sea breeze, continentality, monsoon",
-      "Urban heat islands: causes (low-albedo concrete, loss of vegetation, waste heat, urban canyon geometry, reduced wind) and Indian policy response (Ahmedabad Heat Action Plan, 2013)"
+      "Atmospheric pressure: definition as the weight of the air column (about 1 kg per cm², about 1,013 hPa at sea level); millibar and hectopascal as identical units; Torricelli's mercury barometer, aneroid barometer, barograph, automatic weather stations; isobars and the reading of isobar spacing",
+      "Vertical and horizontal variation of pressure: roughly 1 hPa per 10 m near sea level; half the atmosphere's mass below about 5.5 km; Leh at about 3,500 m under roughly two-thirds of Chennai's pressure; thermal and dynamic causes of horizontal differences; the seasonal flip of India's pressure field (Siberian High in winter, north-west India heat low in summer)",
+      "Pressure gradient force; the Coriolis force (right in the Northern Hemisphere, left in the Southern, zero at the Equator, maximum at the poles, proportional to wind speed); friction and the 20–45° cross-isobar surface wind; geostrophic wind; gradient wind around curved isobars; Buys Ballot's law",
+      "Pressure belts: equatorial low, subtropical highs near 30°N/S, subpolar lows near 60°N/S, polar highs; the belts broken by continents, with the Pacific High and Azores High over oceans and the Siberian High and north-west India heat low over Asia",
+      "The three cells: Hadley (0°–30°), Ferrel (30°–60°), Polar (60°–90°); the subtropical deserts as a product of Hadley subsidence; the polar front",
+      "Planetary winds: NE and SE trade winds, westerlies, polar easterlies; the westward deflection of the trades explained via Coriolis; the Roaring Forties, Furious Fifties and Shrieking Sixties",
+      "Jet streams: subtropical jet near 30° at 12–14 km, polar front jet near 60°, speeds of 150–400 km/h, recognised during Second World War high-altitude flights; the winter southward shift steering Western Disturbances; the summer northward shift, the Tibetan High, the Tropical Easterly Jet and the cross-equatorial Somali jet",
+      "The ITCZ: definition as the convergence of the two trade-wind systems near the thermal equator; seasonal migration from about 10°S in January to about 25°N in July; the greater swing over land",
+      "The monsoon as a planetary-scale phenomenon: differential heating plus ITCZ migration, the Tibetan Plateau heat source, jet stream shifts, the Somali jet and latent heat release; the Arabic origin of the word mausim",
+      "Walker circulation: the east-west Pacific overturning cell with rising air over the warm western Pacific and sinking air over the cold eastern Pacific, and upwelling off Peru",
+      "El Niño and La Niña: weakened/strengthened trade winds, eastward slide of the warm pool, shift of the Walker circulation's rising branch, drought in Indonesia and Australia, floods in Peru and Ecuador; the statistical rather than deterministic link to the Indian monsoon (roughly half of El Niño years deficient)",
+      "The Indian Ocean Dipole: the western–eastern Indian Ocean sea-surface temperature see-saw; positive IOD generally favourable to the Indian monsoon, negative IOD unfavourable; the IOD and ENSO as independent systems that can reinforce or cancel each other; the strongly positive IOD of 2019 alongside an abundant monsoon"
     ],
-    "next": "Pressure, Winds and the Great Circulation — atmospheric pressure and its measurement; pressure belts; the Coriolis effect; geostrophic and gradient winds; trade winds, westerlies and polar easterlies; jet streams; Hadley, Ferrel and Polar cells; the ITCZ; Walker circulation; El Niño, La Niña and the Indian Ocean Dipole; and why the monsoon is a planetary-scale phenomenon.",
-    "notes": "Three original figures were built. 'atmosphere-layers' is the master diagram for the whole unit: a banded cross-section with a zigzag temperature curve, the ozone band inside the stratosphere, and the tropopause marked as a red dashed lid. Its teaching point is that the layers are defined by the temperature curve, not by composition — reuse it whole for any question on vertical structure. 'earth-heat-budget' uses the standard NCERT accounting (100 in; 35 reflected; 65 absorbed as 14 atmosphere + 51 surface; 65 returned as 17 direct + 48 via atmosphere) and should be reused for any question on the heat budget, albedo or the greenhouse effect. 'inversion-trap' is a two-panel figure — valley cross-section on the left, temperature profile on the right — and is the figure to reuse for winter smog, valley frost, fog-related aviation delays, or any question on atmospheric stability. Callbacks paid: the aerosol thread connects forward to the monsoon and to air-quality policy; the urban heat island thread connects forward to the climate-change unit and to heat action planning. Deliberately NOT done: adiabatic lapse rates (dry and saturated), atmospheric stability and instability, the environmental lapse rate's role in cloud development, the detailed chemistry of ozone depletion, the quantitative energy balance of the greenhouse effect, and any treatment of atmospheric pressure or winds — all of these belong to the next lesson or later. The London 1952 anecdote is reusable in any lesson on air pollution, urban health or environmental legislation; the death toll is deliberately hedged ('around 4,000 attributed at the time; later studies suggest far higher') and must not be hardened into a single figure. The Ahmedabad Heat Action Plan date (2013, following the 2010 heat wave) is stated plainly and can be reused in the climate-change and disaster-management units."
+    "next": "Moisture, Clouds and Rain — evaporation and transpiration; absolute and relative humidity; dew point; condensation and cloud formation; cloud types (cirrus, cumulus, stratus, nimbus); fog; precipitation types (convectional, orographic, cyclonic/frontal); rain-shadow; monsoon rainfall; acid rain; cloud seeding.",
+    "notes": "Three original figures were built. 'pressure-belts-cells' is the master diagram for this lesson: a latitude column from 90°N to 90°S carrying the seven pressure belts, six slanted planetary-wind arrows and a three-cell legend. Reuse it whole for any question on pressure belts, planetary winds, the Coriolis deflection or the Hadley/Ferrel/Polar cells. 'itcz-migration' shows the ITCZ at about 25°N in July and about 10°S in January with the seasonal swing marked; reuse it for the monsoon, the thermal equator, or any question on why the ITCZ is not fixed to the Equator. 'walker-enso' is a two-panel Pacific cross-section contrasting the normal and El Niño states of the Walker circulation with upwelling marked; reuse it for ENSO, for La Niña (reverse the arrows), for the IOD (the same logic applies in the Indian Ocean) or for upwelling and fisheries. Callbacks paid: the land–sea heating contrast from Lesson 18 is now cashed in as the monsoon; the aerosol thread is deliberately left untouched here and returns next lesson as cloud condensation nuclei. Deliberately NOT done: moisture, humidity, dew point, cloud classification, precipitation types, rain-shadow, acid rain, cloud seeding, the Madden-Julian Oscillation, the detailed Bjerknes feedback, and the quantitative ENSO/IOD indices (ONI, SOI, DMI). The Gilbert Walker anecdote is reusable in any lesson on monsoon forecasting, the history of the IMD, or the limits of statistical prediction; keep the dates as given (appointed 1904, in the aftermath of the 1899–1900 famine) and do not attribute the term 'Walker circulation' to Walker himself — Bjerknes coined it in the 1960s."
   }
 }

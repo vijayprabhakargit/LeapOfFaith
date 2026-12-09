@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:39:10.673Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-03",
+  "windowEnd": "2026-12-09",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Press Council of India:\n1. It is a statutory quasi-judicial body established under the Press Council Act, 1978.\n2. It has the power to impose monetary penalties on newspapers for violating its norms of journalistic conduct.\n3. Freedom of the press in India is derived from Article 19(1)(a) of the Constitution.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The Press Council of India is a statutory quasi-judicial body under the Press Council Act, 1978, and press freedom flows from Article 19(1)(a). Statement 2 is the trap: the Council may warn, admonish or censure a newspaper but cannot impose monetary penalties. The brief on the PIL for uniform journalist accreditation and minimum qualifications highlights the statutory framework governing the press.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding India's trade agreements:\n1. India is negotiating trade agreements in parallel with Canada, the United States and the European Union.\n2. Free trade agreements and customs unions are notified to the World Trade Organization under GATT Article XXIV.\n3. India has concluded a comprehensive free trade agreement with the United States.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "India is negotiating trade deals in parallel with Canada, the US and the EU, and FTAs/customs unions are notified to the WTO under GATT Article XXIV. Statement 3 is the entity-swap trap: India has an FTA-type arrangement with the UK (CETA) but has not concluded a comprehensive FTA with the United States. The brief notes India is tying market access to reciprocal investment pledges in these talks.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. In the Air Quality Index used in India, values between 301 and 400 are classified as 'Severe'.\n2. The AQI is computed on the basis of pollutants including PM2.5, PM10, nitrogen dioxide, sulphur dioxide, carbon monoxide and ozone.\n3. The Commission for Air Quality Management in the National Capital Region was established by an Act of Parliament.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statement 1 is incorrect: AQI values of 301–400 are classified as 'Very Poor', while 'Severe' applies to 401–500. Statements 2 and 3 are correct — the AQI aggregates several pollutants, and the CAQM was set up under the CAQM Act, 2021. The brief records Delhi's AQI at 294 ('unhealthy' category) on 9 December.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The river Ganga, after entering Bangladesh, is known by which one of the following names?",
+      "options": [
+        "Jamuna",
+        "Meghna",
+        "Karnaphuli",
+        "Padma"
+      ],
+      "answer": 3,
+      "explanation": "The Ganga is known as the Padma after it enters Bangladesh; the Brahmaputra becomes the Jamuna there. This is directly relevant to the Ganga Waters Treaty, 1996, whose lean-season sharing formula operates at Farakka and which is due to lapse in December 2026.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Sannyasi Rebellion — Bengal, late eighteenth century\n2. Santhal Rebellion — led by Sidhu and Kanhu\n3. Indigo Revolt — Bihar, 1859–60\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The Sannyasi Rebellion occurred in late-eighteenth-century Bengal and the Santhal Rebellion of 1855–56 was led by Sidhu and Kanhu, so pairs 1 and 2 are correct. Pair 3 is the trap: the Indigo Revolt of 1859–60 took place in Bengal, not Bihar. The Sannyasi Rebellion forms the backdrop of Bankim Chandra Chattopadhyay's Anandamath, linked to the Vande Mataram tradition.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: Nipah virus is classified as a zoonotic disease.\nStatement-II: Nipah virus is transmitted to humans primarily through contact with infected fruit bats or pigs.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Nipah is a zoonotic paramyxovirus whose natural reservoir is the fruit bat (Pteropus), and it passes to humans through contact with infected bats or pigs — so Statement-II explains why the disease is described as zoonotic in Statement-I. The brief notes Telangana's first Nipah outbreak in Jagtial district with four deaths and 428 contacts under surveillance.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The genocide case concerning the Rohingya, recently decided by the International Court of Justice, was brought by which one of the following countries?",
+      "options": [
+        "Bangladesh",
+        "Myanmar",
+        "The Gambia",
+        "Indonesia"
+      ],
+      "answer": 2,
+      "explanation": "The case was brought by The Gambia against Myanmar under the 1948 Genocide Convention, which confers compulsory jurisdiction on the ICJ. Myanmar is the respondent, not the applicant, and this is the standard entity-swap trap. The brief notes the ruling has turned the spotlight on India's refugee policy, as India is not a party to the 1951 Refugee Convention.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Supreme Court of India:\n1. The Supreme Court has original jurisdiction under Article 32 for the enforcement of fundamental rights.\n2. The advisory opinion of the Supreme Court under Article 143 is binding on the President.\n3. The Supreme Court can grant special leave to appeal under Article 136 from any court or tribunal in India.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "answer": 1,
+      "explanation": "Statement 2 is the only incorrect one: an advisory opinion under Article 143 is not binding on the President. Statements 1 and 3 are correct — Article 32 is the original writ jurisdiction and Article 136 confers wide special leave powers over any court or tribunal. The brief on the Dharavi and Bilkis Bano matters illustrates the use of these jurisdictions.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "Which one of the following best explains why several southern States have expressed concern over the proposed delimitation of Lok Sabha seats?",
+      "options": [
+        "Southern States have higher population growth rates than northern States",
+        "Southern States have lower population growth rates, so delimitation based on current population would reduce their relative share of seats",
+        "Southern States have fewer Lok Sabha seats than their population warrants",
+        "Delimitation would abolish the Rajya Sabha"
+      ],
+      "answer": 1,
+      "explanation": "Southern States that have successfully slowed population growth fear that redrawing seats on current population figures would erode their relative representation in the Lok Sabha, which is why the north–south representation clash dominates the debate. Option (a) reverses the demographic fact, and delimitation has no bearing on the Rajya Sabha's existence.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "The Advanced Medium Combat Aircraft (AMCA), recently in the news, is best described as which one of the following?",
+      "options": [
+        "A fourth-generation jet trainer aircraft",
+        "An unmanned combat aerial vehicle",
+        "A maritime patrol and anti-submarine aircraft",
+        "A fifth-generation stealth multirole fighter aircraft"
+      ],
+      "answer": 3,
+      "explanation": "The AMCA is India's fifth-generation stealth multirole fighter programme for the Indian Air Force. The brief reports that a Bharat Forge-led consortium won the roughly ₹15,000-crore AMCA production contract, outbidding a Tata-led team. It is neither a trainer nor a maritime patrol platform.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Election Commission of India:\n1. It is responsible for the superintendence, direction and control of elections to Parliament, State Legislatures and the offices of President and Vice-President.\n2. It has the power to disqualify a candidate for failing to lodge an account of election expenses.\n3. It is a multi-member body at all times.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statement 1 correctly states the ECI's mandate under Article 324, and statement 2 is correct — the ECI can disqualify a candidate under Section 10A of the Representation of the People Act, 1951 for failing to lodge election expenses. Statement 3 is the absolute-word trap: the ECI has functioned as a single-member body at various times, so it is not 'at all times' multi-member.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding the impact of a hike in the repo rate by the Reserve Bank of India:\n1. It raises the cost of borrowing for banks, which is generally passed on to borrowers.\n2. It typically leads to a fall in the prices of existing bonds.\n3. It tends to weaken the rupee against the US dollar.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 2 are correct: a repo hike raises banks' cost of funds and, by pushing yields up, lowers the prices of existing bonds. Statement 3 is the trap — higher domestic rates typically attract capital inflows and strengthen, not weaken, the rupee. The brief records the MPC raising the repo rate by 50 bps to 6 per cent with the rupee at 92.82/dollar.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "A consortium led by which one of the following companies has won the ₹15,000-crore production contract for the Advanced Medium Combat Aircraft (AMCA) programme?",
+      "options": [
+        "Tata Advanced Systems",
+        "Bharat Forge",
+        "Hindustan Aeronautics Limited",
+        "Larsen & Toubro"
+      ],
+      "answer": 1,
+      "explanation": "A Bharat Forge-led consortium won the AMCA production contract worth about ₹15,000 crore, outbidding a Tata-led team by roughly 10 per cent. The brief notes the winning team's strengths in precision engineering, heavy engineering and defence electronics. HAL and L&T were not the reported winners of this contract.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the Wildlife (Protection) Act, 1972:\n1. It provides for the constitution of a National Board for Wild Life chaired by the Prime Minister.\n2. The National Tiger Conservation Authority is a statutory body established under this Act.\n3. The tiger is listed in Schedule II of the Act.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct — the National Board for Wild Life is chaired by the Prime Minister, and the NTCA is a statutory body under the Act. Statement 3 is the schedule trap: the tiger is listed in Schedule I, not Schedule II. The brief on the escaped tiger T37 at Vandalur highlights the Act's Schedule I protection and the NTCA's role.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Consider the following statements regarding Israel's political system:\n1. The Knesset has 120 members elected by proportional representation from a single national constituency.\n2. The Israeli President assigns a Knesset member the task of forming a government.\n3. Israel has a single written constitution.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "Statements 1 and 2 are correct: the Knesset has 120 members elected nationally by proportional representation, and the President tasks a member with forming a government, normally within 28 days. Statement 3 is incorrect — Israel has no single written constitution but a set of Basic Laws. The brief describes Gadi Eisenkot's mandate to form a government to unseat Netanyahu.",
+      "topic": "International Relations"
+    }
+  ]
+}
