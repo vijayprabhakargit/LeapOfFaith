@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T02:30:43.690Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-04",
+  "windowEnd": "2026-12-10",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding a recent judgment of the Allahabad High Court:\n1. The High Court quashed the UP PCS-2024 final result and the PCS-2025 preliminary examination over anomalies in reservation.\n2. The Uttar Pradesh Public Service Commission is a constitutional body established under Article 315 of the Constitution.\n3. The Uttar Pradesh Public Service Commission has accepted the High Court's orders without further legal challenge.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The Allahabad High Court quashed the PCS-2024 final result and the PCS-2025 and APO-2025 prelims over reservation anomalies, and the UPPSC moved the High Court against those orders rather than accepting them. The UPPSC is a constitutional body under Article 315, so statements 1 and 2 are correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the recent monetary policy action of the United States Federal Reserve:\n1. The Federal Open Market Committee raised the federal funds target range to 4.00–4.25 per cent.\n2. The President of the United States has the power to remove the Chair of the Federal Reserve at will.\n3. The Fed reaffirmed its longer-run 2 per cent inflation objective while signalling that further rate increases are likely in 2027.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The FOMC raised the target range to 4.00–4.25 per cent and reaffirmed the 2 per cent longer-run objective while signalling further hikes in 2027. The US President cannot remove the Fed Chair at will; removal is possible only 'for cause', which is central to the Fed's independence.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. India's battery storage demand is projected to rise nearly sevenfold to about 236 GWh by 2032.\n2. Battery energy storage systems can help integrate variable renewable energy sources such as solar and wind into the electricity grid.\n3. The International Solar Alliance is headquartered in Abu Dhabi.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "India's battery storage demand is projected to rise nearly sevenfold to about 236 GWh by 2032, and battery storage helps integrate variable solar and wind generation. The International Solar Alliance is headquartered at Gurugram in Haryana, not Abu Dhabi.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Durand Line, recently in the news, forms the international boundary between which two of the following countries?",
+      "options": [
+        "Iran and Afghanistan",
+        "Pakistan and China",
+        "Afghanistan and Pakistan",
+        "Afghanistan and Tajikistan"
+      ],
+      "answer": 2,
+      "explanation": "The Durand Line, demarcated in 1893, is the boundary between Afghanistan and Pakistan; Kabul has never formally accepted it as a permanent border. It is distinct from the Iran–Pakistan and Pakistan–China boundaries.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Sattriya — Assam\n2. Mohiniyattam — Tamil Nadu\n3. Chhau — Kerala\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Sattriya is the classical dance form of Assam. Mohiniyattam belongs to Kerala, not Tamil Nadu, and Chhau is associated with Odisha, Jharkhand and West Bengal, not Kerala.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The Reserve Bank of India has urged banks and financial institutions to become quantum-ready by 2029.\nStatement-II: Quantum computers could, in future, break widely used public-key encryption systems such as RSA.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "An RBI panel asked banks and financial institutions to be quantum-ready by 2029 because sufficiently powerful quantum computers could break widely used public-key encryption such as RSA, which underpins much of financial cybersecurity. Statement-II therefore explains Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The Chemical Weapons Convention is implemented by which one of the following organisations?",
+      "options": [
+        "International Atomic Energy Agency",
+        "Comprehensive Nuclear-Test-Ban Treaty Organization",
+        "United Nations Office on Drugs and Crime",
+        "Organisation for the Prohibition of Chemical Weapons"
+      ],
+      "answer": 3,
+      "explanation": "The Chemical Weapons Convention is implemented by the Organisation for the Prohibition of Chemical Weapons, headquartered at The Hague. The IAEA deals with nuclear safeguards and the CTBTO with the nuclear test-ban treaty.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding reservation in India:\n1. The 103rd Constitutional Amendment Act, 2019 inserted Articles 15(6) and 16(6) into the Constitution to provide 10 per cent reservation for Economically Weaker Sections.\n2. The Supreme Court has held that the EWS quota must be carved out of the seats reserved for Scheduled Castes, Scheduled Tribes and Other Backward Classes.\n3. The 50 per cent ceiling on reservation was laid down by the Supreme Court in Kesavananda Bharati v. State of Kerala (1973).\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 only",
+        "2 and 3 only"
+      ],
+      "answer": 3,
+      "explanation": "The Supreme Court has held that the 10 per cent EWS quota must be carved out of the 50 per cent general category and not from SC/ST/OBC reserved seats, so statement 2 is not correct. The 50 per cent ceiling was laid down in Indra Sawhney (1992), not Kesavananda Bharati (1973), so statement 3 is also not correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "With the Ganga Waters Treaty of 1996 due to expire in December 2026, Bangladesh has proposed a fresh agreement carrying a 'guarantee clause'. Which one of the following best describes what such a clause would provide?",
+      "options": [
+        "A commitment that India would not construct any new barrage on the Ganga",
+        "A commitment that the treaty would be renewed automatically every ten years",
+        "A commitment that the dispute would be referred to international arbitration",
+        "A commitment that Bangladesh would receive 80 per cent of its allotted share for each 10-day period, as under the 1977 arrangement"
+      ],
+      "answer": 3,
+      "explanation": "Bangladesh's proposed 'guarantee clause' draws on the 1977 Ganga waters arrangement, under which Dhaka was assured 80 per cent of its share for each 10-day period. The 1996 treaty has no automatic renewal clause and contains no bar on new barrages or any arbitration commitment of this kind.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 10,
+      "question": "The term 'cross-voting', recently in the news, refers to which one of the following?",
+      "options": [
+        "Voters casting their ballots at a polling station other than the one assigned to them",
+        "Members of the Rajya Sabha voting in an election to the Lok Sabha",
+        "Legislators voting contrary to the position declared by their party",
+        "The practice of a candidate contesting from more than one constituency"
+      ],
+      "answer": 2,
+      "explanation": "Cross-voting refers to legislators or electors voting contrary to the position declared by their party; in elections held within a legislature it can raise issues under the Tenth Schedule. The other options describe voting at a different polling station, the composition of the electoral college, and multi-constituency candidature.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding custodial violence and the rule of law in India:\n1. The right against custodial violence is available only to citizens of India.\n2. Custodial violence is a violation of the right to life and personal liberty under Article 21 of the Constitution.\n3. In D.K. Basu v. State of West Bengal, the Supreme Court laid down guidelines for the arrest and detention of persons.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Article 21 guarantees the right to life and personal liberty to all persons, not only citizens, so statement 1 is incorrect. Custodial violence violates Article 21, and D.K. Basu v. State of West Bengal laid down guidelines for arrest and detention.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding the spillover effects of a hike in the policy rate by the United States Federal Reserve on the Indian economy:\n1. It can lead to capital outflows from emerging markets such as India.\n2. It generally puts depreciation pressure on the Indian rupee against the US dollar.\n3. It tends to reduce the cost of external commercial borrowings for Indian firms.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "A US Fed hike widens the interest-rate differential in favour of dollar assets, encouraging capital outflows from emerging markets and putting depreciation pressure on the rupee. It raises, rather than reduces, the cost of external commercial borrowings for Indian firms.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Ulrich Siegmund has recently become the premier of which one of the following German states, marking the first time a far-right party has led a state government in Germany since the Second World War?",
+      "options": [
+        "Bavaria",
+        "Hesse",
+        "Saxony-Anhalt",
+        "Thuringia"
+      ],
+      "answer": 2,
+      "explanation": "Ulrich Siegmund of the Alternative for Germany (AfD) became premier of Saxony-Anhalt, the first time a far-right party has led a German state government since the Second World War.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements:\n1. The Central Zoo Authority is a statutory body established under the Wild Life (Protection) Act, 1972.\n2. The recognition of a zoo under the Act is granted by the Central Zoo Authority.\n3. The Wild Life (Protection) Act, 1972 does not apply to wild animals kept in rescue centres.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The Central Zoo Authority is a statutory body under the Wild Life (Protection) Act, 1972, and it grants recognition to zoos. The Act applies to wild animals held in rescue centres as well, so statement 3 is incorrect.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following best describes the 'One Health' approach, often referred to in the context of zoonotic disease outbreaks?",
+      "options": [
+        "A strategy for the exclusive treatment of human diseases through modern medicine",
+        "A programme for the conservation of biodiversity in protected areas",
+        "A framework for the regulation of international trade in animal products",
+        "An integrated approach that recognises the interconnection between human, animal and environmental health"
+      ],
+      "answer": 3,
+      "explanation": "One Health is an integrated approach that recognises the interconnection between human, animal and environmental health, and is invoked in zoonotic outbreaks such as Nipah. It is not confined to human medicine, biodiversity conservation or trade regulation.",
+      "topic": "Science & Technology"
+    }
+  ]
+}

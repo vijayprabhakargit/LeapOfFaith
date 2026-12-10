@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 19 / 347 lessons complete.
-**Next up:** Moisture, Clouds and Rain (`geo-atmosphere-3`) — Geography, lesson 3 of 5.
+**Progress:** 20 / 347 lessons complete.
+**Next up:** Storms: Cyclones, Thunderstorms and Tornadoes (`geo-atmosphere-4`) — Geography, lesson 4 of 5.
 
 ## Subjects
 
-- **Geography** — 19/60 lessons (15 units)
+- **Geography** — 20/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -59,14 +59,14 @@ _Geography — Geomorphic processes and landforms_
 - [x] The Sea at Work: Coastal Landforms (`geo-landforms-4`) — 2026-12-06
 - [x] Water Underground: Karst Topography (`geo-landforms-5`) — 2026-12-07
 
-### The Ocean of Air: Weather, Climate and Storms — 2/5 · in progress
+### The Ocean of Air: Weather, Climate and Storms — 3/5 · in progress
 
 _Geography — Atmosphere, weather, climate and geophysical phenomena_
 
 - [x] The Atmosphere: Composition, Structure and Temperature (`geo-atmosphere-1`) — 2026-12-08
 - [x] Pressure, Winds and the Great Circulation (`geo-atmosphere-2`) — 2026-12-09
-- [ ] Moisture, Clouds and Rain (`geo-atmosphere-3`) — **next**
-- [ ] Storms: Cyclones, Thunderstorms and Tornadoes (`geo-atmosphere-4`)
+- [x] Moisture, Clouds and Rain (`geo-atmosphere-3`) — 2026-12-10
+- [ ] Storms: Cyclones, Thunderstorms and Tornadoes (`geo-atmosphere-4`) — **next**
 - [ ] Climate Classification and the World's Biomes (`geo-atmosphere-5`)
 
 ### The Blue Machine: Oceans and Their Movements — 0/2 · not started

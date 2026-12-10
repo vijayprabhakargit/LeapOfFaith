@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T02:29:11.764Z",
+  "title": "Moisture, Clouds and Rain",
+  "subtitle": "How water gets into the air, becomes a cloud, and falls as rain — from the dew point to the rain shadow of the Western Ghats.",
+  "readMinutes": 16,
+  "hook": "On a June morning in Mumbai the air is so heavy with water that the horizon looks smudged. By evening that same water is falling on the Sahyadri slopes a hundred kilometres inland — while Pune, barely 150 km from the coast, stays dry. Nothing has been added to the atmosphere and nothing taken away. The water has simply changed address, and the atmosphere did the moving. This lesson is about that machinery: how water gets into the air, how it becomes a cloud, and how it comes back down as rain.",
+  "sections": [
+    {
+      "heading": "Getting water into the air",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Start with the source. The oceans supply the great majority of the water vapour in the atmosphere — roughly six-sevenths of it. Evaporation is not passive; it costs energy. Turning one kilogram of water at room temperature into vapour takes about 2.5 million joules, and that energy is drawn from the surface the water leaves behind. This is why sweating cools you, and why the sea surface itself cools slightly as it evaporates. The energy is not lost. It is stored in the vapour as latent heat, and it will be released again when that vapour condenses into cloud. Hold on to that idea: it is the engine of the monsoon."
+        },
+        {
+          "type": "paragraph",
+          "text": "Over land a second process joins in. Plants draw water from the soil, use a little, and release the rest through tiny pores called stomata. This is transpiration. Together with evaporation from soil and open water it makes up evapotranspiration, and over a well-vegetated basin it can be a large share of the total. The Amazon is the famous case: the forest recycles moisture several times over as air travels west, the so-called 'flying rivers'. India has its own version. Part of the rain that falls over the Ganga plain has fallen before, evaporated from soil and vegetation, and been carried back into the sky."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the accounting. Absolute humidity is the mass of water vapour in a given volume of air, usually grams per cubic metre. It is a perfectly good measure with one flaw: warm air expands, so the same vapour spread through a larger volume gives a smaller absolute humidity. A more robust measure is specific humidity — grams of vapour per kilogram of air — which does not change when air rises or sinks. And then there is the one everybody uses, relative humidity: the vapour actually present, divided by the maximum the air could hold at that temperature, expressed as a percentage. 'Relative' is the key word. It is a ratio, and the denominator moves."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the trick. The amount of water vapour air can hold depends steeply on temperature. Saturation capacity rises by roughly 7 per cent for every degree Celsius, which means it roughly doubles for every ten or eleven degrees. So relative humidity can swing dramatically without a single molecule of water being added or removed. Warm the air and the denominator grows, so relative humidity falls. Cool it and the denominator shrinks, so relative humidity climbs. The same ten grams of vapour per kilogram that merely feels muggy at 30°C in Chennai is very nearly saturation at 15°C on a Shimla evening."
+        },
+        {
+          "type": "figure",
+          "figureId": "humidity-temperature"
+        },
+        {
+          "type": "paragraph",
+          "text": "This gives us the most useful number in the lesson: the dew point. It is the temperature to which air must be cooled, at constant pressure and constant moisture, before it becomes saturated. Unlike relative humidity, the dew point does not rise and fall with the day — it is a pure measure of how much water the air holds. The gap between air temperature and dew point is the dew point depression, and it tells you how high the cloud base will be: roughly 125 metres for every degree of depression. A 30°C afternoon with a 20°C dew point will grow clouds with bases at about 1,250 metres."
+        },
+        {
+          "type": "callout",
+          "title": "The one number to remember",
+          "text": "Cloud base (metres) ≈ 125 × (air temperature − dew point), both in °C. It works because rising air cools at about 10°C per km while its dew point falls at only about 1.8°C per km, so the gap closes at roughly 8.2°C per km.",
+          "tone": "note"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Condensation: how a cloud is born",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cooling alone is not enough. To condense, water vapour needs something to condense upon. In the free atmosphere those somethings are tiny aerosol particles — sea salt flung up by breaking waves, wind-blown dust, sulphate from volcanoes and industry, soot, even pollen. We call them cloud condensation nuclei. Without them, air can be pushed well past saturation before droplets appear; this is precisely why early cloud chambers needed a speck of dust to work. Remember the aerosol thread from the lessons on the atmosphere's composition? Here it returns, and it matters: more nuclei mean more, smaller droplets, which can make a cloud brighter but less likely to rain."
+        },
+        {
+          "type": "paragraph",
+          "text": "The cooling itself is almost always adiabatic. Air rises, pressure falls with height, the parcel expands, and expansion costs energy — so the parcel cools. Unsaturated air cools at the dry adiabatic lapse rate, about 10°C per kilometre. Once it reaches saturation, condensation begins, latent heat is released, and the cooling slows to the saturated adiabatic lapse rate, roughly 6°C per kilometre. The height at which rising air first reaches saturation is the lifting condensation level, and that is the cloud base. Everything above it is cloud; everything below is clear air."
+        },
+        {
+          "type": "paragraph",
+          "text": "So 'how do clouds form?' reduces to 'what makes air rise?' There are four answers, and India uses all four. Convection: the sun heats the ground, the ground heats the air above it, and thermals bubble upward. Orography: wind meets a hill and is forced up the slope. Fronts: warm air rides over a wedge of cold air. Convergence: two airstreams meet and the air between them has nowhere to go but up — which is exactly what happens in the monsoon trough."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fog is simply a cloud formed at ground level, and it obeys the same rules. Radiation fog appears on clear, calm winter nights: the ground radiates heat away, the air in contact with it cools to its dew point, and a shallow layer of droplets forms. The Indo-Gangetic Plain in December and January is the textbook case, and it is why Delhi's airports plan for diversions in those weeks. Advection fog forms when warm, moist air drifts over a cold surface. Upslope fog forms when air climbs a gentle slope. Mix fog with smoke and industrial haze and you get smog — a visibility and health problem rather than a rainfall one."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "The cloud family: four names that cover the sky",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 1802 a London Quaker pharmacist named Luke Howard published an essay on the modification of clouds, and gave the world a vocabulary that has barely changed in two centuries. He chose Latin because Latin was the language of science. Cirrus, a lock of hair, for the wispy threads high in the sky. Cumulus, a heap, for the puffy cauliflower shapes. Stratus, a layer, for the flat grey sheets. And nimbus, a rainstorm, for the cloud that is actually delivering water. Every cloud you will ever see is a combination of these four ideas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Modern meteorology sorts clouds by the height of their base. High clouds — cirrus, cirrocumulus, cirrostratus — form between about 6 and 12 km, where the air is so cold that they are made entirely of ice crystals. Middle clouds, the 'alto-' family, sit between about 2 and 6 km: altocumulus and altostratus. Low clouds, below about 2 km, are stratus, stratocumulus and nimbostratus. And then there is a fourth group that refuses to stay in its band: clouds of vertical development. Cumulus and cumulonimbus begin low but grow upward, and a cumulonimbus can span the whole troposphere, from a base at 1 km to an anvil at 12 km."
+        },
+        {
+          "type": "figure",
+          "figureId": "cloud-family"
+        },
+        {
+          "type": "paragraph",
+          "text": "Learning to read the sky is a genuinely useful skill. Fair-weather cumulus — small, flat-bottomed, well-spaced — means a shallow, stable convective layer and no rain. If those same clouds begin to tower and their tops turn crisp and fibrous, they are becoming cumulus congestus, and a thunderstorm is on the way. A thin veil of cirrus that thickens into cirrostratus, followed by a lowering, greying altostratus, is the classic signature of an approaching warm front; the rain is still a few hours away. Nimbostratus is the featureless dark grey sheet that gives steady rain for hours — the cloud of a Mumbai monsoon afternoon. Cumulonimbus, with its flat anvil top, is the cloud of hail, lightning and violent showers."
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Three ways to make rain",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Clouds do not automatically rain. Droplets are tiny — a few thousandths of a millimetre across — and they fall so slowly that the slightest updraught holds them up. To rain, they must grow, either by colliding and merging with one another, or by freezing into ice crystals that grow at the expense of surrounding droplets and then melt on the way down. The mechanisms that lift air strongly enough to produce that growth give us our three classic rainfall types."
+        },
+        {
+          "type": "paragraph",
+          "text": "Convectional rainfall is the simplest. The sun heats the ground, thermals rise, cumulus builds through the afternoon, and by late afternoon the cloud is deep enough to rain. The equatorial belt is the textbook case: hot, humid, calm, and a thunderstorm almost every afternoon around four o'clock. In India the pre-monsoon months bring this kind of rain to the Deccan, to Chhotanagpur and to the northeast. The violent evening thunderstorms of Bengal and Assam — the Nor'westers, or Kalbaisakhi — are convectional storms, and we shall meet them properly next lesson."
+        },
+        {
+          "type": "paragraph",
+          "text": "Orographic rainfall is what happens when moving air meets a mountain. The air is forced up the windward slope, cools at the dry adiabatic rate until it saturates, then at the saturated rate, and the moisture it can no longer hold falls as rain. The windward slope is drenched. On the other side the air descends, and descending air warms at the full dry adiabatic rate of 10°C per kilometre. Warm air can hold more moisture, so relative humidity falls even though the absolute moisture is unchanged. The leeward side is therefore dry — not because the mountain 'blocked' the rain, but because the air has been wrung out and then reheated. That dry zone is the rain shadow."
+        },
+        {
+          "type": "figure",
+          "figureId": "orographic-rain"
+        },
+        {
+          "type": "paragraph",
+          "text": "India has some of the cleanest examples in the world. Mahabaleshwar, on the crest of the Western Ghats, receives over 5,000 mm a year; Pune, about 100 km to the east and in the shadow, gets roughly 700 mm. Agumbe in Karnataka, one of the wettest places in the country, looks across at the dry interior around Ballary. Cherrapunji and Mawsynram sit on the southern face of the Khasi hills; Shillong, a little to the north, gets a fraction of their rain. And Leh, tucked behind the Himalaya, receives barely 100 mm a year."
+        },
+        {
+          "type": "paragraph",
+          "text": "The third type is cyclonic, or frontal, rainfall. Where a warm air mass meets a cold one, the warm air is forced to rise over the cold. A warm front produces broad, gentle, long-lasting rain from layered clouds; a cold front produces a narrow band of intense showers from cumulonimbus. In the tropics, the convergence of the trade winds in the ITCZ produces a similar broad-scale uplift without a true front. India's winter rain in Punjab and Haryana comes from extra-tropical systems called Western Disturbances, which are frontal in character — and they, too, belong to the next lesson."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "The monsoon: the same physics, at the scale of a subcontinent",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now put the pieces together at the scale of a subcontinent. The monsoon is not a fourth kind of rainfall. It is orographic, convectional and convergent rainfall operating at once, organised by the seasonal reversal of winds you studied last time. What makes it distinctive is not the physics but the geography: a peninsula with a mountain wall down its western edge, a bay to the east, and the highest plateau in the world to the north."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take the Arabian Sea branch first. Winds blow in from the southwest, cross 2,000 km of warm ocean, and meet the Western Ghats. The Ghats are not especially high — mostly 900 to 1,200 metres — but they are the first barrier the air has met, and it is carrying a great deal of moisture. The windward slopes are soaked: Agumbe, Kollur, Mahabaleshwar. Behind the crest, the Deccan plateau lies in the rain shadow — Pune, Solapur, Ahmednagar, and further east Bengaluru. This one fact explains why the Konkan coast is lush evergreen forest and the interior plateau is thorn scrub and semi-arid millet country."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Bay of Bengal branch behaves differently. It is funnelled up the Ganga plain by the Himalayas, which deflect it westward, and it delivers its heaviest rain first to the Khasi hills of Meghalaya. Mawsynram and Cherrapunji, on the southern face of those hills, record over 11,000 mm a year — among the highest totals anywhere on Earth. The same airstream then travels west up the plain, weakening as it goes. Kolkata receives about 1,600 mm, Delhi about 700 mm, and by the time the air reaches Punjab and Haryana the moisture is largely spent. The Himalaya is also a wall: the monsoon cannot cross it, which is why the Tibetan plateau and the deserts of Central Asia lie in its rain shadow."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then there is the northeast monsoon. From October to December the ITCZ migrates south and the winds over peninsular India turn north-easterly. Crossing the Bay of Bengal, they pick up moisture and rain on the coast of Tamil Nadu and Andhra Pradesh. This is Tamil Nadu's principal rainy season — the reason Chennai's reservoirs are watched so anxiously between October and December — while the Malabar coast, so wet in July, is dry. One country, two rainy seasons, running in opposite halves of the year."
+        },
+        {
+          "type": "paragraph",
+          "text": "A final caution. Monsoon rainfall is not spread evenly across the season. It arrives in active spells and break spells, and a season's total can be made or lost in a handful of very heavy days. Two years with identical June-to-September totals can have completely different consequences for a farmer, because what matters is when the rain fell, not only how much. The monsoon is a distribution problem as much as a total problem."
+        }
+      ],
+      "refs": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "heading": "Two human interventions: acid rain and cloud seeding",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rain is naturally a little acidic. Carbon dioxide from the air dissolves in falling water to form weak carbonic acid, which brings clean rain to a pH of about 5.6. Add sulphur dioxide and nitrogen oxides from burning coal and oil, and the chemistry turns harsher: these gases oxidise to sulphuric and nitric acid, and rainfall can reach pH 4 or lower. This is acid rain. Because the pollutants are often released from tall chimneys, the damage can appear hundreds of kilometres downwind — lakes acidified, soils stripped of nutrients, aluminium mobilised into streams, forests weakened, stone corroded."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's concern is concentrated around its coal belts — Singrauli, Korba, the Damodar valley — where thermal power plants and heavy industry cluster. Sulphur dioxide and particulate deposition have been implicated in the yellowing of the Taj Mahal's marble, the phenomenon sometimes called 'marble cancer'. The engineering answers are well known: flue-gas desulphurisation in power plants, low-sulphur fuel, and stricter emission norms, which India tightened for thermal plants in 2015. Acid rain is a reminder that the atmosphere does not respect the boundary of the factory fence."
+        },
+        {
+          "type": "paragraph",
+          "text": "The other intervention is cloud seeding. The idea is to supply what a cloud is short of. Hygroscopic particles — fine salt — encourage droplets to grow large enough to fall. Glaciogenic particles — silver iodide, or dry ice — create ice crystals, which grow at the expense of surrounding droplets and melt as they descend. Aircraft or ground-based generators deliver them. The crucial limitation is that seeding can only nudge a cloud that is already close to raining. It cannot make rain from a clear sky, and it cannot rescue a monsoon that has failed."
+        },
+        {
+          "type": "callout",
+          "title": "A tool, not a cure",
+          "text": "Even when seeding works, the gain is modest and hard to prove, because you can never observe what the same cloud would have done without you. Seeding upwind may also simply move rain from someone else's catchment to yours. Indian states have funded trials in drought years, and the India Meteorological Department has experimented with the technique for decades. When Dubai flooded in April 2024, cloud seeding was widely blamed, though the rainfall had been forecast from a large-scale weather system.",
+          "tone": "warning"
+        }
+      ],
+      "refs": [
+        2,
+        5
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "humidity-temperature",
+      "kind": "chart",
+      "title": "Why relative humidity changes with temperature",
+      "caption": "The rising curve is the maximum water vapour air can hold at each temperature. The dashed horizontal line is a fixed amount of moisture — 10 g of vapour per kilogram of air. Follow that line: at 30°C the air is only 36 per cent full, at 20°C it is 67 per cent full, and at about 14°C it is saturated. That crossing point is the dew point. No water was added or removed anywhere along the line.",
+      "alt": "A chart plotting saturation mixing ratio against air temperature, with a horizontal line at 10 grams per kilogram showing relative humidity rising from 36 per cent at 30 degrees Celsius to 94 per cent at 15 degrees Celsius, and saturation at about 14 degrees Celsius.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Chart of saturation mixing ratio against temperature\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\"/><line x1=\"100\" y1=\"60\" x2=\"100\" y2=\"360\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"360\" x2=\"720\" y2=\"360\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"260\" x2=\"720\" y2=\"260\" stroke=\"var(--rule)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"100\" y1=\"160\" x2=\"720\" y2=\"160\" stroke=\"var(--rule)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"100\" y1=\"60\" x2=\"720\" y2=\"60\" stroke=\"var(--rule)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"92\" y=\"364\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--muted)\">0</text><text x=\"92\" y=\"264\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--muted)\">10</text><text x=\"92\" y=\"164\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--muted)\">20</text><text x=\"92\" y=\"64\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--muted)\">30</text><text x=\"100\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">0</text><text x=\"203\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">5</text><text x=\"307\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">10</text><text x=\"410\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">15</text><text x=\"513\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">20</text><text x=\"617\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">25</text><text x=\"720\" y=\"380\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--muted)\">30</text><text x=\"410\" y=\"404\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink)\">Air temperature (degrees Celsius)</text><text x=\"30\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--ink)\" transform=\"rotate(-90 30 210)\">Saturation mixing ratio (g/kg)</text><path d=\"M100,322 L203,305 L307,283 L410,254 L513,211 L617,156 L720,83\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"/><line x1=\"100\" y1=\"260\" x2=\"720\" y2=\"260\" stroke=\"var(--ink)\" stroke-width=\"2\" stroke-dasharray=\"8 5\"/><text x=\"106\" y=\"252\" font-size=\"12\" fill=\"var(--ink)\">Air holding 10 g/kg of vapour</text><line x1=\"389\" y1=\"260\" x2=\"389\" y2=\"360\" stroke=\"var(--ink)\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"382\" y=\"345\" text-anchor=\"end\" font-size=\"12\" fill=\"var(--ink)\">dew point about 14 C</text><circle cx=\"720\" cy=\"260\" r=\"5\" fill=\"var(--accent)\"/><circle cx=\"513\" cy=\"260\" r=\"5\" fill=\"var(--accent)\"/><circle cx=\"410\" cy=\"260\" r=\"5\" fill=\"var(--accent)\"/><rect x=\"120\" y=\"70\" width=\"222\" height=\"100\" fill=\"var(--paper-2)\" stroke=\"var(--rule)\" stroke-width=\"1\"/><text x=\"132\" y=\"92\" font-size=\"12\" fill=\"var(--ink)\">Same moisture, warmer air:</text><text x=\"132\" y=\"114\" font-size=\"12\" fill=\"var(--muted)\">at 30 C, RH 36 per cent</text><text x=\"132\" y=\"136\" font-size=\"12\" fill=\"var(--muted)\">at 20 C, RH 67 per cent</text><text x=\"132\" y=\"158\" font-size=\"12\" fill=\"var(--muted)\">at 15 C, RH 94 per cent</text></svg>"
+    },
+    {
+      "id": "cloud-family",
+      "kind": "diagram",
+      "title": "The cloud family by altitude",
+      "caption": "Notice the three horizontal bands: high clouds are all ice, middle clouds carry the 'alto-' prefix, and low clouds are layered. Then notice the cumulonimbus on the right, which ignores the bands entirely — its base sits at about 1 km but its anvil reaches the tropopause. That vertical reach is why it, and not nimbostratus, produces thunder, hail and violent showers.",
+      "alt": "A diagram of cloud types arranged by altitude, showing cirrus and cirrostratus high, altocumulus and altostratus in the middle, stratus, nimbostratus and cumulus low, and a cumulonimbus tower spanning all levels.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 460\" role=\"img\" aria-label=\"Cloud families arranged by altitude\"><rect x=\"0\" y=\"0\" width=\"800\" height=\"460\" fill=\"var(--paper-2)\"/><rect x=\"100\" y=\"40\" width=\"680\" height=\"180\" fill=\"var(--rule)\" fill-opacity=\"0.20\"/><rect x=\"100\" y=\"220\" width=\"680\" height=\"120\" fill=\"var(--rule)\" fill-opacity=\"0.13\"/><rect x=\"100\" y=\"340\" width=\"680\" height=\"60\" fill=\"var(--rule)\" fill-opacity=\"0.07\"/><line x1=\"100\" y1=\"40\" x2=\"100\" y2=\"400\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"400\" x2=\"780\" y2=\"400\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"340\" x2=\"780\" y2=\"340\" stroke=\"var(--muted)\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"100\" y1=\"220\" x2=\"780\" y2=\"220\" stroke=\"var(--muted)\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><text x=\"92\" y=\"404\" text-anchor=\"end\" font-size=\"13\" fill=\"var(--muted)\">0 km</text><text x=\"92\" y=\"344\" text-anchor=\"end\" font-size=\"13\" fill=\"var(--muted)\">2 km</text><text x=\"92\" y=\"224\" text-anchor=\"end\" font-size=\"13\" fill=\"var(--muted)\">6 km</text><text x=\"92\" y=\"44\" text-anchor=\"end\" font-size=\"13\" fill=\"var(--muted)\">12 km</text><text x=\"112\" y=\"58\" font-size=\"12\" fill=\"var(--muted)\">HIGH - cirrus family, all ice</text><text x=\"112\" y=\"238\" font-size=\"12\" fill=\"var(--muted)\">MIDDLE - alto- family</text><text x=\"112\" y=\"356\" font-size=\"12\" fill=\"var(--muted)\">LOW - stratus family</text><path d=\"M150,112 q45,-16 90,-6 q35,8 70,-4\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M162,132 q55,-12 110,-2\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"150\" y=\"158\" font-size=\"12\" fill=\"var(--ink)\">cirrus</text><ellipse cx=\"430\" cy=\"128\" rx=\"100\" ry=\"15\" fill=\"var(--muted)\" fill-opacity=\"0.18\" stroke=\"var(--muted)\" stroke-width=\"1\"/><text x=\"430\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink)\">cirrostratus</text><ellipse cx=\"170\" cy=\"272\" rx=\"34\" ry=\"14\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--muted)\"/><ellipse cx=\"215\" cy=\"266\" rx=\"30\" ry=\"13\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--muted)\"/><ellipse cx=\"255\" cy=\"274\" rx=\"28\" ry=\"12\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--muted)\"/><text x=\"150\" y=\"308\" font-size=\"12\" fill=\"var(--ink)\">altocumulus</text><rect x=\"340\" y=\"286\" width=\"190\" height=\"20\" rx=\"10\" fill=\"var(--muted)\" fill-opacity=\"0.3\" stroke=\"var(--muted)\"/><text x=\"340\" y=\"326\" font-size=\"12\" fill=\"var(--ink)\">altostratus</text><rect x=\"130\" y=\"362\" width=\"170\" height=\"16\" rx=\"8\" fill=\"var(--muted)\" fill-opacity=\"0.3\" stroke=\"var(--muted)\"/><text x=\"130\" y=\"420\" font-size=\"12\" fill=\"var(--ink)\">stratus</text><rect x=\"340\" y=\"356\" width=\"180\" height=\"20\" rx=\"10\" fill=\"var(--ink)\" fill-opacity=\"0.35\" stroke=\"var(--muted)\"/><line x1=\"352\" y1=\"378\" x2=\"346\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"376\" y1=\"378\" x2=\"370\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"400\" y1=\"378\" x2=\"394\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"424\" y1=\"378\" x2=\"418\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"448\" y1=\"378\" x2=\"442\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"472\" y1=\"378\" x2=\"466\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"496\" y1=\"378\" x2=\"490\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"340\" y=\"420\" font-size=\"12\" fill=\"var(--ink)\">nimbostratus</text><circle cx=\"565\" cy=\"372\" r=\"16\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--muted)\"/><circle cx=\"592\" cy=\"362\" r=\"21\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--muted)\"/><circle cx=\"620\" cy=\"372\" r=\"16\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--muted)\"/><rect x=\"549\" y=\"372\" width=\"87\" height=\"12\" rx=\"6\" fill=\"var(--muted)\" fill-opacity=\"0.25\" stroke=\"var(--muted)\"/><text x=\"545\" y=\"420\" font-size=\"12\" fill=\"var(--ink)\">cumulus</text><path d=\"M690,370 C682,280 690,175 706,108 L744,108 C760,175 768,280 760,370 Z\" fill=\"var(--ink)\" fill-opacity=\"0.35\" stroke=\"var(--muted)\"/><ellipse cx=\"722\" cy=\"100\" rx=\"54\" ry=\"13\" fill=\"var(--ink)\" fill-opacity=\"0.35\" stroke=\"var(--muted)\"/><line x1=\"700\" y1=\"372\" x2=\"694\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"720\" y1=\"372\" x2=\"714\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"740\" y1=\"372\" x2=\"734\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"758\" y1=\"372\" x2=\"752\" y2=\"396\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><text x=\"668\" y=\"420\" font-size=\"12\" fill=\"var(--ink)\">cumulonimbus</text></svg>"
+    },
+    {
+      "id": "orographic-rain",
+      "kind": "diagram",
+      "title": "Orographic rainfall and the rain shadow",
+      "caption": "Follow the arrows. Moist air leaves the sea, climbs the windward slope, cools and condenses, and the rain falls on the slope that faces the wind. On the far side the same air is now descending, and descending air warms at 10°C per kilometre. Warm air holds more moisture, so relative humidity collapses even though the absolute moisture has barely changed. That is the rain shadow — a thermodynamic effect, not a wall.",
+      "alt": "A cross-section showing moist air rising over a mountain, raining heavily on the windward slope, and descending and warming on the leeward side to create a dry rain shadow.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 420\" role=\"img\" aria-label=\"Orographic rainfall cross-section\"><defs><marker id=\"arrowOro\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 Z\" fill=\"var(--accent)\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"800\" height=\"420\" fill=\"var(--paper-2)\"/><rect x=\"0\" y=\"330\" width=\"160\" height=\"90\" fill=\"var(--muted)\" fill-opacity=\"0.25\"/><path d=\"M160,330 L390,110 L600,300 L800,300 L800,420 L160,420 Z\" fill=\"var(--rule)\" fill-opacity=\"0.45\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"272\" x2=\"150\" y2=\"272\" stroke=\"var(--accent)\" stroke-width=\"2.5\" marker-end=\"url(#arrowOro)\"/><line x1=\"150\" y1=\"272\" x2=\"248\" y2=\"212\" stroke=\"var(--accent)\" stroke-width=\"2.5\" marker-end=\"url(#arrowOro)\"/><line x1=\"248\" y1=\"212\" x2=\"330\" y2=\"160\" stroke=\"var(--accent)\" stroke-width=\"2.5\" marker-end=\"url(#arrowOro)\"/><line x1=\"470\" y1=\"150\" x2=\"580\" y2=\"252\" stroke=\"var(--accent)\" stroke-width=\"2.5\" marker-end=\"url(#arrowOro)\"/><circle cx=\"255\" cy=\"145\" r=\"20\" fill=\"var(--muted)\" fill-opacity=\"0.3\" stroke=\"var(--muted)\"/><circle cx=\"288\" cy=\"132\" r=\"26\" fill=\"var(--muted)\" fill-opacity=\"0.3\" stroke=\"var(--muted)\"/><circle cx=\"322\" cy=\"145\" r=\"20\" fill=\"var(--muted)\" fill-opacity=\"0.3\" stroke=\"var(--muted)\"/><rect x=\"240\" y=\"145\" width=\"100\" height=\"14\" rx=\"7\" fill=\"var(--muted)\" fill-opacity=\"0.3\" stroke=\"var(--muted)\"/><line x1=\"262\" y1=\"162\" x2=\"256\" y2=\"212\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><line x1=\"284\" y1=\"160\" x2=\"278\" y2=\"198\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><line x1=\"306\" y1=\"160\" x2=\"300\" y2=\"186\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><line x1=\"328\" y1=\"160\" x2=\"322\" y2=\"174\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"20\" y=\"256\" font-size=\"13\" fill=\"var(--ink)\">Moist air from the sea</text><text x=\"180\" y=\"80\" font-size=\"13\" fill=\"var(--ink)\">Windward slope</text><text x=\"180\" y=\"98\" font-size=\"12\" fill=\"var(--muted)\">air rises, cools, condenses</text><text x=\"180\" y=\"116\" font-size=\"12\" fill=\"var(--muted)\">heavy rain</text><text x=\"600\" y=\"80\" font-size=\"13\" fill=\"var(--ink)\">Leeward side</text><text x=\"600\" y=\"98\" font-size=\"12\" fill=\"var(--muted)\">air sinks and warms</text><text x=\"600\" y=\"116\" font-size=\"12\" fill=\"var(--muted)\">relative humidity falls</text><text x=\"600\" y=\"134\" font-size=\"12\" fill=\"var(--muted)\">rain shadow</text><text x=\"60\" y=\"360\" font-size=\"13\" fill=\"var(--ink)\">Sea</text><text x=\"660\" y=\"340\" font-size=\"13\" fill=\"var(--ink)\">Dry interior</text><text x=\"400\" y=\"408\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ink)\">Western Ghats example: Mahabaleshwar (windward, over 5,000 mm) and Pune (leeward, about 700 mm)</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "A freezer, a breath, and a blizzard",
+    "body": "Vincent Schaefer, a self-taught researcher at General Electric in New York, spent 1946 trying to make ice crystals in a laboratory cloud. His apparatus was a home freezer kept at about minus 20°C; his cloud was his own breath. Nothing worked. Then, on a hot July day, he dropped a fragment of dry ice — frozen carbon dioxide at about minus 78°C — into the cold box, and a blizzard of ice crystals appeared. He had found a glaciogenic nucleus. That November, flying over Mount Greylock in Massachusetts, he dropped dry-ice pellets into a stratocumulus deck and watched snow stream out beneath the cloud. Cloud seeding was born — and so was the realisation that a cloud needs something to condense or freeze upon."
+  },
+  "exam": {
+    "prelims": [
+      "Relative humidity is a ratio: it falls when air is warmed and rises when air is cooled, even with no change in moisture. Absolute humidity is mass per unit volume; specific humidity is mass per unit mass and is conserved in rising air.",
+      "Dew point is the temperature at which air becomes saturated on cooling. Cloud base in metres is roughly 125 times the dew point depression in degrees Celsius.",
+      "Cloud genera: cirrus (high, ice, wispy), cumulus (heaped, convective), stratus (layered), nimbus (rain-bearing). Cumulonimbus is a cloud of vertical development, not a low cloud, even though its base is low.",
+      "Orographic rainfall: windward slopes wet, leeward slopes dry. Indian pairs to remember: Mahabaleshwar and Pune, Agumbe and the interior of Karnataka, Cherrapunji-Mawsynram and Shillong, and Leh in the Himalayan rain shadow.",
+      "Acid rain is rainfall with pH below about 5.6, caused by sulphur dioxide and nitrogen oxides; natural rain is already mildly acidic because of dissolved carbon dioxide.",
+      "Cloud seeding uses hygroscopic agents (salt) or glaciogenic agents (silver iodide, dry ice), and can only enhance rainfall from clouds that already exist."
+    ],
+    "mains": [
+      "Explain the mechanism of orographic rainfall. Using examples from the Western Ghats, account for the sharp contrast in rainfall between the windward and leeward slopes. (150 words)",
+      "Cloud seeding is increasingly proposed as a response to drought. Examine its scientific basis, its limitations, and the equity questions it raises. (250 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Evapotranspiration",
+        "meaning": "The combined loss of water vapour to the air from evaporation (soil, water bodies) and transpiration (plants)."
+      },
+      {
+        "term": "Relative humidity",
+        "meaning": "Vapour actually present as a percentage of the maximum the air could hold at that temperature; falls when air is warmed."
+      },
+      {
+        "term": "Dew point",
+        "meaning": "The temperature to which air must be cooled, at constant pressure and moisture, to become saturated."
+      },
+      {
+        "term": "Lifting condensation level",
+        "meaning": "The height at which rising air first reaches saturation; it is the base of the cloud."
+      },
+      {
+        "term": "Cloud condensation nucleus",
+        "meaning": "A microscopic aerosol particle — sea salt, dust, sulphate, soot — on which water vapour condenses to form a droplet."
+      },
+      {
+        "term": "Rain shadow",
+        "meaning": "The dry leeward zone behind a mountain, caused by descending air warming and its relative humidity falling."
+      },
+      {
+        "term": "Acid rain",
+        "meaning": "Precipitation with pH below about 5.6, formed when sulphur dioxide and nitrogen oxides dissolve to give sulphuric and nitric acid."
+      },
+      {
+        "term": "Cloud seeding",
+        "meaning": "Deliberate introduction of hygroscopic or glaciogenic particles into an existing cloud to encourage precipitation."
+      }
+    ]
+  },
+  "recap": [
+    "Water enters the air by evaporation from oceans and water bodies and by transpiration from plants; together these make up evapotranspiration.",
+    "Relative humidity is a ratio whose denominator — the saturation capacity of air — rises steeply with temperature, roughly doubling every 10 to 11°C. So warming air lowers relative humidity without any change in moisture.",
+    "The dew point is a temperature-independent measure of moisture, and the dew point depression tells you the height of the cloud base, at roughly 125 metres per degree.",
+    "Clouds form when air rises, cools adiabatically to its lifting condensation level, and condenses onto aerosol nuclei. Air rises by convection, orography, fronts or convergence.",
+    "Clouds are named from four Latin roots — cirrus, cumulus, stratus, nimbus — and sorted by altitude into high, middle, low and vertically developed families.",
+    "Rain falls in three classic ways: convectional, orographic and cyclonic. Orographic rain drenches the windward slope and leaves a rain shadow to leeward, which is why Mahabaleshwar is soaked and Pune is not.",
+    "Human beings intervene at both ends: acid rain degrades soils, water and stone, while cloud seeding can only nudge a cloud that is already about to rain."
+  ],
+  "nextUp": "We have built the moisture, the cloud and the rain. Next time we make them violent. Storms: Cyclones, Thunderstorms and Tornadoes takes the same physics — latent heat, convergence, uplift — and scales it up into the systems that actually kill people and destroy property. We will look at tropical cyclones and why they need warm water and cannot form within about 5° of the Equator, at the eye and the eyewall, at storm surge and why it, not wind, is the great killer on India's east coast, at how cyclones are named and categorised, at the life cycle of a thunderstorm and the lightning and hail it produces, at tornadoes and waterspouts, and at the two Indian storm systems we have been promising for two lessons — the Western Disturbances that water Punjab's wheat in winter, and the Nor'westers or Kalbaisakhi that batter Bengal and Assam in the pre-monsoon weeks. We will close on cyclone preparedness in India: warning systems, evacuation, and what Odisha learned between 1999 and 2013.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook.php?kegy2=0-14",
+      "kind": "official"
+    },
+    {
+      "label": "India Meteorological Department",
+      "href": "https://mausam.imd.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Atmosphere of Earth",
+      "href": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "kind": "wiki"
+    },
+    {
+      "label": "Monsoon",
+      "href": "https://en.wikipedia.org/wiki/Monsoon",
+      "kind": "wiki"
+    },
+    {
+      "label": "NASA Earth Observatory",
+      "href": "https://earthobservatory.nasa.gov/",
+      "kind": "official"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-atmosphere",
+    "unitTitle": "The Ocean of Air: Weather, Climate and Storms",
+    "lessonId": "geo-atmosphere-3",
+    "lessonNumber": 3,
+    "lessonCount": 5,
+    "seriesLessonNumber": 20,
+    "syllabusNode": "Geography — Atmosphere, weather, climate and geophysical phenomena"
+  },
+  "handoff": {
+    "covered": [
+      "Evaporation and transpiration; evapotranspiration; the Amazon 'flying rivers' and moisture recycling over the Ganga plain",
+      "Absolute humidity, specific humidity and relative humidity; why relative humidity changes with temperature (saturation capacity rises about 7 per cent per degree Celsius, doubling every 10-11°C)",
+      "Dew point and dew point depression; the cloud-base rule of thumb of about 125 m per degree of depression",
+      "Condensation and cloud formation: cloud condensation nuclei (the aerosol thread from the composition lessons is now cashed in), dry and saturated adiabatic lapse rates, the lifting condensation level",
+      "The four lifting mechanisms: convection, orography, fronts, convergence",
+      "Fog: radiation, advection, upslope, and smog; the Indo-Gangetic winter fog",
+      "Cloud types: Luke Howard's 1802 nomenclature (cirrus, cumulus, stratus, nimbus); the high, middle, low and vertical-development families; reading the sky for warm-front and thunderstorm signatures",
+      "Precipitation types: convectional, orographic and cyclonic/frontal",
+      "Rain shadow, with Indian examples: Mahabaleshwar/Pune, Agumbe/interior Karnataka, Cherrapunji-Mawsynram/Shillong, Leh",
+      "Monsoon rainfall: the Arabian Sea branch and the Western Ghats, the Bay of Bengal branch and the Khasi hills, the Himalayan barrier, the northeast monsoon and Tamil Nadu, and active/break spells",
+      "Acid rain: pH, sources, effects, Indian coal belts, the Taj Mahal, flue-gas desulphurisation and the 2015 thermal-plant norms",
+      "Cloud seeding: hygroscopic and glaciogenic agents, its limits, and the Dubai 2024 attribution caution"
+    ],
+    "next": "Storms: Cyclones, Thunderstorms and Tornadoes — tropical and extra-tropical cyclones; formation conditions; eye and eyewall; storm surge; cyclone naming and categories; thunderstorm life cycle; lightning; hail; tornadoes; waterspouts; western disturbances; Nor'westers (Kalbaisakhi); cyclone preparedness in India.",
+    "notes": "Three original figures were built. 'humidity-temperature' is a chart of saturation mixing ratio against temperature with a fixed 10 g/kg line; reuse it for any question on relative humidity, dew point, saturation capacity or why warm air holds more moisture. 'cloud-family' is an altitude-band diagram of the cloud genera with cumulonimbus spanning all levels; reuse it for cloud classification, cloud base, or the difference between nimbostratus and cumulonimbus. 'orographic-rain' is a cross-section with windward rain and a leeward rain shadow; reuse it for orographic rainfall, rain shadow, the Western Ghats rainfall contrast, or the Himalayan barrier. Callbacks paid: the aerosol thread deliberately left open in the composition lessons is now cashed in as cloud condensation nuclei; the ITCZ migration and the seasonal wind reversal from Lesson 19 are cashed in as the monsoon branches and the northeast monsoon. Deliberately NOT done: cyclone structure, storm surge, thunderstorm life cycle, lightning, hail, tornadoes, Western Disturbances and Nor'westers are all named but handed forward to Lesson 21; the Madden-Julian Oscillation and monsoon forecasting are still untouched. The Schaefer anecdote (July 1946 freezer experiment, November 1946 Mount Greylock flight) is reusable in any lesson on cloud physics, weather modification or the history of atmospheric science. Keep the monsoon onset, withdrawal and rainfall figures as given and do not attribute specific millimetre totals to particular stations without checking the IMD record."
+  }
+}
