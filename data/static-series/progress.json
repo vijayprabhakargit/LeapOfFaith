@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-10T02:29:11.766Z",
+  "updatedAt": "2026-12-11T13:51:07.834Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -102,30 +102,40 @@
       "lessonId": "geo-atmosphere-3",
       "unitId": "geo-atmosphere",
       "date": "2026-12-10"
+    },
+    {
+      "lessonId": "geo-atmosphere-4",
+      "unitId": "geo-atmosphere",
+      "date": "2026-12-11"
     }
   ],
   "current": {
     "unitId": "geo-atmosphere",
-    "lessonId": "geo-atmosphere-4"
+    "lessonId": "geo-atmosphere-5"
   },
   "lastHandoff": {
-    "date": "2026-12-10",
-    "lessonId": "geo-atmosphere-3",
+    "date": "2026-12-11",
+    "lessonId": "geo-atmosphere-4",
     "covered": [
-      "Evaporation and transpiration; evapotranspiration; the Amazon 'flying rivers' and moisture recycling over the Ganga plain",
-      "Absolute humidity, specific humidity and relative humidity; why relative humidity changes with temperature (saturation capacity rises about 7 per cent per degree Celsius, doubling every 10-11°C)",
-      "Dew point and dew point depression; the cloud-base rule of thumb of about 125 m per degree of depression",
-      "Condensation and cloud formation: cloud condensation nuclei (the aerosol thread from the composition lessons is now cashed in), dry and saturated adiabatic lapse rates, the lifting condensation level",
-      "The four lifting mechanisms: convection, orography, fronts, convergence",
-      "Fog: radiation, advection, upslope, and smog; the Indo-Gangetic winter fog",
-      "Cloud types: Luke Howard's 1802 nomenclature (cirrus, cumulus, stratus, nimbus); the high, middle, low and vertical-development families; reading the sky for warm-front and thunderstorm signatures",
-      "Precipitation types: convectional, orographic and cyclonic/frontal",
-      "Rain shadow, with Indian examples: Mahabaleshwar/Pune, Agumbe/interior Karnataka, Cherrapunji-Mawsynram/Shillong, Leh",
-      "Monsoon rainfall: the Arabian Sea branch and the Western Ghats, the Bay of Bengal branch and the Khasi hills, the Himalayan barrier, the northeast monsoon and Tamil Nadu, and active/break spells",
-      "Acid rain: pH, sources, effects, Indian coal belts, the Taj Mahal, flue-gas desulphurisation and the 2015 thermal-plant norms",
-      "Cloud seeding: hygroscopic and glaciogenic agents, its limits, and the Dubai 2024 attribution caution"
+      "Storms as the poleward heat-transport mechanism; the atmosphere as a heat engine with a warm source and a cold sink",
+      "The two families: tropical cyclones (warm core, no fronts, latent-heat driven) and extra-tropical cyclones (cold core, frontal, temperature-contrast driven)",
+      "The five conditions for tropical cyclogenesis: SST at 26.5 degrees Celsius or more to about 50 m depth; latitude at least 5 degrees from the equator (Coriolis); low vertical wind shear; a pre-existing disturbance; upper-level divergence",
+      "Why tropical cyclones do not form at the equator — zero Coriolis force means the inflow fills the low instead of spiralling",
+      "Storm structure: eye (10-50 km, subsiding, calm, lowest pressure, stadium effect), eyewall (strongest winds, heaviest rain, eyewall replacement cycles), spiral rain bands",
+      "Storm surge: inverse barometer effect (about 1 cm per hPa), wind stress, and coastal/shelf amplification; the Bay of Bengal as a textbook surge amplifier; the surge is worst to the right of the track in the Northern Hemisphere",
+      "IMD cyclone categories in km/h (depression 31-49 through super cyclonic storm 222 and above); Saffir-Simpson; WMO/ESCAP panel naming with IMD as RSMC for the North Indian Ocean; the first name used was Onil (2004); names are retired",
+      "Extra-tropical cyclones: polar front, warm/cold/occluded fronts, cold core, 1,000-2,500 km, steered west to east by the westerlies",
+      "Western Disturbances: Mediterranean/Caspian/Black Sea origin, eastward travel on the subtropical westerly jet, winter rain in Punjab-Haryana-Delhi-western UP, Himalayan snow, cold waves and Indo-Gangetic fog",
+      "Nor'westers / Kalbaisakhi (Bengal) / Bardoli Chheerha (Assam): pre-monsoon afternoon thunderstorms of eastern India, Chota Nagpur plateau heating plus Bay of Bengal moisture, moving northwest to southeast; mango showers and coffee blossom showers as southern counterparts",
+      "Thunderstorm life cycle: cumulus (updraught only), mature (updraught plus downdraught, heaviest rain, hail, lightning, gust front), dissipating (downdraught dominates)",
+      "Downdraught mechanics: evaporative cooling, cold pool, gust front, downbursts and microbursts as aviation hazards",
+      "Lightning: charge separation by ice-graupel collision, positive top / negative middle / positive base, cloud-to-ground versus intra-cloud, thunder from rapid heating to about 30,000 degrees Celsius, roughly two thousand deaths a year in India, safety rules",
+      "Hail: graupel circulating in a strong updraught, layered growth from supercooled water, rabi crop damage in the Himalayan foothills and the Deccan",
+      "Tornadoes: violently rotating column in contact with the ground and a cumulonimbus, mesocyclone parent, Enhanced Fujita scale EF0-EF5; the Daulatpur-Saturia tornado of 26 April 1989 in Bangladesh as the deadliest on record",
+      "Waterspouts: fair-weather versus tornadic; tornado-versus-cyclone distinction (scale, lifespan, mechanism, fronts)",
+      "Cyclone preparedness in India: IMD as RSMC, Doppler weather radars, INSAT, colour-coded warnings, Disaster Management Act 2005, NDMA, NDRF and SDRF, multi-purpose cyclone shelters, National Cyclone Risk Mitigation Project, coastal regulation, mangroves, the last-mile problem, and the Odisha 1999-to-2013 transformation"
     ],
-    "next": "Storms: Cyclones, Thunderstorms and Tornadoes — tropical and extra-tropical cyclones; formation conditions; eye and eyewall; storm surge; cyclone naming and categories; thunderstorm life cycle; lightning; hail; tornadoes; waterspouts; western disturbances; Nor'westers (Kalbaisakhi); cyclone preparedness in India.",
-    "notes": "Three original figures were built. 'humidity-temperature' is a chart of saturation mixing ratio against temperature with a fixed 10 g/kg line; reuse it for any question on relative humidity, dew point, saturation capacity or why warm air holds more moisture. 'cloud-family' is an altitude-band diagram of the cloud genera with cumulonimbus spanning all levels; reuse it for cloud classification, cloud base, or the difference between nimbostratus and cumulonimbus. 'orographic-rain' is a cross-section with windward rain and a leeward rain shadow; reuse it for orographic rainfall, rain shadow, the Western Ghats rainfall contrast, or the Himalayan barrier. Callbacks paid: the aerosol thread deliberately left open in the composition lessons is now cashed in as cloud condensation nuclei; the ITCZ migration and the seasonal wind reversal from Lesson 19 are cashed in as the monsoon branches and the northeast monsoon. Deliberately NOT done: cyclone structure, storm surge, thunderstorm life cycle, lightning, hail, tornadoes, Western Disturbances and Nor'westers are all named but handed forward to Lesson 21; the Madden-Julian Oscillation and monsoon forecasting are still untouched. The Schaefer anecdote (July 1946 freezer experiment, November 1946 Mount Greylock flight) is reusable in any lesson on cloud physics, weather modification or the history of atmospheric science. Keep the monsoon onset, withdrawal and rainfall figures as given and do not attribute specific millimetre totals to particular stations without checking the IMD record."
+    "next": "Climate Classification and the World's Biomes — Koppen climate classification; climate controls (latitude, altitude, distance from sea, winds, ocean currents, relief); tropical, dry, temperate, continental and polar climates; world biomes (rainforest, savanna, desert, Mediterranean, temperate forest, taiga, tundra); climate change and biome shifts.",
+    "notes": "Three original figures were built. 'cyclone-cross-section' is a labelled cross-section with the eye, sloping eyewall, spiral rain bands, surface inflow, tropopause outflow and a coastal storm surge; reuse it for any question on cyclone structure, the eye and eyewall, storm surge, or the inverse barometer effect. 'thunderstorm-lifecycle' is a three-panel cumulus-mature-dissipating diagram with updraught and downdraught arrows, rain, a lightning bolt and a gust front; reuse it for the thunderstorm life cycle, the downdraught, the gust front, or the difference between the mature and dissipating stages. 'storm-family' is a four-column comparison grid (tropical cyclone, extra-tropical cyclone, tornado, waterspout) across six rows; reuse it for any 'distinguish between' question, and note that the 'Fronts' row alone is usually enough to identify a storm. Callbacks paid: the latent heat released on condensation from Lesson 20 is now the fuel of the cyclone; the ITCZ and monsoon trough from Lesson 19 are cashed in as pre-existing disturbances; the cumulonimbus from the cloud-family figure is now the thunderstorm. Deliberately NOT done: the Madden-Julian Oscillation, monsoon onset and withdrawal mechanics, and monsoon forecasting are still untouched and remain available for a later lesson. The Schaefer anecdote (July 1946 freezer experiment, November 1946 Mount Greylock flight) is still unused and remains reusable for any lesson on cloud physics or weather modification. Do not attribute specific millimetre rainfall totals to particular stations without checking the IMD record; keep the monsoon onset and withdrawal figures as given in Lesson 20."
   }
 }

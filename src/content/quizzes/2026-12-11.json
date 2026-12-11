@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T13:53:09.181Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-05",
+  "windowEnd": "2026-12-11",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the recent Supreme Court interim order in the Thiruparankundram matter:\n1. The Supreme Court denied the Thiruparankundram Sikandar Dargah permission to hoist a flag at a disputed tree for the Urs festival.\n2. The dispute is linked to the Karthigai Deepam period.\n3. The Supreme Court's interim order is a final determination of the title dispute over the site.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 are correct: the Supreme Court's interim order denied permission to hoist a flag at the disputed tree, and the dispute is linked to Karthigai Deepam. Statement 3 is incorrect because an interim order does not finally determine title.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the Reserve Bank of India's recent directions on artificial intelligence in the financial sector:\n1. The RBI has asked financial firms to build AI killswitches and ensure board-level oversight of AI risks.\n2. An AI killswitch is a mechanism to immediately suspend or shut down an AI system in case of malfunction or risk.\n3. The RBI's directions apply only to public sector banks.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 2 are correct. The RBI's directions are for financial firms generally, not only public sector banks, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. A recent UNCCD report estimates that 1.04 billion hectares of land are degraded globally.\n2. Crop yield losses from land degradation affect around 1.7 billion people.\n3. The UNCCD is one of the Rio conventions and focuses on desertification, land degradation and drought.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three statements are correct. The UNCCD report gives the 1.04 billion hectare and 1.7 billion people figures, and the UNCCD is a Rio convention dealing with desertification, land degradation and drought.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Chagai district, recently in the news in connection with the Reko Diq copper-gold project, is located in which one of the following provinces of Pakistan?",
+      "options": [
+        "Khyber Pakhtunkhwa",
+        "Balochistan",
+        "Punjab",
+        "Sindh"
+      ],
+      "answer": 1,
+      "explanation": "Reko Diq lies in Chagai district, Balochistan. Chagai is also the site of Pakistan's 1998 nuclear tests.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Tamil — declared a classical language in 2004\n2. Sanskrit — declared a classical language in 2005\n3. Kannada — declared a classical language in 2008\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched. Tamil was declared a classical language in 2004, Sanskrit in 2005, and Kannada in 2008.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: Nipah virus is considered a priority pathogen for epidemic preparedness.\nStatement-II: Nipah infection has a high case fatality rate and there is no approved vaccine or specific antiviral treatment.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct. The high case fatality rate and absence of an approved vaccine or specific antiviral treatment explain why Nipah is treated as a priority pathogen for epidemic preparedness.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Gadi Eisenkot, who recently moved to form a government in Israel, is the leader of which one of the following parties?",
+      "options": [
+        "Yashar",
+        "Likud",
+        "Yesh Atid",
+        "Shas"
+      ],
+      "answer": 0,
+      "explanation": "Gadi Eisenkot, a former Chief of the Israel Defense Forces, leads the centrist Yashar party, which won 21 seats in the recent elections.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding preventive detention in India:\n1. The National Security Act, 1980 is a preventive detention law that allows detention without trial to prevent a person from acting prejudicial to national security.\n2. Article 22 of the Constitution provides safeguards against preventive detention, including review by an advisory board.\n3. The Allahabad High Court recently upheld the NSA detention of journalist Satyam Verma.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is not correct because the Allahabad High Court quashed the NSA detention of journalist Satyam Verma, holding that Left ideology is no ground for preventive detention.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "India and the United States have launched an energy security alliance focused on critical minerals. Which one of the following best explains the strategic significance of such an alliance for India?",
+      "options": [
+        "It aims to reduce India's dependence on imported crude oil by securing oilfields in the United States.",
+        "It is intended to replace India's membership of the International Energy Agency.",
+        "It commits India to phase out nuclear power in favour of renewable energy.",
+        "It seeks to secure supply chains for minerals essential to clean energy technologies, electric vehicles and defence applications."
+      ],
+      "answer": 3,
+      "explanation": "Critical minerals are essential inputs for clean energy technologies, electric vehicles and defence applications. The alliance is aimed at securing these supply chains rather than replacing the IEA or phasing out nuclear power.",
+      "topic": "Economy"
+    },
+    {
+      "id": 10,
+      "question": "Telangana's first Nipah outbreak, which claimed five lives, was reported from which one of the following districts?",
+      "options": [
+        "Nalgonda",
+        "Jagtial",
+        "Warangal",
+        "Khammam"
+      ],
+      "answer": 1,
+      "explanation": "Telangana's first Nipah outbreak was reported from Jagtial district, with five deaths and close to 700 contacts placed under surveillance.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 11,
+      "question": "The Delimitation Commission constituted in 2002 was chaired by which one of the following?",
+      "options": [
+        "Justice A.M. Ahmadi",
+        "Justice Ranganath Misra",
+        "Justice M.N. Venkatachaliah",
+        "Justice Kuldip Singh"
+      ],
+      "answer": 3,
+      "explanation": "The Delimitation Commission constituted in 2002 was chaired by Justice Kuldip Singh, and its orders came into force in 2008.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding India–UK trade relations:\n1. The India–UK Comprehensive Economic and Trade Agreement provides for a phased reduction of duties on Scotch whisky.\n2. Bulk-import and labelling conditions have held up Scotch whisky consignments at Indian ports.\n3. India and the United Kingdom have signed a free trade agreement that is already fully implemented.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the India–UK CETA is not fully implemented; bulk-import and labelling conditions have held up consignments.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "During Prime Minister Narendra Modi's four-nation tour, India elevated its relationship with which country to a strategic partnership in Prague?",
+      "options": [
+        "Belgium",
+        "Canada",
+        "United States",
+        "Czech Republic"
+      ],
+      "answer": 3,
+      "explanation": "India and the Czech Republic elevated their relationship to a strategic partnership during Prime Minister Modi's visit to Prague, with a five-year goal to triple bilateral trade.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "T37, recently in the news, is a tiger that escaped from a rescue facility at Vandalur near which one of the following cities?",
+      "options": [
+        "Chennai",
+        "Coimbatore",
+        "Madurai",
+        "Tiruchirappalli"
+      ],
+      "answer": 0,
+      "explanation": "T37 escaped from a rescue facility at Vandalur near Chennai. The tiger is a Schedule I species under the Wildlife (Protection) Act, 1972.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Taganrog, recently in the news after a Ukrainian attack, is a port city in which one of the following countries?",
+      "options": [
+        "Ukraine",
+        "Russia",
+        "Poland",
+        "Lithuania"
+      ],
+      "answer": 1,
+      "explanation": "Taganrog is a port city in Russia's Rostov region. The governor of Rostov reported that the death toll from a Ukrainian attack on Taganrog rose to 14.",
+      "topic": "Geography"
+    }
+  ]
+}
