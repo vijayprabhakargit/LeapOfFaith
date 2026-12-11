@@ -1,39 +1,39 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T13:53:09.181Z",
+  "generatedAt": "2026-12-11T14:16:14.848Z",
   "title": "Daily Prelims Quiz",
   "windowStart": "2026-12-05",
   "windowEnd": "2026-12-11",
   "questions": [
     {
       "id": 1,
-      "question": "Consider the following statements regarding the recent Supreme Court interim order in the Thiruparankundram matter:\n1. The Supreme Court denied the Thiruparankundram Sikandar Dargah permission to hoist a flag at a disputed tree for the Urs festival.\n2. The dispute is linked to the Karthigai Deepam period.\n3. The Supreme Court's interim order is a final determination of the title dispute over the site.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "question": "Consider the following statements regarding the National Security Act, 1980 and the recent Allahabad High Court ruling:\n1. The National Security Act, 1980 is a preventive detention law under which a person may be detained without trial to prevent him from acting in a manner prejudicial to national security.\n2. The Allahabad High Court quashed the detention of journalist Satyam Verma under the NSA, holding that a person's political ideology cannot by itself justify preventive detention.\n3. The High Court directed the Union Government to withdraw NSA detention powers from the Noida District Magistrate.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
       "options": [
-        "1 and 3 only",
-        "1 and 2 only",
         "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
         "1, 2 and 3"
       ],
       "answer": 1,
-      "explanation": "Statements 1 and 2 are correct: the Supreme Court's interim order denied permission to hoist a flag at the disputed tree, and the dispute is linked to Karthigai Deepam. Statement 3 is incorrect because an interim order does not finally determine title.",
+      "explanation": "The NSA is a preventive detention law, and the Allahabad High Court quashed Satyam Verma's detention, holding that Left ideology is not a ground for NSA detention. The direction to withdraw NSA detention powers was issued to the Uttar Pradesh government, not the Union Government, so statement 3 is incorrect.",
       "topic": "Polity & Governance"
     },
     {
       "id": 2,
-      "question": "Consider the following statements regarding the Reserve Bank of India's recent directions on artificial intelligence in the financial sector:\n1. The RBI has asked financial firms to build AI killswitches and ensure board-level oversight of AI risks.\n2. An AI killswitch is a mechanism to immediately suspend or shut down an AI system in case of malfunction or risk.\n3. The RBI's directions apply only to public sector banks.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "question": "Consider the following statements regarding recent telecom regulatory developments:\n1. The Department of Telecommunications dropped the mandatory January 1 deadline for SIM-binding norms for OTT communication platforms after industry pushback.\n2. The Telecom Regulatory Authority of India is a statutory body established under the TRAI Act, 1997.\n3. Reliance Jio, Bharti Airtel and Vodafone Idea supported TRAI's proposed binding AI rules for telecom operators.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
       "options": [
+        "1 and 2 only",
         "2 and 3 only",
         "1 and 3 only",
-        "1 and 2 only",
         "1, 2 and 3"
       ],
-      "answer": 2,
-      "explanation": "Statements 1 and 2 are correct. The RBI's directions are for financial firms generally, not only public sector banks, so statement 3 is incorrect.",
+      "answer": 0,
+      "explanation": "DoT dropped the January 1 SIM-binding deadline for OTT platforms, and TRAI is a statutory regulator under the TRAI Act, 1997. The three major private telcos opposed TRAI's proposed binding AI rules, seeking non-binding norms, so statement 3 is incorrect.",
       "topic": "Economy"
     },
     {
       "id": 3,
-      "question": "Consider the following statements:\n1. A recent UNCCD report estimates that 1.04 billion hectares of land are degraded globally.\n2. Crop yield losses from land degradation affect around 1.7 billion people.\n3. The UNCCD is one of the Rio conventions and focuses on desertification, land degradation and drought.\nHow many of the above statements are correct?",
+      "question": "Consider the following statements:\n1. The UNCCD report warns that land degradation threatens food and water security for about 1.7 billion people.\n2. The UNCCD is a legally binding international agreement linked to the 1992 Rio Earth Summit process.\n3. The UNCCD Secretariat is headquartered in Bonn, Germany.\nHow many of the above statements are correct?",
       "options": [
         "Only one",
         "Only two",
@@ -41,38 +41,38 @@
         "None"
       ],
       "answer": 2,
-      "explanation": "All three statements are correct. The UNCCD report gives the 1.04 billion hectare and 1.7 billion people figures, and the UNCCD is a Rio convention dealing with desertification, land degradation and drought.",
+      "explanation": "The UNCCD report flagged land degradation as a threat to food and water security for about 1.7 billion people. The UNCCD is one of the Rio conventions and its Secretariat is based in Bonn, so all three statements are correct.",
       "topic": "Environment & Ecology"
     },
     {
       "id": 4,
-      "question": "Chagai district, recently in the news in connection with the Reko Diq copper-gold project, is located in which one of the following provinces of Pakistan?",
+      "question": "Reko Diq, recently in the news after an attack by armed militants, is a copper-gold project located in which one of the following districts of Pakistan?",
       "options": [
-        "Khyber Pakhtunkhwa",
-        "Balochistan",
-        "Punjab",
-        "Sindh"
+        "Gwadar",
+        "Kech",
+        "Khuzdar",
+        "Chagai"
       ],
-      "answer": 1,
-      "explanation": "Reko Diq lies in Chagai district, Balochistan. Chagai is also the site of Pakistan's 1998 nuclear tests.",
+      "answer": 3,
+      "explanation": "Reko Diq lies in Chagai district of Balochistan, near the Afghanistan border; Chagai is also the site of Pakistan's 1998 nuclear tests. The other options are other districts in Balochistan.",
       "topic": "Geography"
     },
     {
       "id": 5,
-      "question": "Consider the following pairs:\n1. Tamil — declared a classical language in 2004\n2. Sanskrit — declared a classical language in 2005\n3. Kannada — declared a classical language in 2008\nHow many of the above pairs are correctly matched?",
+      "question": "Consider the following pairs of Indian cultural elements and their years of inscription on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity:\n1. Yoga — 2016\n2. Kumbh Mela — 2015\n3. Durga Puja in Kolkata — 2021\nHow many of the above pairs are correctly matched?",
       "options": [
-        "Only one",
         "Only two",
+        "Only one",
         "All three",
         "None"
       ],
-      "answer": 2,
-      "explanation": "All three pairs are correctly matched. Tamil was declared a classical language in 2004, Sanskrit in 2005, and Kannada in 2008.",
+      "answer": 0,
+      "explanation": "Yoga was inscribed in 2016 and Durga Puja in Kolkata in 2021. Kumbh Mela was inscribed in 2017, not 2015, so only two pairs are correctly matched.",
       "topic": "History & Culture"
     },
     {
       "id": 6,
-      "question": "Statement-I: Nipah virus is considered a priority pathogen for epidemic preparedness.\nStatement-II: Nipah infection has a high case fatality rate and there is no approved vaccine or specific antiviral treatment.\nWhich one of the following is correct in respect of the above statements?",
+      "question": "Statement-I: The Nipah outbreak in Telangana prompted the Centre to deploy a multidisciplinary team and a mobile testing unit.\nStatement-II: Nipah virus infection has a high case fatality rate and there is no approved vaccine or specific antiviral for it.\nWhich one of the following is correct in respect of the above statements?",
       "options": [
         "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
         "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
@@ -80,125 +80,125 @@
         "Statement-I is incorrect but Statement-II is correct"
       ],
       "answer": 0,
-      "explanation": "Both statements are correct. The high case fatality rate and absence of an approved vaccine or specific antiviral treatment explain why Nipah is treated as a priority pathogen for epidemic preparedness.",
+      "explanation": "The Centre deployed a multidisciplinary team and mobile testing unit during the Telangana Nipah outbreak. The absence of an approved vaccine or specific antiviral and the high case fatality rate explain why such an urgent public health response was mounted.",
       "topic": "Science & Technology"
     },
     {
       "id": 7,
-      "question": "Gadi Eisenkot, who recently moved to form a government in Israel, is the leader of which one of the following parties?",
+      "question": "Gadi Eisenkot, recently in the news for moving to form a government in Israel, is a former Chief of Staff of which one of the following?",
       "options": [
-        "Yashar",
-        "Likud",
-        "Yesh Atid",
-        "Shas"
+        "Mossad",
+        "Israel Defense Forces",
+        "Shin Bet",
+        "Israeli Air Force"
       ],
-      "answer": 0,
-      "explanation": "Gadi Eisenkot, a former Chief of the Israel Defense Forces, leads the centrist Yashar party, which won 21 seats in the recent elections.",
+      "answer": 1,
+      "explanation": "Gadi Eisenkot is a former Chief of the Israel Defense Forces and leads the centrist Yashar party. Mossad is Israel's foreign intelligence agency and Shin Bet its domestic security agency.",
       "topic": "International Relations"
     },
     {
       "id": 8,
-      "question": "Consider the following statements regarding preventive detention in India:\n1. The National Security Act, 1980 is a preventive detention law that allows detention without trial to prevent a person from acting prejudicial to national security.\n2. Article 22 of the Constitution provides safeguards against preventive detention, including review by an advisory board.\n3. The Allahabad High Court recently upheld the NSA detention of journalist Satyam Verma.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "question": "Consider the following statements regarding the anti-defection law in India:\n1. The Tenth Schedule was inserted into the Constitution by the 52nd Amendment Act, 1985.\n2. The Speaker or Chairman of the House is the deciding authority for disqualification under the Tenth Schedule.\n3. A legislator who votes contrary to his party's direction in an election held within the legislature is protected from disqualification if the voting is done secretly.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
       "options": [
         "1 and 2 only",
         "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "3 only",
+        "1 and 3 only"
       ],
-      "answer": 1,
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is not correct because the Allahabad High Court quashed the NSA detention of journalist Satyam Verma, holding that Left ideology is no ground for preventive detention.",
+      "answer": 2,
+      "explanation": "The Tenth Schedule was inserted by the 52nd Amendment, 1985, and the Speaker or Chairman decides disqualification. Secret voting contrary to the party's direction does not protect a legislator from disqualification; cross-voting can attract the anti-defection law, so only statement 3 is NOT correct.",
       "topic": "Polity & Governance"
     },
     {
       "id": 9,
-      "question": "India and the United States have launched an energy security alliance focused on critical minerals. Which one of the following best explains the strategic significance of such an alliance for India?",
+      "question": "In the context of the recent US Federal Reserve rate hike and pressure on the Indian rupee, a foreign institutional investor sells Indian equities and moves the funds abroad. This transaction is best classified as which one of the following?",
       "options": [
-        "It aims to reduce India's dependence on imported crude oil by securing oilfields in the United States.",
-        "It is intended to replace India's membership of the International Energy Agency.",
-        "It commits India to phase out nuclear power in favour of renewable energy.",
-        "It seeks to secure supply chains for minerals essential to clean energy technologies, electric vehicles and defence applications."
+        "Foreign direct investment",
+        "External commercial borrowing",
+        "Foreign portfolio investment",
+        "Official development assistance"
       ],
-      "answer": 3,
-      "explanation": "Critical minerals are essential inputs for clean energy technologies, electric vehicles and defence applications. The alliance is aimed at securing these supply chains rather than replacing the IEA or phasing out nuclear power.",
+      "answer": 2,
+      "explanation": "Foreign portfolio investment refers to investment in financial assets such as equities and bonds, and it is volatile; outflows can weaken the rupee. FDI involves a lasting interest in management, while ECB is borrowing and ODA is concessional development assistance.",
       "topic": "Economy"
     },
     {
       "id": 10,
-      "question": "Telangana's first Nipah outbreak, which claimed five lives, was reported from which one of the following districts?",
+      "question": "Which one of the following best describes 'land degradation neutrality', a concept in the news in the context of the UNCCD?",
       "options": [
-        "Nalgonda",
-        "Jagtial",
-        "Warangal",
-        "Khammam"
+        "A state in which the amount and quality of land resources necessary to support ecosystem functions and food security remains stable or increases",
+        "A legal ban on all conversion of agricultural land for non-agricultural purposes",
+        "A commitment to restore all degraded land to its original pre-industrial state within a fixed period",
+        "A mechanism for trading carbon credits generated from afforestation projects"
       ],
-      "answer": 1,
-      "explanation": "Telangana's first Nipah outbreak was reported from Jagtial district, with five deaths and close to 700 contacts placed under surveillance.",
-      "topic": "Science & Technology"
+      "answer": 0,
+      "explanation": "Land degradation neutrality means maintaining or improving the amount and quality of land resources needed for ecosystem functions and food security. It is a target under SDG 15 and the UNCCD framework, not a blanket ban on land conversion or a carbon-credit trading mechanism.",
+      "topic": "Environment & Ecology"
     },
     {
       "id": 11,
-      "question": "The Delimitation Commission constituted in 2002 was chaired by which one of the following?",
+      "question": "Which one of the following States was among the earliest to ratify the Constitution (132nd Amendment) Bill, 2026, which links women's reservation to delimitation?",
       "options": [
-        "Justice A.M. Ahmadi",
-        "Justice Ranganath Misra",
-        "Justice M.N. Venkatachaliah",
-        "Justice Kuldip Singh"
+        "Kerala",
+        "Tamil Nadu",
+        "West Bengal",
+        "Bihar"
       ],
       "answer": 3,
-      "explanation": "The Delimitation Commission constituted in 2002 was chaired by Justice Kuldip Singh, and its orders came into force in 2008.",
+      "explanation": "Bihar, Assam, Manipur and Andhra Pradesh were among the earliest States to pass resolutions ratifying the Constitution (132nd Amendment) Bill, 2026. The Bill required ratification by at least half the States before presidential assent.",
       "topic": "Polity & Governance"
     },
     {
       "id": 12,
-      "question": "Consider the following statements regarding India–UK trade relations:\n1. The India–UK Comprehensive Economic and Trade Agreement provides for a phased reduction of duties on Scotch whisky.\n2. Bulk-import and labelling conditions have held up Scotch whisky consignments at Indian ports.\n3. India and the United Kingdom have signed a free trade agreement that is already fully implemented.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "question": "The term 'bear market', recently in the news in the context of global equity selloffs, conventionally refers to which one of the following?",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "A decline of 10 per cent or more in a stock index from its recent peak",
+        "A decline of 20 per cent or more in a stock index from its recent peak",
+        "A sustained rise in bond yields above 10 per cent",
+        "A fall in the value of a currency by more than 20 per cent against the US dollar"
       ],
-      "answer": 0,
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the India–UK CETA is not fully implemented; bulk-import and labelling conditions have held up consignments.",
+      "answer": 1,
+      "explanation": "A bear market conventionally refers to a decline of 20 per cent or more from a recent peak. The brief notes this in the context of Wall Street's sharp fall after US Fed rate-hike signals and AI-linked stock selloffs.",
       "topic": "Economy"
     },
     {
       "id": 13,
-      "question": "During Prime Minister Narendra Modi's four-nation tour, India elevated its relationship with which country to a strategic partnership in Prague?",
+      "question": "The G20 leaders' summit mentioned in the news in December 2026 is being held in which one of the following cities?",
       "options": [
-        "Belgium",
-        "Canada",
-        "United States",
-        "Czech Republic"
+        "Miami",
+        "Riyadh",
+        "Johannesburg",
+        "Rio de Janeiro"
       ],
-      "answer": 3,
-      "explanation": "India and the Czech Republic elevated their relationship to a strategic partnership during Prime Minister Modi's visit to Prague, with a five-year goal to triple bilateral trade.",
+      "answer": 0,
+      "explanation": "The Kremlin said Foreign Minister Sergey Lavrov, not President Vladimir Putin, would lead Russia's delegation to the G20 leaders' summit in Miami on December 14–15. The other cities are not the venue mentioned in the brief.",
       "topic": "International Relations"
     },
     {
       "id": 14,
-      "question": "T37, recently in the news, is a tiger that escaped from a rescue facility at Vandalur near which one of the following cities?",
+      "question": "Project Tiger, mentioned in the context of the escape of a tiger from a rescue facility at Vandalur, was launched in which one of the following years?",
       "options": [
-        "Chennai",
-        "Coimbatore",
-        "Madurai",
-        "Tiruchirappalli"
+        "1972",
+        "1974",
+        "1973",
+        "1976"
       ],
-      "answer": 0,
-      "explanation": "T37 escaped from a rescue facility at Vandalur near Chennai. The tiger is a Schedule I species under the Wildlife (Protection) Act, 1972.",
+      "answer": 2,
+      "explanation": "Project Tiger was launched in 1973 to promote tiger conservation in India. The Wildlife (Protection) Act was enacted in 1972, but Project Tiger began the following year.",
       "topic": "Environment & Ecology"
     },
     {
       "id": 15,
-      "question": "Taganrog, recently in the news after a Ukrainian attack, is a port city in which one of the following countries?",
+      "question": "Which one of the following is responsible for information technology and artificial intelligence policy in India?",
       "options": [
-        "Ukraine",
-        "Russia",
-        "Poland",
-        "Lithuania"
+        "Ministry of Communications",
+        "Department of Telecommunications",
+        "NITI Aayog",
+        "Ministry of Electronics and Information Technology"
       ],
-      "answer": 1,
-      "explanation": "Taganrog is a port city in Russia's Rostov region. The governor of Rostov reported that the death toll from a Ukrainian attack on Taganrog rose to 14.",
-      "topic": "Geography"
+      "answer": 3,
+      "explanation": "MeitY handles IT and AI policy, while DoT under the Ministry of Communications deals with telecom and TRAI is the telecom regulator. The brief notes this division in the context of the SIM-binding and TRAI AI-rules debate.",
+      "topic": "Science & Technology"
     }
   ]
 }
