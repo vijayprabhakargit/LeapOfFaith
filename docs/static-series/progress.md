@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 21 / 347 lessons complete.
-**Next up:** Climate Classification and the World's Biomes (`geo-atmosphere-5`) — Geography, lesson 5 of 5.
+**Progress:** 22 / 347 lessons complete.
+**Next up:** Ocean Relief, Temperature and Salinity (`geo-oceans-1`) — Geography, lesson 1 of 2.
 
 ## Subjects
 
-- **Geography** — 21/60 lessons (15 units)
+- **Geography** — 22/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -59,7 +59,7 @@ _Geography — Geomorphic processes and landforms_
 - [x] The Sea at Work: Coastal Landforms (`geo-landforms-4`) — 2026-12-06
 - [x] Water Underground: Karst Topography (`geo-landforms-5`) — 2026-12-07
 
-### The Ocean of Air: Weather, Climate and Storms — 4/5 · in progress
+### The Ocean of Air: Weather, Climate and Storms — 5/5 · ✓ complete
 
 _Geography — Atmosphere, weather, climate and geophysical phenomena_
 
@@ -67,13 +67,13 @@ _Geography — Atmosphere, weather, climate and geophysical phenomena_
 - [x] Pressure, Winds and the Great Circulation (`geo-atmosphere-2`) — 2026-12-09
 - [x] Moisture, Clouds and Rain (`geo-atmosphere-3`) — 2026-12-10
 - [x] Storms: Cyclones, Thunderstorms and Tornadoes (`geo-atmosphere-4`) — 2026-12-11
-- [ ] Climate Classification and the World's Biomes (`geo-atmosphere-5`) — **next**
+- [x] Climate Classification and the World's Biomes (`geo-atmosphere-5`) — 2026-12-12
 
 ### The Blue Machine: Oceans and Their Movements — 0/2 · not started
 
 _Geography — Oceanography and ocean-atmosphere interaction_
 
-- [ ] Ocean Relief, Temperature and Salinity (`geo-oceans-1`)
+- [ ] Ocean Relief, Temperature and Salinity (`geo-oceans-1`) — **next**
 - [ ] Currents, Tides and Upwelling (`geo-oceans-2`)
 
 ### India: The Land We Inherited — 0/5 · not started

@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T02:40:27.457Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-06",
+  "windowEnd": "2026-12-12",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding recent legislative developments in Karnataka:\n1. The Karnataka Assembly has passed a Bill to repeal the state's anti-conversion law enacted by the previous BJP-led government.\n2. The repealed law had provided for imprisonment of three to five years for 'forced conversion'.\n3. The new cattle protection Bill passed by the Assembly makes vigilantism an offence.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The Karnataka Assembly passed a Bill to repeal the state's anti-conversion law, which had prescribed three to five years' imprisonment for 'forced conversion'; the new cattle protection Bill retains the slaughter ban, hikes penalties, and makes vigilantism an offence.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Which one of the following correctly describes the dual mandate of the United States Federal Reserve?",
+      "options": [
+        "Price stability and exchange rate stability",
+        "Price stability and maximum employment",
+        "Maximum employment and a balanced budget",
+        "Financial stability and zero inflation"
+      ],
+      "answer": 1,
+      "explanation": "The US Federal Reserve operates under a dual mandate of price stability and maximum employment. The Federal Open Market Committee sets the federal funds rate to pursue these goals, as seen in the recent rate hike to 4.00–4.25 per cent.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding the Nipah outbreak in Telangana:\n1. Telangana reported its first Nipah outbreak in Jagtial district.\n2. Fruit bats of the genus Pteropus are the natural reservoir of the Nipah virus.\n3. An approved vaccine is available for Nipah virus infection.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 are correct. Telangana's first Nipah outbreak was reported in Jagtial district, and fruit bats of the genus Pteropus are the natural reservoir. Statement 3 is incorrect because there is no approved vaccine or specific antiviral for Nipah.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Strait of Hormuz, recently in the news, connects the Persian Gulf to which one of the following?",
+      "options": [
+        "Gulf of Aden",
+        "Red Sea",
+        "Gulf of Oman",
+        "Caspian Sea"
+      ],
+      "answer": 2,
+      "explanation": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman. It is a critical chokepoint for global and Indian energy imports, and recent attacks on tankers in the area have highlighted its strategic importance.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Koodiyattam — Kerala\n2. Mudiyettu — Kerala\n3. Theyyam — Kerala\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched. Koodiyattam is a Sanskrit theatre tradition of Kerala, Mudiyettu is a ritual theatre of Kerala, and Theyyam is a ritual dance form of Kerala.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: A security researcher claimed that flaws in immigration systems of six countries exposed millions of passports and visas.\nStatement-II: Centralised digital databases, if not adequately secured, can lead to large-scale personal data breaches.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct. The passport data breach claim is from the news brief, and it is explained by the general vulnerability of centralised digital databases to large-scale personal data breaches when security is inadequate.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The head of which one of the following countries' foreign intelligence agency is traditionally referred to as 'C'?",
+      "options": [
+        "United Kingdom",
+        "United States",
+        "Israel",
+        "Russia"
+      ],
+      "answer": 0,
+      "explanation": "MI6, or the UK's Secret Intelligence Service, is headed by a chief traditionally referred to as 'C'. The brief mentions the MI6 chief's warning that AI is amplifying Russian disinformation.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding recent legislative developments in Karnataka:\n1. The Karnataka Assembly has passed a Bill to repeal the state's anti-conversion law.\n2. The repealed law had provided for three to five years' imprisonment for 'forced conversion'.\n3. The new cattle protection Bill passed by the Assembly removes the slaughter ban.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is NOT correct because the new cattle protection Bill retains the slaughter ban, hikes penalties, and makes vigilantism an offence.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "The 1996 India–Bangladesh Ganga Waters Treaty lapsed in December 2026 without renewal. Which one of the following best describes the immediate consequence?",
+      "options": [
+        "Water flow to Bangladesh stops entirely",
+        "India is no longer bound by the treaty's dry-season sharing commitments, though water continues to flow",
+        "The 1977 agreement automatically revives",
+        "The treaty is automatically extended by five years"
+      ],
+      "answer": 1,
+      "explanation": "The treaty lapsed after its 30-year term. Water will not stop flowing to Bangladesh, but India is no longer bound by the treaty's dry-season sharing commitments at Farakka.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following best describes a 'hostile witness'?",
+      "options": [
+        "A witness who resiles from an earlier statement during trial",
+        "A witness who gives evidence favourable to the accused",
+        "A witness declared hostile by the police during investigation",
+        "A witness who refuses to appear in court"
+      ],
+      "answer": 0,
+      "explanation": "A hostile witness is one who resiles from an earlier statement during trial. The Supreme Court recently expressed concern over 92 prosecution witnesses turning hostile in the Sohrabuddin Shaikh encounter case.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Supreme Court's handling of the challenge to the Election Commissioner Appointments Act, 2023:\n1. The Supreme Court has constituted a five-judge Constitution Bench to decide the validity of the Act.\n2. The Supreme Court has rejected a plea to recall a split verdict in the case.\n3. The five-judge Constitution Bench will hear the challenge in January.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The Supreme Court constituted a five-judge Constitution Bench to decide the validity of the Election Commissioner Appointments Act, rejected a recall plea against a split verdict, and the Bench will hear the challenge in January.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding India's recent trade negotiations:\n1. India is pressing major partners to pair tariff concessions and market access with reciprocal investment commitments.\n2. India–UK CETA provides for a phased reduction of duties on Scotch whisky.\n3. Bulk-import and labelling conditions have held up Scotch whisky consignments at Indian ports.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. India is seeking reciprocal investment commitments in exchange for market access, the India–UK CETA provides for phased duty reduction on Scotch whisky, and bulk-import and labelling conditions have held up consignments at Indian ports.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Consider the following statements:\n1. India experienced a weak monsoon with rainfall about 13% below normal.\n2. El Niño conditions generally weaken the Indian monsoon.\n3. Karnataka hydropower generation fell while thermal output rose.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three statements are correct. The brief notes a weak monsoon with rainfall about 13% below normal, El Niño generally weakens the Indian monsoon, and Karnataka saw hydropower generation fall while thermal output rose.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 14,
+      "question": "The Federal Open Market Committee of the US Federal Reserve, which recently raised the federal funds target range, has how many members?",
+      "options": [
+        "7",
+        "12",
+        "9",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "The Federal Open Market Committee has 12 members. The recent rate hike to 4.00–4.25 per cent was taken by a unanimous vote of the 12-member committee.",
+      "topic": "Economy"
+    },
+    {
+      "id": 15,
+      "question": "Prime Minister Narendra Modi's visit to Canada in December 2026 was his first official trip there in more than how many years?",
+      "options": [
+        "5",
+        "10",
+        "7",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "PM Modi arrived in Toronto on December 11, 2026, for his first official visit to Canada in more than a decade. India and Canada signed agreements with critical minerals and energy in focus.",
+      "topic": "International Relations"
+    }
+  ]
+}
