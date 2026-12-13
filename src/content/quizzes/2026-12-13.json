@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T01:42:20.347Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-07",
+  "windowEnd": "2026-12-13",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding delimitation in India:\n1. Article 82 provides for the readjustment of Lok Sabha constituencies after each census.\n2. Article 170 deals with the composition of State Legislative Assemblies.\n3. The Delimitation Commission constituted in 2002 was chaired by Justice Kuldip Singh.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. Article 82 mandates readjustment of Lok Sabha constituencies after each census, Article 170 governs State Legislative Assembly composition, and the 2002 Delimitation Commission was chaired by Justice Kuldip Singh. The brief notes that the 84th Amendment froze seat numbers until 2026, making delimitation a live issue.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the India–Canada Comprehensive Economic Partnership Agreement (CEPA):\n1. India and Canada concluded CEPA negotiations during Prime Minister Modi's Ottawa visit in December 2026.\n2. CEPA is broader than a conventional free trade agreement as it also covers services, investment and regulatory cooperation.\n3. India agreed to import Canadian lentils and yellow peas duty-free up to a fixed volume under a tariff-rate-quota style concession.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. The brief states that CEPA negotiations were concluded in Ottawa and that India made a duty-free, volume-limited concession on Canadian lentils and yellow peas. CEPA covers services, investment and regulatory cooperation beyond tariff concessions.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding fog formation, in the context of the dense fog forecast over Delhi:\n1. Dense fog is more likely when the dew point is close to the air temperature and winds are light.\n2. Radiation fog typically forms on clear, calm nights due to radiative cooling of the ground.\n3. The India Meteorological Department is a statutory body established by an Act of Parliament.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 are correct; radiation fog forms under clear, calm conditions when the ground cools and air reaches saturation. IMD is a government scientific agency under the Ministry of Earth Sciences, not a statutory body created by an Act of Parliament.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Bab-el-Mandeb Strait, recently in the news in the context of attacks on shipping, connects the Red Sea to which one of the following?",
+      "options": [
+        "Gulf of Aden",
+        "Gulf of Oman",
+        "Persian Gulf",
+        "Mediterranean Sea"
+      ],
+      "answer": 0,
+      "explanation": "The Bab-el-Mandeb Strait links the Red Sea to the Gulf of Aden and lies on the India–Europe trade route. The brief on the Yemen strike notes its strategic importance for India–Europe trade.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Bharatanatyam — Tamil Nadu\n2. Kathakali — Kerala\n3. Odissi — Odisha\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched. Bharatanatyam is the classical dance form of Tamil Nadu, Kathakali of Kerala, and Odissi of Odisha.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: India is set to require new WhatsApp accounts to be linked to a SIM card from January 1.\nStatement-II: SIM-binding can help link messaging accounts to verified mobile subscribers and thereby curb digital fraud.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct and Statement-II explains Statement-I. The brief reports the SIM-binding mandate for new WhatsApp accounts as a measure to curb digital fraud and misuse of messaging platforms.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The International Court of Justice, which delivered the ruling in the Rohingya genocide case, is seated at which one of the following?",
+      "options": [
+        "Geneva",
+        "The Hague",
+        "New York",
+        "Vienna"
+      ],
+      "answer": 1,
+      "explanation": "The ICJ is the principal judicial organ of the UN and is seated at The Hague. The brief on the Rohingya genocide ruling notes its seat and consent-based jurisdiction.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Reserve Bank of India's draft directions on wilful defaulters:\n1. The RBI has issued final directions to streamline the identification of wilful defaulters.\n2. The draft directions reportedly include a ₹50-lakh threshold for home-loan EMI defaults.\n3. The draft directions aim to preserve the principles of natural justice.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Only statement 1 is NOT correct; the RBI has issued draft, not final, directions. The brief notes that the draft includes a ₹50-lakh threshold for home-loan EMI defaults and seeks to preserve natural justice.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "Under the India–Canada CEPA concluded in 2026, India agreed to allow duty-free import of Canadian lentils and yellow peas up to a fixed volume. This arrangement is best described as which one of the following?",
+      "options": [
+        "Most-favoured-nation tariff",
+        "Anti-dumping duty",
+        "Tariff-rate quota",
+        "Countervailing duty"
+      ],
+      "answer": 2,
+      "explanation": "A tariff-rate quota allows a fixed quantity to enter at a lower or zero duty, with higher duties beyond that volume. The brief describes the lentils and yellow peas concession as a tariff-rate-quota style arrangement.",
+      "topic": "Economy"
+    },
+    {
+      "id": 10,
+      "question": "In a parliamentary system, a government formed after an election must usually prove its majority in the legislature through which one of the following?",
+      "options": [
+        "No-confidence motion",
+        "Adjournment motion",
+        "Confidence vote",
+        "Cut motion"
+      ],
+      "answer": 2,
+      "explanation": "A confidence vote is the formal test of whether the government commands a majority in the House. The brief on Israel notes that Eisenkot's proposed coalition faced a Knesset confidence vote within seven days.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 11,
+      "question": "Mamata Banerjee recently moved the Supreme Court seeking to join a pending challenge to the law governing the appointment of the Chief Election Commissioner and other Election Commissioners. Such a plea is best described as which one of the following?",
+      "options": [
+        "A plea for review of a judgment",
+        "A plea by a third party seeking to join pending proceedings",
+        "A plea for transfer of a case",
+        "A plea for anticipatory bail"
+      ],
+      "answer": 1,
+      "explanation": "An intervention application is filed by a third party seeking to join pending proceedings to place its views before the court. The brief reports Mamata Banerjee's move as an intervention application in the CEC appointment law challenge.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "The federal funds rate, which the US Federal Reserve recently raised to 4.00–4.25 per cent, is best described as which one of the following?",
+      "options": [
+        "The rate at which the US Treasury borrows from the Fed",
+        "The rate at which commercial banks lend to their prime customers",
+        "The rate at which depository institutions lend balances to each other overnight",
+        "The rate at which the Fed lends to foreign central banks"
+      ],
+      "answer": 2,
+      "explanation": "The federal funds rate is the overnight interbank lending rate for depository institutions in the US. The brief notes that the FOMC raised the target range to 4.00–4.25 per cent.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The third round of free trade agreement talks recently concluded between India and which one of the following countries?",
+      "options": [
+        "Canada",
+        "United Kingdom",
+        "European Union",
+        "Israel"
+      ],
+      "answer": 3,
+      "explanation": "The brief states that India and Israel wrapped up the third round of FTA talks, with tariffs, services and IPR still unresolved. India–Canada talks concerned CEPA, while India–UK and India–EU negotiations are separate.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Which one of the following best describes a 'carbon sink'?",
+      "options": [
+        "A reservoir that releases more carbon than it absorbs",
+        "A technology that captures carbon at the point of emission",
+        "A market mechanism for trading carbon credits",
+        "A reservoir that absorbs more carbon than it releases"
+      ],
+      "answer": 3,
+      "explanation": "A carbon sink is a natural or artificial reservoir that absorbs and stores more carbon than it releases, such as forests, soils and oceans. The climate roundup brief refers to carbon sinks in the context of climate action.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "The 106th Constitutional Amendment Act, 2023 provides for 33 per cent reservation for women in which one of the following?",
+      "options": [
+        "Lok Sabha and State Legislative Assemblies",
+        "Lok Sabha and Rajya Sabha",
+        "State Legislative Assemblies and Legislative Councils",
+        "All elected bodies"
+      ],
+      "answer": 0,
+      "explanation": "The 106th Amendment provides 33 per cent reservation for women in the Lok Sabha and State Legislative Assemblies, including NCT Delhi, but not in the Rajya Sabha or State Legislative Councils. The brief notes the delimitation-linked women's reservation law taking effect after presidential assent.",
+      "topic": "Polity & Governance"
+    }
+  ]
+}
