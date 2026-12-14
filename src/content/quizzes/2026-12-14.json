@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T01:43:43.152Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2026-12-14",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding recent constitutional developments in India:\n1. The Constitution (132nd Amendment) Bill, 2026 links women's reservation in legislatures to the exercise of delimitation.\n2. Under Article 111, the President may assent to a Bill, withhold assent, or return it for reconsideration.\n3. Delimitation Commission orders have the force of law and cannot be questioned in any court.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "The 132nd Amendment Bill links women's reservation to delimitation; Article 111 sets out the President's options on Bills; and Delimitation Commission orders have the force of law and are not ordinarily justiciable. Hence all three are correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding corporate and aviation sector regulation in India:\n1. The SEBI (LODR) Regulations, 2015 require listed companies to file quarterly results within 45 days of the quarter-end.\n2. Under Section 139(8) of the Companies Act, 2013, a casual vacancy in the office of auditor caused by resignation must be filled by the Board within 60 days and approved by shareholders within three months.\n3. FDI in scheduled air transport is permitted up to 49% under the automatic route, with higher stakes requiring government approval.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "SEBI LODR requires quarterly results within 45 days, and FDI in scheduled air transport is allowed up to 49% under the automatic route. Statement 2 is wrong because the Board must fill a casual vacancy caused by auditor resignation within 30 days, not 60 days.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. The Ganga is a perennial river fed by both monsoon rainfall and snowmelt from the Himalayas.\n2. The Farakka Barrage is located in Murshidabad district of West Bengal.\n3. The India–Bangladesh Joint Rivers Commission was set up in 1972.\nHow many of the above statements are correct?",
+      "options": [
+        "All three",
+        "Only two",
+        "Only one",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "All three are correct: the Ganga is perennial, Farakka Barrage is in Murshidabad district, and the Joint Rivers Commission was established in 1972 as the standing bilateral mechanism on shared rivers.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Milwaukee, recently in the news after an attack on an Islamic centre, is located on the western shore of which one of the following Great Lakes?",
+      "options": [
+        "Lake Erie",
+        "Lake Huron",
+        "Lake Michigan",
+        "Lake Superior"
+      ],
+      "answer": 2,
+      "explanation": "Milwaukee is a city in Wisconsin, United States, located on the western shore of Lake Michigan.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Garba — Gujarat\n2. Lavani — Kerala\n3. Yakshagana — Karnataka\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Garba is associated with Gujarat and Yakshagana with Karnataka, so two pairs are correct. Lavani is a folk dance of Maharashtra, not Kerala.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The Advanced Medium Combat Aircraft (AMCA) is India's fifth-generation stealth multirole fighter programme for the Indian Air Force.\nStatement-II: Stealth combat aircraft are designed to reduce their radar cross-section through features such as internal weapons bays and radar-absorbent materials.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "AMCA is indeed India's fifth-generation stealth fighter programme, and stealth aircraft reduce radar detectability through internal weapon bays and radar-absorbent materials. Statement-II explains why AMCA is described as a stealth platform.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "China's Medog mega-dam project, recently in the news over Brahmaputra water-security concerns, is located on which one of the following rivers?",
+      "options": [
+        "Mekong",
+        "Salween",
+        "Yarlung Tsangpo",
+        "Indus"
+      ],
+      "answer": 2,
+      "explanation": "The Medog mega-dam is on the Yarlung Tsangpo in Tibet, which enters India as the Siang/Dihang in Arunachal Pradesh and becomes the Brahmaputra in Assam.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Central Bureau of Investigation (CBI):\n1. The Supreme Court has expressed concern over 92 prosecution witnesses turning hostile in the Sohrabuddin Shaikh encounter case.\n2. The CBI functions under the administrative control of the Ministry of Home Affairs.\n3. The CBI is a constitutional body established under Article 315 of the Constitution.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "3 only"
+      ],
+      "answer": 1,
+      "explanation": "The Supreme Court did flag 92 hostile witnesses in the Sohrabuddin case, so statement 1 is correct. The CBI is a statutory body under the Delhi Special Police Establishment Act, 1946, and functions under the Ministry of Personnel, Public Grievances and Pensions, not the Home Ministry; hence 2 and 3 are not correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "In the context of the recent US Senate funding bill that averted a government shutdown, a US government shutdown occurs when which one of the following happens?",
+      "options": [
+        "The President vetoes the annual budget after Congress has passed it",
+        "Congress fails to enact appropriations or a continuing resolution before the funding deadline",
+        "The Supreme Court strikes down the federal budget as unconstitutional",
+        "The Federal Reserve refuses to raise the debt ceiling"
+      ],
+      "answer": 1,
+      "explanation": "A US government shutdown arises when Congress does not pass appropriations or a continuing resolution before the funding deadline, leaving federal agencies without spending authority. The recent stopgap bill extended funding through March 19, 2027.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "The G20 was elevated from a finance ministers' and central bank governors' forum to a leaders' level summit in which one of the following years?",
+      "options": [
+        "2008",
+        "1999",
+        "2005",
+        "2014"
+      ],
+      "answer": 0,
+      "explanation": "The G20 was created in 1999 as a finance ministers' and central bank governors' forum and was elevated to the leaders' level in 2008 in response to the global financial crisis.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 11,
+      "question": "Germany, in the news after the AfD took charge of a state government, is a federal republic consisting of how many Länder?",
+      "options": [
+        "12",
+        "16",
+        "14",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "Germany is a federal republic of 16 Länder; state governments are headed by a Minister-President (premier). The AfD recently took power in Saxony-Anhalt.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "The India–Canada Comprehensive Economic Partnership Agreement (CEPA) concluded in December 2026 is pegged at roughly what value of bilateral trade?",
+      "options": [
+        "$18 billion",
+        "$28 billion",
+        "$68 billion",
+        "$48 billion"
+      ],
+      "answer": 3,
+      "explanation": "The India–Canada CEPA was described as a pact pegged at roughly $48 billion in bilateral trade, with farm tariff concessions and investment pledges.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Under the recent holiday ceasefire diplomacy in the Russia–Ukraine war, the two sides agreed to the war's largest prisoner exchange involving how many prisoners of war?",
+      "options": [
+        "1,404",
+        "3,404",
+        "2,404",
+        "4,404"
+      ],
+      "answer": 1,
+      "explanation": "Russia and Ukraine reportedly agreed to swap 3,404 prisoners of war, described as the largest exchange of the war, alongside support for a short-term holiday ceasefire plan.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "In the recent Nipah outbreak in Telangana, which one of the following was suspected as a source of infection along with fruit bats?",
+      "options": [
+        "Contaminated toddy",
+        "Unpasteurised milk",
+        "Undercooked pork",
+        "Contaminated water"
+      ],
+      "answer": 0,
+      "explanation": "The Telangana Nipah outbreak, which caused five deaths, saw fruit bats and contaminated toddy suspected as sources; the Centre deployed a multidisciplinary team and mobile testing unit.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Tata Trusts and Tata Sons are assessing the impact of the RBI's proposed rules for which one of the following sectors?",
+      "options": [
+        "NBFCs",
+        "Payment banks",
+        "Cooperative banks",
+        "Foreign banks"
+      ],
+      "answer": 0,
+      "explanation": "The brief notes that RBI's proposed NBFC rules are being assessed for impact by Tata Trusts and Tata Sons. NBFCs are regulated by the Reserve Bank of India.",
+      "topic": "Economy"
+    }
+  ]
+}

@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 23 / 347 lessons complete.
-**Next up:** Currents, Tides and Upwelling (`geo-oceans-2`) — Geography, lesson 2 of 2.
+**Progress:** 24 / 347 lessons complete.
+**Next up:** India: Location, Extent and Neighbourhood (`geo-india-1`) — Geography, lesson 1 of 5.
 
 ## Subjects
 
-- **Geography** — 23/60 lessons (15 units)
+- **Geography** — 24/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -69,18 +69,18 @@ _Geography — Atmosphere, weather, climate and geophysical phenomena_
 - [x] Storms: Cyclones, Thunderstorms and Tornadoes (`geo-atmosphere-4`) — 2026-12-11
 - [x] Climate Classification and the World's Biomes (`geo-atmosphere-5`) — 2026-12-12
 
-### The Blue Machine: Oceans and Their Movements — 1/2 · in progress
+### The Blue Machine: Oceans and Their Movements — 2/2 · ✓ complete
 
 _Geography — Oceanography and ocean-atmosphere interaction_
 
 - [x] Ocean Relief, Temperature and Salinity (`geo-oceans-1`) — 2026-12-13
-- [ ] Currents, Tides and Upwelling (`geo-oceans-2`) — **next**
+- [x] Currents, Tides and Upwelling (`geo-oceans-2`) — 2026-12-14
 
 ### India: The Land We Inherited — 0/5 · not started
 
 _Geography — India: location, physiography and drainage_
 
-- [ ] India: Location, Extent and Neighbourhood (`geo-india-1`)
+- [ ] India: Location, Extent and Neighbourhood (`geo-india-1`) — **next**
 - [ ] The Himalayas: The Youngest, Highest Wall (`geo-india-2`)
 - [ ] The Plains and the Plateau: India's Two Engines (`geo-india-3`)
 - [ ] Coasts and Islands: India's Maritime Edge (`geo-india-4`)

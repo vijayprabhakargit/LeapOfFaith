@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T01:42:28.511Z",
+  "title": "Currents, Tides and Upwelling",
+  "subtitle": "The ocean's rivers, its slow breathing, and the places where the deep feeds the shallow",
+  "readMinutes": 15,
+  "hook": "On a January night in 1992, a container ship crossing the North Pacific lost part of its deck cargo in a storm. Among the boxes that went overboard were tens of thousands of plastic bath toys — yellow ducks, blue turtles, green frogs. They did not scatter at random. Over the following years they came ashore in a pattern so orderly that oceanographers began using them as free drift markers: Alaska first, then the Arctic, then, years later, the coasts of Britain and New England. Something out there was carrying them along fixed routes. That something is an ocean current.",
+  "sections": [
+    {
+      "heading": "The Ocean Has Rivers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Look at a map of the world's surface currents and the first thing that strikes you is how much it resembles a map of rivers. Broad streams flow steadily for thousands of kilometres, turn at coastlines, and close back on themselves. These are the surface currents: horizontal movements of the upper few hundred metres of the ocean, driven mainly by the prevailing winds — the trade winds, the westerlies, the monsoon winds. They are not the same as the slow, density-driven thermohaline circulation we met last time: surface currents are fast, wind-driven and shallow, while the deep circulation is slow and global."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the trick that confuses almost everyone at first. The wind blows in one direction, but the water does not simply go that way. Because the Earth rotates, anything moving on its surface is deflected — to the right in the Northern Hemisphere, to the left in the Southern. Imagine a parcel of water at the equator moving north. It carries the eastward speed it had at the equator, which is greater than the eastward speed of the ground it is now passing over. So it drifts ahead — that is, to the right. This is the Coriolis effect, and it is why the north-east trade winds produce a current that runs almost due west."
+        },
+        {
+          "type": "paragraph",
+          "text": "The deflection does not stop at the surface. Each layer of water drags the layer beneath it, and that layer is deflected a little further, and so on downward. The result, worked out by V. W. Ekman in the early twentieth century, is a spiral of velocities in which the net transport of the wind-driven layer is at right angles to the wind — 90° to the right in the Northern Hemisphere, 90° to the left in the Southern. Remember this. It is the single most useful idea in this lesson, and it will explain upwelling in a moment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because the continents stand in the way, these streams cannot run straight forever. They are forced to turn, and they close into huge, slow-turning loops called gyres. There are five great subtropical gyres — North Atlantic, South Atlantic, North Pacific, South Pacific and Indian — turning clockwise in the north and anticlockwise in the south. South of them all runs the Antarctic Circumpolar Current, the only current that goes right around the planet, squeezed through the Drake Passage between South America and Antarctica and driven by the roaring forties."
+        },
+        {
+          "type": "figure",
+          "figureId": "world-currents"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Warm, Cold, and Why the Two Edges Differ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Currents are divided into warm and cold, and the division is about origin, not temperature. A warm current carries water from lower latitudes towards the poles; a cold current carries water from higher latitudes towards the equator. The Gulf Stream, the Kuroshio off Japan, the Brazil Current, the East Australian Current, the Agulhas off south-east Africa and the North Atlantic Drift are warm. The Labrador, Canary, Benguela, Humboldt (or Peru), California, West Australian and Oyashio currents are cold."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now notice something odd about the shape of a gyre. Its western edge — the side facing the coast of North America, or Japan, or Brazil — is a narrow, deep, fast ribbon. Its eastern edge is wide, shallow and slow. The Gulf Stream is barely a hundred kilometres wide as it squeezes past Florida, yet it can run at two metres a second and reach a kilometre deep; downstream it meanders, throws off warm rings, and eventually becomes the North Atlantic Drift that washes the shores of Europe. Oceanographers call this western intensification, and it happens because the Coriolis effect varies with latitude."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Kuroshio — literally 'black stream', named for its dark blue water — is the Pacific's equivalent, sweeping past Japan at similar speed. The Agulhas runs down the south-east coast of Africa and then does something remarkable: near 40°S it turns sharply back on itself, a retroflection, shedding rings of warm water that leak westward into the Atlantic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where a warm and a cold current meet, two things happen. Air over the warm current is cooled from below, its moisture condenses, and fog forms. And the mixing of waters brings nutrients together with sunlight, which is why these meeting zones are among the richest fishing grounds on Earth. Off Newfoundland, the Labrador Current meets the Gulf Stream at the Grand Banks — fog so thick that it helped sink the Titanic, and cod so abundant that European fleets crossed the Atlantic for them for four centuries. Off north-eastern Japan, the Oyashio meets the Kuroshio and creates the Sanriku fishery."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Upwelling: Where the Deep Feeds the Shallow",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now use the Ekman rule. Suppose the wind blows along a coastline rather than across it. The surface water it drags does not move along the coast; it moves at right angles to the wind — offshore. Water is being removed from the coast, and something must replace it. What rises to fill the gap is water from below: cold, dark, and carrying the nitrate, phosphate and silicate that have been accumulating in the deep. This is upwelling, and it is why some of the most barren-looking coasts on Earth support enormous fisheries."
+        },
+        {
+          "type": "callout",
+          "title": "The Ekman rule in one line",
+          "text": "Wind along the coast → surface water moves offshore → deep water rises to replace it. If you can say that sentence, you can answer almost any upwelling question.",
+          "tone": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "There are four great coastal upwelling systems, all on the eastern edges of ocean basins where the trade winds blow parallel to the shore: the Canary (off Morocco and Western Sahara), the Benguela (off Namibia and South Africa), the California (off the western United States) and the Humboldt or Peru (off Peru and Chile). Add equatorial upwelling, where the trade winds diverge, and the Somali upwelling in the western Arabian Sea during the south-west monsoon."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Humboldt system is the most dramatic. In a good year the waters off Peru produce more fish per unit area than anywhere else on the planet; the anchoveta, a small silvery fish, has at times supported the largest single-species fishery in the world. Then along comes El Niño, the trade winds slacken, the upwelling weakens, the anchoveta vanish, and the seabirds that depend on them starve. We will return to El Niño shortly."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's own upwelling story is written by the monsoon. During the south-west monsoon, winds blow parallel to the Arabian Sea coast and the Ekman effect drives surface water offshore; cold, nutrient-rich water rises along the coasts of Kerala, Karnataka and Oman. That is why the Arabian Sea is one of the most productive seas in the world, and why the oil sardine and Indian mackerel fisheries peak in that season. The Bay of Bengal is a different story: heavy river discharge from the Ganga, Brahmaputra and Mahanadi builds a thick, light, fresh surface layer that resists mixing, so the Bay is far less productive than the Arabian Sea despite receiving the same monsoon."
+        },
+        {
+          "type": "figure",
+          "figureId": "upwelling-section"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Tides: The Ocean's Slow Breathing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stand on the beach at Kanyakumari or Puri and you will see the sea creep up the sand and then retreat, twice a day, with a rhythm you could set a watch by. That is the tide: the periodic rise and fall of sea level caused by the gravitational attraction of the Moon and the Sun, together with the centrifugal effect of the Earth–Moon system's rotation about its common centre of mass. The Moon matters more than the Sun, even though the Sun is vastly more massive, because tidal force falls off with the cube of distance — and the Moon is far closer."
+        },
+        {
+          "type": "paragraph",
+          "text": "The result is two bulges of water: one on the side of the Earth facing the Moon, and one on the opposite side. As the Earth rotates beneath them, most coasts experience two high and two low waters in roughly 24 hours and 50 minutes — the extra 50 minutes being the time the Moon takes to catch up with the rotating Earth. Where the geometry is awkward, some places get only one high water a day; these are diurnal tides, and mixed tides are a blend of the two."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now add the Sun. When the Sun, Earth and Moon are in a straight line — at new moon and at full moon — the two tidal pulls reinforce each other and we get spring tides: the highest high water and the lowest low water of the month. When the Moon is at first or third quarter, the Sun and Moon pull at right angles, the bulges partly cancel, and we get neap tides, with the smallest range. The names have nothing to do with the season; 'spring' here means the tide springs up."
+        },
+        {
+          "type": "paragraph",
+          "text": "The difference between high and low water — the tidal range — varies enormously from place to place. In the open ocean it is only half a metre or so. But in a funnel-shaped estuary the incoming tide is squeezed and amplified. The Bay of Fundy in Canada reaches about fifteen metres. In India, the Gulf of Khambhat and the Gulf of Kachchh, with their narrowing shapes, have some of the highest ranges in the country, and the Hooghly and Meghna carry visible tidal bores — a wall of water running upstream against the river. Tides are also the most predictable thing in the ocean: harmonic analysis of past records lets us print tide tables years in advance, which is what makes them useful for navigation, for fishing, and potentially for tidal power, as in the long-discussed Kalpasar scheme in the Gulf of Khambhat."
+        },
+        {
+          "type": "figure",
+          "figureId": "tides-spring-neap"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "A Tsunami Is Not a Tide",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every few years a newspaper calls a tsunami a 'tidal wave', and every few years an examiner asks why that is wrong. A tsunami has nothing to do with tides. It is a seismic sea wave — a wave generated by the sudden displacement of the sea floor, usually by a submarine earthquake, sometimes by a landslide, a volcanic eruption or an impact. In the open ocean it is almost invisible: a wavelength of a hundred to two hundred kilometres, a period of ten to sixty minutes, an amplitude of less than a metre, and a speed of seven hundred to nine hundred kilometres an hour, as fast as a jet aircraft."
+        },
+        {
+          "type": "paragraph",
+          "text": "What makes it dangerous is what happens at the shore. As the water shallows, the wave slows, its wavelength shortens, and its energy is squeezed into a smaller depth — so its height grows. This is shoaling, and it is why a wave you could not notice from a ship in mid-ocean can run several metres up a beach and travel hundreds of metres inland. On 26 December 2004, an earthquake off Sumatra sent such a wave across the Indian Ocean. It struck Tamil Nadu, Andhra Pradesh, Kerala and the Andaman and Nicobar Islands within hours, and killed over two lakh people across fourteen countries."
+        },
+        {
+          "type": "callout",
+          "title": "The one-line answer",
+          "text": "A tide is caused by the gravity of the Sun and Moon and is predictable; a tsunami is caused by displacement of the sea floor and is not. That is the whole distinction — everything else is detail.",
+          "tone": "exam"
+        },
+        {
+          "type": "paragraph",
+          "text": "So why is it not a tide? Because a tide is astronomical, periodic and predictable; a tsunami is geological, sudden and unpredictable. A tide arrives on a schedule; a tsunami arrives whenever the earth decides to move, and it can arrive at high tide, low tide or in between. And physically they are different animals: a tide is the slow rise and fall of the whole ocean surface in response to gravity, while a tsunami is a shallow-water wave that involves the entire water column from surface to sea floor — which is precisely why it carries so much energy. A wind wave, by contrast, stirs only the top few metres. Ships in deep water often do not feel a tsunami pass beneath them at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "India learned the lesson in 2004 and built a tsunami warning system, coordinated by the Indian National Centre for Ocean Information Services at Hyderabad, using seabed pressure recorders, tide gauges and seismic data. It is a good example of a hazard where the science is now much better than the public vocabulary."
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Currents and Climate — and India's Reversing Coasts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now put the pieces together. A warm current raises the temperature of the air above it; a cold current lowers it. That is why the same latitude can produce wildly different climates on opposite sides of an ocean. Labrador and the British Isles sit at roughly the same latitude; Labrador has long, brutal winters, while Britain has mild, damp ones, because the North Atlantic Drift — the Gulf Stream's downstream continuation — pours warm water past its shores. The Norwegian ports of Bergen and even Murmansk stay ice-free in winter, while harbours far to the south in Canada freeze. This is the ocean-current control of climate from an earlier lesson, and it is the strongest single example of it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cold currents do the opposite, and they do it in a way that is easy to miss. The Humboldt Current chills the air off the Peru–Chile coast; the chilled air is stable, it does not rise, and it does not rain. The result is the Atacama, one of the driest deserts on Earth, sitting right beside the ocean. The Benguela does the same for the Namib. Cold water offshore does not mean rain; it means fog, and fog that rarely falls as rain."
+        },
+        {
+          "type": "paragraph",
+          "text": "The most famous climate story involving a current is El Niño. Normally the trade winds blow westward across the Pacific, piling warm water in the west and keeping the eastern Pacific cool and well upwelled — the Walker circulation. Every few years the winds weaken, warm water sloshes back eastward, the upwelling off Peru shuts down, and the effects ripple around the world: heavy rain and floods in Peru and Ecuador, drought in Indonesia and Australia, and — often, though not always — a weaker Indian monsoon. La Niña is the mirror image. The Indian Ocean has its own version, the Indian Ocean Dipole, which can also tilt our monsoon one way or the other."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's coastal currents are unusual because they reverse. The monsoon reverses the winds, and the currents follow. The East India Coastal Current, which runs northward along the east coast during the south-west monsoon, turns southward with the north-east monsoon; the West India Coastal Current does the opposite. This seasonal flip is why the Arabian Sea's productivity is tied so tightly to the calendar, and why the Bay of Bengal's freshwater cap — that light, stratified layer we noted last time — matters so much for how heat is stored and released along our east coast. And it is worth remembering that these same monsoon winds carried Arab and Indian sailors across the Arabian Sea for two thousand years; the discovery of the pattern of the monsoon winds, attributed to the Greek navigator Hippalus, turned the Indian Ocean into a highway."
+        }
+      ],
+      "refs": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "world-currents",
+      "kind": "map",
+      "title": "The world's surface currents and the five great gyres",
+      "caption": "Warm currents are drawn as solid arrows, cold currents as dashed ones. Notice three things: the gyres close clockwise in the north and anticlockwise in the south; the western edge of each gyre carries a fast, narrow warm current (Gulf Stream, Kuroshio, Brazil, Agulhas) while the eastern edge carries a slow, wide cold one (California, Canary, Benguela, Humboldt); and the Antarctic Circumpolar Current is the only stream that runs all the way round the planet. Positions are schematic.",
+      "alt": "Schematic world map with solid arrows for warm currents and dashed arrows for cold currents, labelled with the five subtropical gyres.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 440' role='img' aria-label='Schematic world map showing warm and cold surface currents and the major subtropical gyres'><defs><marker id='warmArrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 0 L10 5 L0 10 Z' fill='var(--accent)'/></marker><marker id='coldArrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 0 L10 5 L0 10 Z' fill='var(--ink)'/></marker></defs><rect x='0' y='0' width='800' height='440' fill='var(--paper-2)'/><g fill='var(--muted)' fill-opacity='0.35' stroke='var(--rule)' stroke-width='1.5'><path d='M130 85 L250 70 L290 115 L260 175 L210 195 L165 165 L135 130 Z'/><path d='M240 215 L295 210 L312 275 L285 375 L255 330 L235 260 Z'/><path d='M400 92 L480 86 L490 122 L433 142 L400 122 Z'/><path d='M416 152 L490 148 L500 225 L470 330 L436 342 L414 250 L404 190 Z'/><path d='M496 68 L720 58 L758 108 L712 168 L612 182 L530 162 L498 118 Z'/><path d='M640 272 L730 265 L745 318 L672 342 L632 312 Z'/><path d='M40 392 L760 392 L760 424 L40 424 Z'/></g><g fill='none' stroke='var(--accent)' stroke-width='2.5' marker-end='url(#warmArrow)'><path d='M275 170 C310 145 340 120 385 105'/><path d='M385 105 C420 88 450 80 478 82'/><path d='M600 190 C640 172 680 152 715 138'/><path d='M495 265 C512 300 528 330 538 355'/><path d='M310 265 C320 300 325 330 320 355'/><path d='M640 215 L520 218'/></g><g fill='none' stroke='var(--ink)' stroke-width='2' stroke-dasharray='7 5' marker-end='url(#coldArrow)'><path d='M300 78 C296 105 294 130 296 155'/><path d='M405 165 C410 190 412 215 410 240'/><path d='M145 140 C138 170 145 200 168 222'/><path d='M290 340 C275 310 262 280 255 250'/><path d='M470 335 C455 310 445 285 440 260'/><path d='M725 100 C700 118 680 132 665 148'/><path d='M645 330 C638 305 635 285 638 265'/><path d='M60 372 L740 372'/></g><g font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'><text x='292' y='138'>Gulf Stream</text><text x='418' y='74'>N. Atlantic Drift</text><text x='645' y='168'>Kuroshio</text><text x='522' y='300'>Agulhas</text><text x='328' y='292'>Brazil C.</text><text x='580' y='208' text-anchor='middle'>N. Equatorial C.</text><text x='306' y='118'>Labrador</text><text x='420' y='200'>Canary</text><text x='138' y='180' text-anchor='end'>California</text><text x='248' y='300' text-anchor='end'>Humboldt</text><text x='432' y='300' text-anchor='end'>Benguela</text><text x='700' y='112'>Oyashio</text><text x='630' y='300' text-anchor='end'>W. Australian</text><text x='400' y='364' text-anchor='middle'>Antarctic Circumpolar Current (West Wind Drift)</text></g><g font-family='system-ui, sans-serif' font-size='12' font-style='italic' fill='var(--muted)'><text x='345' y='160'>N. Atlantic Gyre</text><text x='372' y='330'>S. Atlantic Gyre</text><text x='85' y='175'>N. Pacific Gyre</text><text x='140' y='310'>S. Pacific Gyre</text><text x='570' y='290'>S. Indian Gyre</text></g><g font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'><line x1='50' y1='28' x2='78' y2='28' stroke='var(--accent)' stroke-width='2.5' marker-end='url(#warmArrow)'/><text x='86' y='32'>Warm current</text><line x1='50' y1='48' x2='78' y2='48' stroke='var(--ink)' stroke-width='2' stroke-dasharray='7 5' marker-end='url(#coldArrow)'/><text x='86' y='52'>Cold current</text></g><text x='756' y='386' text-anchor='end' font-family='system-ui, sans-serif' font-size='10' fill='var(--muted)'>Schematic — not to scale</text></svg>"
+    },
+    {
+      "id": "tides-spring-neap",
+      "kind": "diagram",
+      "title": "Spring tides and neap tides",
+      "caption": "Left: at new moon and full moon the Sun, Earth and Moon lie in a straight line, the two tidal pulls add up, and the tidal range is at its monthly maximum — a spring tide. Right: at the first and third quarters the Sun and Moon pull at right angles, the bulges partly cancel, and the range is at its minimum — a neap tide. The bulges are hugely exaggerated; in reality they are less than a metre high in the open ocean.",
+      "alt": "Two-panel diagram: on the left the Sun, Earth and Moon are aligned for a spring tide; on the right the Moon is at right angles to the Sun for a neap tide.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' role='img' aria-label='Two-panel diagram comparing spring tides at new and full moon with neap tides at the quarters'><rect x='0' y='0' width='800' height='400' fill='var(--paper-2)'/><line x1='400' y1='20' x2='400' y2='380' stroke='var(--rule)' stroke-width='1.5' stroke-dasharray='6 6'/><text x='200' y='34' text-anchor='middle' font-family='system-ui, sans-serif' font-size='15' font-weight='600' fill='var(--ink)'>SPRING TIDE</text><text x='200' y='56' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--muted)'>New moon or full moon — Sun, Earth and Moon in a line</text><line x1='80' y1='200' x2='360' y2='200' stroke='var(--rule)' stroke-width='1' stroke-dasharray='4 4'/><circle cx='60' cy='200' r='26' fill='var(--accent)' fill-opacity='0.75'/><text x='60' y='248' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Sun</text><ellipse cx='220' cy='200' rx='64' ry='34' fill='none' stroke='var(--accent)' stroke-width='2' stroke-dasharray='5 4'/><circle cx='220' cy='200' r='32' fill='var(--muted)' fill-opacity='0.45' stroke='var(--rule)' stroke-width='1.5'/><text x='220' y='204' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Earth</text><circle cx='350' cy='200' r='14' fill='var(--ink)' fill-opacity='0.65'/><text x='350' y='234' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Moon</text><text x='200' y='330' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Largest tidal range of the month</text><text x='200' y='350' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--muted)'>highest high water, lowest low water</text><text x='600' y='34' text-anchor='middle' font-family='system-ui, sans-serif' font-size='15' font-weight='600' fill='var(--ink)'>NEAP TIDE</text><text x='600' y='56' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--muted)'>First or third quarter — Sun and Moon at right angles</text><line x1='470' y1='200' x2='740' y2='200' stroke='var(--rule)' stroke-width='1' stroke-dasharray='4 4'/><line x1='600' y1='200' x2='600' y2='110' stroke='var(--rule)' stroke-width='1' stroke-dasharray='4 4'/><circle cx='450' cy='200' r='26' fill='var(--accent)' fill-opacity='0.75'/><text x='450' y='248' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Sun</text><ellipse cx='600' cy='200' rx='46' ry='34' fill='none' stroke='var(--accent)' stroke-width='2' stroke-dasharray='5 4'/><circle cx='600' cy='200' r='32' fill='var(--muted)' fill-opacity='0.45' stroke='var(--rule)' stroke-width='1.5'/><text x='600' y='204' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Earth</text><circle cx='600' cy='100' r='14' fill='var(--ink)' fill-opacity='0.65'/><text x='600' y='82' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Moon</text><text x='600' y='330' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Smallest tidal range of the month</text><text x='600' y='350' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--muted)'>the two pulls partly cancel</text><text x='400' y='386' text-anchor='middle' font-family='system-ui, sans-serif' font-size='10' fill='var(--muted)'>Tidal bulges exaggerated; not to scale</text></svg>"
+    },
+    {
+      "id": "upwelling-section",
+      "kind": "diagram",
+      "title": "How coastal upwelling works",
+      "caption": "The wind blows along the coast, not across it. By the Ekman rule the surface water it drags is pushed offshore, and cold, nutrient-rich water from depth rises to take its place. Sunlight plus nutrients equals a plankton bloom, and a plankton bloom equals a fishery. This is the mechanism behind Peru's anchoveta, Namibia's hake, and the Arabian Sea's sardines in the south-west monsoon.",
+      "alt": "Cross-section of a coastline showing wind blowing along the shore, surface water driven offshore, and cold nutrient-rich water rising to the surface.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 380' role='img' aria-label='Cross-section of a coastline showing wind-driven upwelling bringing nutrient-rich water to the surface'><defs><marker id='upArrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 0 L10 5 L0 10 Z' fill='var(--ink)'/></marker><marker id='upArrowAccent' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 0 L10 5 L0 10 Z' fill='var(--accent)'/></marker></defs><rect x='0' y='0' width='800' height='380' fill='var(--paper-2)'/><path d='M170 140 L800 140 L800 340 Q420 270 170 220 Z' fill='var(--accent)' fill-opacity='0.10'/><path d='M0 90 L170 140 L170 380 L0 380 Z' fill='var(--muted)' fill-opacity='0.45' stroke='var(--rule)' stroke-width='1.5'/><text x='72' y='250' text-anchor='middle' font-family='system-ui, sans-serif' font-size='12' fill='var(--ink)'>LAND</text><line x1='170' y1='140' x2='800' y2='140' stroke='var(--ink)' stroke-width='2'/><text x='790' y='132' text-anchor='end' font-family='system-ui, sans-serif' font-size='10' fill='var(--muted)'>sea surface</text><path d='M170 220 Q420 270 800 340' fill='none' stroke='var(--rule)' stroke-width='2'/><g fill='none' stroke='var(--ink)' stroke-width='2' marker-end='url(#upArrow)'><path d='M680 78 L440 78'/><path d='M640 100 L400 100'/></g><text x='560' y='62' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Wind blowing along the coast</text><path d='M330 170 L560 170' fill='none' stroke='var(--accent)' stroke-width='2.5' marker-end='url(#upArrowAccent)'/><text x='445' y='162' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--accent)'>Surface water driven offshore (Ekman transport)</text><path d='M300 250 L300 185' fill='none' stroke='var(--ink)' stroke-width='2.5' marker-end='url(#upArrow)'/><text x='312' y='222' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Cold, nutrient-rich water rises</text><g fill='var(--ink)' fill-opacity='0.35'><circle cx='230' cy='224' r='3'/><circle cx='300' cy='238' r='3'/><circle cx='380' cy='253' r='3'/><circle cx='470' cy='270' r='3'/><circle cx='560' cy='287' r='3'/><circle cx='650' cy='302' r='3'/></g><text x='700' y='296' text-anchor='end' font-family='system-ui, sans-serif' font-size='10' fill='var(--muted)'>nutrient-rich deep water</text><g fill='var(--accent)' fill-opacity='0.8'><circle cx='420' cy='158' r='3'/><circle cx='470' cy='152' r='3'/><circle cx='520' cy='160' r='3'/><circle cx='580' cy='154' r='3'/><circle cx='640' cy='160' r='3'/></g><text x='620' y='200' text-anchor='middle' font-family='system-ui, sans-serif' font-size='11' fill='var(--ink)'>Plankton bloom → rich fishery</text><circle cx='750' cy='34' r='14' fill='var(--accent)' fill-opacity='0.7'/><g stroke='var(--accent)' stroke-width='2'><line x1='750' y1='14' x2='750' y2='4'/><line x1='764' y1='34' x2='774' y2='34'/><line x1='760' y1='24' x2='767' y2='17'/><line x1='740' y1='24' x2='733' y2='17'/></g><text x='750' y='62' text-anchor='middle' font-family='system-ui, sans-serif' font-size='10' fill='var(--muted)'>sunlight</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The ducks that mapped the Pacific",
+    "body": "In January 1992 a container ship bound from China to the United States ran into a storm in the North Pacific and lost several containers overboard. One of them held nearly twenty-nine thousand plastic bath toys. The oceanographer Curtis Ebbesmeyer, then working in Seattle, began collecting reports of the toys washing ashore and plotting them on a chart. They drifted with the North Pacific gyre, reached the coast of Alaska, were frozen into the Arctic pack, crossed the pole over several years, thawed in the North Atlantic, and were eventually reported on the shores of Britain and New England. A consignment of bathtub ducks had traced the great conveyor of surface currents for him. It remains one of the neatest demonstrations that the ocean's rivers are real — and that they run on schedules of their own."
+  },
+  "exam": {
+    "prelims": [
+      "Spring tides occur at new moon and full moon (syzygy), when the Sun, Earth and Moon are in a straight line; neap tides occur at the first and third quarters, when the Sun and Moon pull at right angles. Spring tides give the largest tidal range of the month.",
+      "Western boundary currents of subtropical gyres (Gulf Stream, Kuroshio, Brazil, East Australian, Agulhas) are warm, narrow, deep and fast; eastern boundary currents (California, Canary, Benguela, Humboldt, West Australian) are cold, wide, shallow and slow.",
+      "Coastal upwelling occurs where the wind blows parallel to the coast and Ekman transport drives surface water offshore, letting cold nutrient-rich water rise. It creates the world's richest fisheries — Peru, Benguela, Canary, California, and the Arabian Sea during the south-west monsoon.",
+      "A tsunami is a seismic sea wave with a wavelength of 100–200 km and an open-ocean speed of roughly 700–900 km/h. It is a shallow-water wave involving the whole water column and has nothing to do with tides.",
+      "El Niño involves a weakening of the Walker circulation and the trade winds, warm water moving east across the Pacific, suppressed upwelling off Peru, and global anomalies including a tendency towards a weak Indian monsoon.",
+      "Tidal range is amplified in funnel-shaped estuaries — the Bay of Fundy in Canada, and the Gulf of Khambhat and Gulf of Kachchh in India."
+    ],
+    "mains": [
+      "Explain how ocean surface currents influence the climate of coastal regions. Illustrate your answer with examples from both hemispheres. (150 words)",
+      "Why are the world's richest fishing grounds found where cold and warm currents meet or where upwelling occurs? Discuss with reference to the Peruvian and Arabian Sea fisheries. (250 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Gyre",
+        "meaning": "A large closed loop of surface currents bounded by continents; clockwise in the Northern Hemisphere, anticlockwise in the Southern."
+      },
+      {
+        "term": "Coriolis effect",
+        "meaning": "The apparent deflection of anything moving on the rotating Earth — to the right in the Northern Hemisphere, to the left in the Southern."
+      },
+      {
+        "term": "Ekman transport",
+        "meaning": "The net movement of the wind-driven surface layer at 90° to the wind direction — right in the Northern Hemisphere, left in the Southern."
+      },
+      {
+        "term": "Upwelling",
+        "meaning": "The rising of cold, nutrient-rich water from depth to replace surface water driven offshore by Ekman transport."
+      },
+      {
+        "term": "Spring tide",
+        "meaning": "The largest tidal range of the month, at new and full moon, when the Sun, Earth and Moon are aligned."
+      },
+      {
+        "term": "Neap tide",
+        "meaning": "The smallest tidal range of the month, at the first and third quarters, when the Sun and Moon pull at right angles."
+      },
+      {
+        "term": "Tsunami",
+        "meaning": "A seismic sea wave generated by sudden displacement of the sea floor; very long wavelength, jet speed in the open ocean, and growing on shoaling."
+      },
+      {
+        "term": "El Niño",
+        "meaning": "The periodic warming of the eastern equatorial Pacific caused by weakened trade winds, with suppressed upwelling off Peru and worldwide climate effects."
+      }
+    ]
+  },
+  "recap": [
+    "Surface currents are wind-driven streams in the upper few hundred metres. Coriolis deflects them, and Ekman transport moves the wind-driven layer at 90° to the wind.",
+    "Continents force these streams into closed gyres — five great subtropical ones — with fast, narrow, warm western boundary currents and slow, wide, cold eastern boundary currents.",
+    "Upwelling, driven by Ekman transport offshore, brings cold nutrient-rich water to the surface and creates the world's richest fisheries, including the Arabian Sea in the south-west monsoon.",
+    "Spring tides occur at new and full moon (largest range), neap tides at the quarters (smallest); tidal range is amplified in funnel-shaped estuaries.",
+    "A tsunami is a geological, shallow-water wave — long wavelength, jet speed in the open ocean, growing on shoaling — and has nothing to do with tides.",
+    "Currents warm and cool coasts (Western Europe versus Labrador), cold currents help make deserts (Atacama, Namib), and El Niño shows how a change in one ocean can move the world's weather — including India's monsoon."
+  ],
+  "nextUp": "Next time we leave the water and step onto the land — but not far from the sea. We begin the geography of India itself: its latitudinal and longitudinal extent, the 82°30′E standard meridian that sets our clocks, the land frontiers and maritime boundaries, the neighbours across both, and why the Indian peninsula's position in the Indian Ocean is one of the most valuable pieces of real estate on the planet.",
+  "references": [
+    {
+      "label": "NCERT Class XI — Fundamentals of Physical Geography",
+      "href": "https://ncert.nic.in/textbook.php?kegy2=0-14",
+      "kind": "official"
+    },
+    {
+      "label": "Ocean current",
+      "href": "https://en.wikipedia.org/wiki/Ocean_current",
+      "kind": "wiki"
+    },
+    {
+      "label": "NASA Earth Observatory",
+      "href": "https://earthobservatory.nasa.gov/",
+      "kind": "official"
+    },
+    {
+      "label": "Earth",
+      "href": "https://en.wikipedia.org/wiki/Earth",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-oceans",
+    "unitTitle": "The Blue Machine: Oceans and Their Movements",
+    "lessonId": "geo-oceans-2",
+    "lessonNumber": 2,
+    "lessonCount": 2,
+    "seriesLessonNumber": 24,
+    "syllabusNode": "Geography — Oceanography and ocean-atmosphere interaction"
+  },
+  "handoff": {
+    "covered": [
+      "Surface currents: definition, wind driving, Coriolis deflection, Ekman spiral and 90° net transport, gyres (five subtropical gyres, clockwise north / anticlockwise south), Antarctic Circumpolar Current",
+      "Warm versus cold currents by origin; named currents — Gulf Stream, Kuroshio, Brazil, East Australian, Agulhas, North Atlantic Drift (warm); Labrador, Canary, Benguela, Humboldt, California, West Australian, Oyashio (cold)",
+      "Western intensification: narrow, deep, fast western boundary currents versus wide, shallow, slow eastern boundary currents; Gulf Stream meanders and rings; Agulhas retroflection",
+      "Meeting zones of warm and cold currents: fog and fisheries (Grand Banks and the Titanic, Sanriku off Japan)",
+      "Upwelling: Ekman transport offshore, nutrient supply, the four eastern-boundary systems (Canary, Benguela, California, Humboldt), equatorial and Somali upwelling, Peru anchoveta and El Niño collapse, Arabian Sea upwelling in the south-west monsoon versus the stratified, less productive Bay of Bengal",
+      "Tides: gravitational and centrifugal origin, two bulges, lunar dominance (cube of distance), semidiurnal/diurnal/mixed, spring tides at syzygy and neap tides at quadrature, tidal range and its amplification in funnel-shaped estuaries (Bay of Fundy, Gulf of Khambhat, Gulf of Kachchh, Hooghly and Meghna bores), tide tables and tidal power (Kalpasar)",
+      "Tsunami versus tide: seismic origin, 100–200 km wavelength, 700–900 km/h open-ocean speed, shoaling and run-up, 26 December 2004 Indian Ocean tsunami and Indian impacts, INCOIS Hyderabad warning system",
+      "Currents and climate: North Atlantic Drift and Western Europe versus Labrador, cold currents and coastal deserts (Atacama, Namib), El Niño and the Walker circulation, La Niña, Indian Ocean Dipole",
+      "India's coastal currents: monsoon-driven reversal of the East India Coastal Current and West India Coastal Current, Bay of Bengal freshwater cap, monsoon winds and Indian Ocean trade (Hippalus)"
+    ],
+    "next": "India: Location, Extent and Neighbourhood — latitudinal and longitudinal extent; the 82°30′E standard meridian; land frontiers and maritime boundaries; neighbours; the Indian Ocean and strategic location; the Andaman and Nicobar and Lakshadweep; exclusive economic zone; India's position on global sea routes; the significance of the Indian peninsula.",
+    "notes": "Three new figures built. 'world-currents' is a schematic world map with warm (solid) and cold (dashed) currents and the five subtropical gyres — reuse it for any question on currents, gyres, El Niño geography, or the meeting of warm and cold currents. 'tides-spring-neap' is a two-panel Sun–Earth–Moon alignment diagram — reuse it for tides, tidal range, or the distinction between astronomical and geological sea-level events. 'upwelling-section' is a coastal cross-section showing wind, Ekman transport offshore and the rise of nutrient-rich water — reuse it for upwelling, fisheries, marine productivity, or the Arabian Sea versus Bay of Bengal contrast. Callbacks paid: the thermohaline circulation and the salinity/stratification point from Lesson 23 (Bay of Bengal freshwater cap), and the ocean-current control of climate from Lesson 22. Still unused and reusable: the Schaefer July 1946 freezer experiment and the November 1946 Mount Greylock flight (cloud physics and weather modification). The Indian monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting remain deliberately untouched and are still available for a later lesson."
+  }
+}
