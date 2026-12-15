@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 24 / 347 lessons complete.
-**Next up:** India: Location, Extent and Neighbourhood (`geo-india-1`) — Geography, lesson 1 of 5.
+**Progress:** 25 / 347 lessons complete.
+**Next up:** The Himalayas: The Youngest, Highest Wall (`geo-india-2`) — Geography, lesson 2 of 5.
 
 ## Subjects
 
-- **Geography** — 24/60 lessons (15 units)
+- **Geography** — 25/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -76,12 +76,12 @@ _Geography — Oceanography and ocean-atmosphere interaction_
 - [x] Ocean Relief, Temperature and Salinity (`geo-oceans-1`) — 2026-12-13
 - [x] Currents, Tides and Upwelling (`geo-oceans-2`) — 2026-12-14
 
-### India: The Land We Inherited — 0/5 · not started
+### India: The Land We Inherited — 1/5 · in progress
 
 _Geography — India: location, physiography and drainage_
 
-- [ ] India: Location, Extent and Neighbourhood (`geo-india-1`) — **next**
-- [ ] The Himalayas: The Youngest, Highest Wall (`geo-india-2`)
+- [x] India: Location, Extent and Neighbourhood (`geo-india-1`) — 2026-12-15
+- [ ] The Himalayas: The Youngest, Highest Wall (`geo-india-2`) — **next**
 - [ ] The Plains and the Plateau: India's Two Engines (`geo-india-3`)
 - [ ] Coasts and Islands: India's Maritime Edge (`geo-india-4`)
 - [ ] India's Rivers: Himalayan and Peninsular (`geo-india-5`)

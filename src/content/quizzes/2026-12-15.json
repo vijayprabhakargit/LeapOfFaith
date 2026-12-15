@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T02:04:10.779Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-15",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Supreme Court's observations on the CBI's investigation into the builder-bank nexus:\n1. The Supreme Court has described the CBI's investigation as selective and accused the agency of soft-pedalling.\n2. The Court asked why no top bank or builder officials had been touched and warned banks against shielding their officials.\n3. The CBI is a statutory body established under the Delhi Special Police Establishment Act, 1946.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct. The Supreme Court on 14 December 2026 criticised the CBI's builder-bank nexus probe as selective and soft-pedalling, and the CBI is a statutory body under the Delhi Special Police Establishment Act, 1946. The bench also warned banks against shielding officials.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding SpiceJet's auditor change:\n1. SpiceJet has appointed SRGA & Co. as its new statutory auditor.\n2. The change follows the resignation of the airline's previous auditor.\n3. Under the SEBI (LODR) Regulations, 2015, listed companies must file annual audited results within 45 days of the financial year-end.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct; SpiceJet appointed SRGA & Co. after its previous auditor resigned. Statement 3 is incorrect because SEBI (LODR) Regulations require annual audited results within 60 days of the financial year-end, not 45 days.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding the tiger T37:\n1. T37 escaped from a rescue facility at Vandalur near Chennai.\n2. The search operation entered its fourth day with NSG commandos deployed alongside forest and police teams.\n3. The tiger is a Schedule I species under the Wildlife (Protection) Act, 1972.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three are correct. T37 escaped from the Vandalur rescue facility, the search involved NSG commandos, and the tiger is listed in Schedule I of the Wildlife (Protection) Act, 1972.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Chinakuri coal mine, recently in the news after an explosion trapped workers, is located in which one of the following States?",
+      "options": [
+        "Jharkhand",
+        "Odisha",
+        "West Bengal",
+        "Chhattisgarh"
+      ],
+      "answer": 2,
+      "explanation": "The Chinakuri coal mine is in West Bengal. The December 2026 explosion trapped over 50 workers, prompting a multi-agency rescue operation.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Madhubani painting — Bihar\n2. Warli painting — Maharashtra\n3. Pattachitra — Tamil Nadu\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Madhubani is associated with Bihar and Warli with Maharashtra, so the first two pairs are correct. Pattachitra is traditionally associated with Odisha, not Tamil Nadu.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: A Microsoft Azure outage disrupted IndiGo's IT systems, forcing the cancellation of 287 flights.\nStatement-II: Concentration of critical digital services in a few cloud providers creates systemic resilience risk.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct. The Azure outage disrupted IndiGo operations, and the event illustrates how cloud concentration can create systemic resilience risk, so Statement-II explains Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Which one of the following countries is expected to host the G20 summit in 2030, according to the news brief?",
+      "options": [
+        "Brazil",
+        "India",
+        "Saudi Arabia",
+        "United Kingdom"
+      ],
+      "answer": 2,
+      "explanation": "Saudi Arabia is expected to be named host of the G20 summit in 2030. The 2026 summit was held in Miami, and the UK said it would prioritise AI safety during its 2027 presidency.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the India–US interim trade deal announced at the G20 Summit in Miami:\n1. India and the US announced the substantial conclusion of negotiations for an interim trade deal on the sidelines of the G20 Summit.\n2. The interim deal targets tripling bilateral trade to $500 billion by 2030.\n3. India has committed to purchase $500 billion of US goods over the next five years without any conditions.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statements 2 and 3 are not correct. The deal targets doubling bilateral trade to $500 billion by 2030, and India's purchase commitment is subject to availability, technical feasibility and commercial terms.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "A major cloud service outage disrupts airline operations, banking services and other sectors across several countries. Which one of the following best describes the primary risk illustrated by this event?",
+      "options": [
+        "Cyber espionage by state actors",
+        "Concentration risk in critical digital infrastructure",
+        "Failure of net neutrality",
+        "Data localisation requirement"
+      ],
+      "answer": 1,
+      "explanation": "The event illustrates concentration risk: reliance on a few cloud providers can cause cascading disruptions across critical sectors. The Azure outage affected IndiGo, Kotak Mahindra Bank and other services.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 10,
+      "question": "Saada province, recently in the news after a strike on a detention facility, is located in which one of the following countries?",
+      "options": [
+        "Saudi Arabia",
+        "Yemen",
+        "Oman",
+        "United Arab Emirates"
+      ],
+      "answer": 1,
+      "explanation": "Saada is in north-western Yemen and is the birthplace and stronghold of the Houthi movement. The strike on a detention facility there was attributed to the Saudi-led coalition.",
+      "topic": "Geography"
+    },
+    {
+      "id": 11,
+      "question": "Under which Article of the Constitution is the requirement of ratification by State legislatures for certain Constitution Amendment Bills provided?",
+      "options": [
+        "Article 249",
+        "Article 356",
+        "Article 252",
+        "Article 368"
+      ],
+      "answer": 3,
+      "explanation": "Article 368(2) provides that amendments affecting federal provisions require ratification by not less than one-half of the State legislatures. The Delimitation Bill's ratification process is an example of this requirement.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Under the India–Canada Comprehensive Economic Partnership Agreement (CEPA) concluded in December 2026, Canadian duties move to zero on which one of the following Indian export sectors?",
+      "options": [
+        "Steel, aluminium and cement",
+        "Wheat, rice and sugar",
+        "Automobiles, tyres and ceramics",
+        "Textiles, gems and jewellery, and pharmaceuticals"
+      ],
+      "answer": 3,
+      "explanation": "Under the CEPA, Canadian duties move to zero on Indian textiles, gems and jewellery, and pharmaceuticals. India also agreed to tariff-free imports of Canadian pulses up to a fixed volume.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "In the context of the Chinakuri coal mine explosion, which one of the following is the primary regulatory authority for safety in coal mines in India?",
+      "options": [
+        "Directorate General of Mines Safety",
+        "Central Pollution Control Board",
+        "National Green Tribunal",
+        "Atomic Energy Regulatory Board"
+      ],
+      "answer": 0,
+      "explanation": "The Directorate General of Mines Safety is the regulatory authority for safety in coal mines. The Chinakuri explosion trapped workers and triggered a rescue operation in West Bengal.",
+      "topic": "Society & Social Justice"
+    },
+    {
+      "id": 14,
+      "question": "In Nipah outbreaks, the case fatality rate has ranged roughly between which one of the following?",
+      "options": [
+        "1–5%",
+        "10–20%",
+        "40–75%",
+        "80–95%"
+      ],
+      "answer": 2,
+      "explanation": "Nipah outbreaks have had a case fatality rate of roughly 40–75%. The Telangana outbreak in December 2026 reported five deaths, with fruit bats and contaminated toddy suspected as sources.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following best describes a 'wilful defaulter' in the context of RBI's regulatory framework?",
+      "options": [
+        "A borrower who has the capacity to pay but deliberately defaults",
+        "A borrower who defaults due to genuine business failure",
+        "A borrower who defaults on a loan below ₹50 lakh",
+        "A borrower who defaults on external commercial borrowings only"
+      ],
+      "answer": 0,
+      "explanation": "A wilful defaulter is a borrower who has the capacity to repay but deliberately defaults. The RBI's draft directions seek to streamline identification of wilful defaulters while preserving natural justice.",
+      "topic": "Economy"
+    }
+  ]
+}

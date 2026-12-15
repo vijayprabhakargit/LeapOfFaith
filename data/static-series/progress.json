@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-14T01:42:28.513Z",
+  "updatedAt": "2026-12-15T02:02:25.061Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -122,27 +122,29 @@
       "lessonId": "geo-oceans-2",
       "unitId": "geo-oceans",
       "date": "2026-12-14"
+    },
+    {
+      "lessonId": "geo-india-1",
+      "unitId": "geo-india-physiography",
+      "date": "2026-12-15"
     }
   ],
   "current": {
     "unitId": "geo-india-physiography",
-    "lessonId": "geo-india-1"
+    "lessonId": "geo-india-2"
   },
   "lastHandoff": {
-    "date": "2026-12-14",
-    "lessonId": "geo-oceans-2",
+    "date": "2026-12-15",
+    "lessonId": "geo-india-1",
     "covered": [
-      "Surface currents: definition, wind driving, Coriolis deflection, Ekman spiral and 90° net transport, gyres (five subtropical gyres, clockwise north / anticlockwise south), Antarctic Circumpolar Current",
-      "Warm versus cold currents by origin; named currents — Gulf Stream, Kuroshio, Brazil, East Australian, Agulhas, North Atlantic Drift (warm); Labrador, Canary, Benguela, Humboldt, California, West Australian, Oyashio (cold)",
-      "Western intensification: narrow, deep, fast western boundary currents versus wide, shallow, slow eastern boundary currents; Gulf Stream meanders and rings; Agulhas retroflection",
-      "Meeting zones of warm and cold currents: fog and fisheries (Grand Banks and the Titanic, Sanriku off Japan)",
-      "Upwelling: Ekman transport offshore, nutrient supply, the four eastern-boundary systems (Canary, Benguela, California, Humboldt), equatorial and Somali upwelling, Peru anchoveta and El Niño collapse, Arabian Sea upwelling in the south-west monsoon versus the stratified, less productive Bay of Bengal",
-      "Tides: gravitational and centrifugal origin, two bulges, lunar dominance (cube of distance), semidiurnal/diurnal/mixed, spring tides at syzygy and neap tides at quadrature, tidal range and its amplification in funnel-shaped estuaries (Bay of Fundy, Gulf of Khambhat, Gulf of Kachchh, Hooghly and Meghna bores), tide tables and tidal power (Kalpasar)",
-      "Tsunami versus tide: seismic origin, 100–200 km wavelength, 700–900 km/h open-ocean speed, shoaling and run-up, 26 December 2004 Indian Ocean tsunami and Indian impacts, INCOIS Hyderabad warning system",
-      "Currents and climate: North Atlantic Drift and Western Europe versus Labrador, cold currents and coastal deserts (Atacama, Namib), El Niño and the Walker circulation, La Niña, Indian Ocean Dipole",
-      "India's coastal currents: monsoon-driven reversal of the East India Coastal Current and West India Coastal Current, Bay of Bengal freshwater cap, monsoon winds and Indian Ocean trade (Hippalus)"
+      "India's latitudinal and longitudinal extent (8°4′N–37°6′N, 68°7′E–97°25′E) and the Tropic of Cancer's passage through eight states",
+      "The standard meridian 82°30′E, why it was chosen, IST = UTC + 5:30, the five states it crosses, and the second-time-zone debate",
+      "India's roughly 15,200 km land frontier, the seven land neighbours and their border lengths, the named boundary lines, and the Siliguri Corridor",
+      "The 7,516.6 km coastline, the nine coastal states and four coastal UTs, and the maritime zones (12/24/200/350 nm) with India's roughly 2.02 million sq km EEZ",
+      "The Andaman and Nicobar Islands (Ten Degree Channel, Duncan Passage, Indira Point, Barren Island) and Lakshadweep (Nine and Eight Degree Channels, Minicoy)",
+      "The Indian Ocean sea lanes, the major chokepoints, and the strategic significance of the peninsula"
     ],
-    "next": "India: Location, Extent and Neighbourhood — latitudinal and longitudinal extent; the 82°30′E standard meridian; land frontiers and maritime boundaries; neighbours; the Indian Ocean and strategic location; the Andaman and Nicobar and Lakshadweep; exclusive economic zone; India's position on global sea routes; the significance of the Indian peninsula.",
-    "notes": "Three new figures built. 'world-currents' is a schematic world map with warm (solid) and cold (dashed) currents and the five subtropical gyres — reuse it for any question on currents, gyres, El Niño geography, or the meeting of warm and cold currents. 'tides-spring-neap' is a two-panel Sun–Earth–Moon alignment diagram — reuse it for tides, tidal range, or the distinction between astronomical and geological sea-level events. 'upwelling-section' is a coastal cross-section showing wind, Ekman transport offshore and the rise of nutrient-rich water — reuse it for upwelling, fisheries, marine productivity, or the Arabian Sea versus Bay of Bengal contrast. Callbacks paid: the thermohaline circulation and the salinity/stratification point from Lesson 23 (Bay of Bengal freshwater cap), and the ocean-current control of climate from Lesson 22. Still unused and reusable: the Schaefer July 1946 freezer experiment and the November 1946 Mount Greylock flight (cloud physics and weather modification). The Indian monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting remain deliberately untouched and are still available for a later lesson."
+    "next": "The Himalayas: The Youngest, Highest Wall — formation by India–Eurasia collision; divisions (Trans-Himalaya, Greater, Lesser, Shiwaliks); ranges (Karakoram, Ladakh, Zanskar, Pir Panjal, Dhauladhar); passes; syntaxial bends; karewas; glacial and fluvial features; Himalayan climate; ecological and strategic significance; earthquakes and landslides.",
+    "notes": "Three new figures built. 'india-location-map' is a schematic outline with the Tropic of Cancer, the 82°30′E meridian, neighbour labels and the two island groups — reuse it for any question on extent, neighbours, the standard meridian, or the island territories. 'maritime-zones' is a coastal cross-section showing the baseline, territorial sea, contiguous zone, EEZ and high seas — reuse it for EEZ, continental shelf, maritime boundaries, or the law of the sea. 'indian-ocean-lanes' is a schematic of the Indian Ocean rim with the major chokepoints and sea lanes — reuse it for Indian Ocean strategy, chokepoints, or India's maritime trade. Callbacks paid: the Hippalus wind and the monsoon-driven Indian Ocean trade from Lesson 24. Still unused and reusable: the Schaefer July 1946 freezer experiment and the November 1946 Mount Greylock flight (cloud physics and weather modification). The Indian monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting remain deliberately untouched and are still available for a later lesson. The Deccan Trap and the peninsula's geology were only touched on here and are available for the plateau lesson."
   }
 }

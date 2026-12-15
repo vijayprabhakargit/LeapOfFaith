@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T02:02:25.060Z",
+  "title": "India: Location, Extent and Neighbourhood",
+  "subtitle": "Where the subcontinent sits — and why that arithmetic turns out to be strategy, climate and trade all at once.",
+  "readMinutes": 13,
+  "hook": "On 1 January 1906, India quietly acquired a single clock. Until then, a traveller from Bombay to Calcutta had to wind his watch forward by nearly forty minutes at the journey's end, because the two cities kept different times. The railways forced the change; the meridian that was chosen — 82°30′E, passing near Mirzapur — has been running the country's trains, offices and examinations ever since. This lesson is about that kind of fact: the plain arithmetic of where India sits on the globe, and why that arithmetic turns out to be strategy, climate and trade all at once.",
+  "sections": [
+    {
+      "heading": "The Address of a Subcontinent",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pick up any globe and find India. The first thing you notice is not the shape but the position. The country sits entirely in the northern and eastern hemispheres, pinned between 8°4′N and 37°6′N latitude, and between 68°7′E and 97°25′E longitude. That is a latitudinal spread of about 29 degrees and a longitudinal spread of about 29 degrees — a neat coincidence, and a slightly misleading one, as we shall see in a moment. The Tropic of Cancer, at 23°30′N, slices across the middle, passing through eight states from Gujarat to Mizoram. Everything south of that line is tropical India; everything north is sub-tropical or temperate."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's area is 3.28 million square kilometres — about 2.4 per cent of the world's land surface, which makes it the seventh-largest country on earth. But area alone tells you very little. What matters is the shape. India is a subcontinent: a great triangular peninsula hanging off the southern edge of Asia, with the Himalayas as its northern wall and the sea on three sides. The north–south extent is about 3,214 km; the east–west extent about 2,933 km. Almost equal — and yet the two are not the same kind of distance at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the trick. A degree of latitude is always about 111 km, because lines of latitude are parallel and never meet. A degree of longitude is not. Meridians converge towards the poles, so the ground distance covered by one degree of longitude shrinks as you go north. At 8°N, a degree of longitude is about 110 km; at 30°N, it is only about 96 km. India's east–west extent is therefore 'compressed' relative to its north–south extent, even though the two look similar on a map. This is why India appears taller than it is wide on a globe but roughly square on a Mercator projection. Notice this: the map is not lying to you, but it is not telling you the whole truth either."
+        },
+        {
+          "type": "paragraph",
+          "text": "The longitudinal spread has a consequence that no map shows. Twenty-nine degrees of longitude is 29 × 4 = 116 minutes — nearly two hours of solar time. When the sun is rising over Arunachal Pradesh, it is still deep night over Gujarat. That single fact creates the need for a standard meridian, and it is where we go next."
+        },
+        {
+          "type": "figure",
+          "figureId": "india-location-map"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Longitude That Runs the Clock",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If every town kept its own local solar time, India would be a country of a thousand clocks. Until the late nineteenth century, that was almost literally true. The railways changed it. A train cannot run to a timetable that shifts at every junction, so in 1905 a committee recommended a single standard meridian for the whole country, and on 1 January 1906 Indian Standard Time was adopted. The meridian chosen was 82°30′E, which passes near Mirzapur in Uttar Pradesh. Indian Standard Time is therefore UTC + 5:30 — five and a half hours ahead of Greenwich."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why 82°30′E and not, say, 75°E? Two reasons. First, it is close to the true central meridian of India's longitudinal extent: the midpoint of 68°7′E and 97°25′E is about 82°46′E. Second, 82°30′ is a multiple of 7°30′, which is the standard interval for time zones — each 7°30′ of longitude equals half an hour. Choosing a multiple of 7°30′ gives a neat half-hour offset rather than an awkward one. The meridian passes through five states: Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha and Andhra Pradesh. Learn that list; it is a favourite of question-setters."
+        },
+        {
+          "type": "paragraph",
+          "text": "The cost of a single time zone is real. In June, the sun rises in eastern Arunachal Pradesh before five in the morning; in December, it rises in western Gujarat well after seven. The tea gardens of Assam have long kept 'chai bagan time', an hour ahead of IST, so that pluckers can start work in daylight. There have been serious proposals for a second time zone — IST-II — for the north-east, and the CSIR-National Physical Laboratory has studied the question. Against this, a single time zone is a small daily act of national integration: the same clock in Kutch and in Kohima."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice what the standard meridian is not. It is not a line of latitude, it has nothing to do with the Tropic of Cancer, and it does not pass through Delhi. It is a purely administrative convenience, chosen by arithmetic. But it is also, quietly, a statement: that a country three thousand kilometres wide will live by one clock."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Land Frontier and the Seven Neighbours",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's land frontier runs for about 15,200 km. Seven countries touch it. In order of length: Bangladesh (4,096.7 km), China (3,488 km), Pakistan (3,323 km), Nepal (1,751 km), Myanmar (1,643 km), Bhutan (699 km) and Afghanistan (106 km). Notice the asymmetry. India's longest land border is with a country that was once part of India; its shortest is with a country that most of us do not picture as a neighbour at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "The boundary lines have names, and the names matter. The Radcliffe Line, drawn in 1947, separates India from Pakistan and from Bangladesh. The McMahon Line, drawn at the Simla Convention of 1914, is the boundary India claims with China in the eastern sector. The Line of Control is the de facto boundary in Jammu and Kashmir; the Line of Actual Control is the de facto boundary with China. The Durand Line separates Afghanistan from Pakistan. Learn these as a set — they are asked as a set."
+        },
+        {
+          "type": "paragraph",
+          "text": "The strategic geography is easy to picture. The Himalayas form a wall across the north. The Thar Desert and the Rann of Kachchh form a barrier in the west. Between the two, in the east, there is a gap: the Siliguri Corridor, often called the 'chicken's neck', which at its narrowest is only about 22 km wide. Through this corridor runs the only land link between the north-east and the rest of India. It is one of the most sensitive strips of land in Asia, and it explains why India watches the Nepal–Bhutan–Bangladesh triangle so closely."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some state-level facts are worth fixing. West Bengal has the longest border with Bangladesh; Rajasthan with Pakistan; Arunachal Pradesh with China. Uttar Pradesh touches more states than any other — eight, plus Delhi. And the tri-junction points, where three countries meet, are the places where border management is hardest. Keep a rough map in your head: the border is not a line on paper, it is a lived geography of passes, rivers and fences."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Sea Around Us",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's coastline is 7,516.6 km long — 5,422.6 km on the mainland and 2,094 km around the islands. Nine states have a coast: Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Odisha and West Bengal. Four union territories do: Puducherry, Lakshadweep, the Andaman and Nicobar Islands, and Dadra and Nagar Haveli and Daman and Diu. Gujarat has the longest coastline of any state, and it is not a close contest."
+        },
+        {
+          "type": "paragraph",
+          "text": "The sea is not simply 'there'. International law divides it into zones, measured from a baseline that is normally the low-water line along the coast. The first 12 nautical miles form the territorial sea, over which India has full sovereignty — it is Indian territory in the fullest sense. From 12 to 24 nautical miles lies the contiguous zone, where India can enforce customs, immigration, fiscal and sanitary laws but has no sovereignty. From 24 to 200 nautical miles lies the exclusive economic zone, or EEZ, where India has sovereign rights over all living and non-living resources — fish, oil, gas, minerals — but where foreign ships retain the freedom of navigation. Beyond 200 nautical miles are the high seas, the common heritage of humankind."
+        },
+        {
+          "type": "figure",
+          "figureId": "maritime-zones"
+        },
+        {
+          "type": "paragraph",
+          "text": "India's EEZ covers about 2.02 million square kilometres, and the island territories add a further large expanse. Beyond the EEZ, India has claimed an extended continental shelf up to 350 nautical miles in the Arabian Sea and the Bay of Bengal, on the basis of geological evidence submitted to the UN Commission on the Limits of the Continental Shelf. This is not an academic claim: the seabed beyond 200 nautical miles may hold gas hydrates and polymetallic nodules, and the race for them is already on."
+        },
+        {
+          "type": "paragraph",
+          "text": "India has seven maritime neighbours: Pakistan, Bangladesh, Myanmar, Thailand, Indonesia, Sri Lanka and Maldives. Three of them — Pakistan, Bangladesh and Myanmar — are also land neighbours. The rest are reached only by sea. That is a useful way to remember the difference between a land frontier and a maritime frontier: one is a line you can walk across, the other is a zone you must sail through."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Islands: Two Arcs in the Sea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's island territories are not footnotes. The Andaman and Nicobar Islands lie in the Bay of Bengal, roughly 1,200 km from the mainland but only about 150 km from Myanmar. There are 572 islands, islets and rocks, of which only about 38 are inhabited. They form two groups — the Andamans in the north and the Nicobars in the south — separated by the Ten Degree Channel. The Duncan Passage separates South Andaman from Little Andaman. Geologically, the islands are the emerged continuation of the Arakan Yoma range of Myanmar, a submerged mountain chain. Barren Island is India's only active volcano; Narcondam is dormant."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the southern tip of Great Nicobar lies Indira Point, at about 6°45′N — the southernmost point of India. It was formerly called Pygmalion Point. The tsunami of 26 December 2004 submerged part of the point and caused the land to subside, a reminder that these islands sit on one of the most tectonically active boundaries in the world. When we study earthquakes later in this unit, remember this place."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lakshadweep is a different world. It lies in the Arabian Sea, consists of 36 islands of which 10 are inhabited, and is built entirely of coral — atolls sitting on the Chagos–Laccadive Ridge. Kavaratti is the capital. Minicoy, the southernmost island, is separated from the rest of Lakshadweep by the Nine Degree Channel, and from the Maldives by the Eight Degree Channel. The total land area is tiny — about 32 square kilometres — but the sea it commands is vast. Three channels, three numbers: Ten, Nine, Eight. That is the whole trick to remembering the island geography."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why do the Andaman and Nicobar Islands matter so much? Because of where they sit. They lie astride the western approaches to the Strait of Malacca, the busiest chokepoint in the Indian Ocean. From Port Blair, India can watch the traffic between the Indian Ocean and the Pacific. The Andaman and Nicobar Command, established in 2001, is India's only unified tri-service command — a recognition that these islands are not a backwater but a frontier. Lakshadweep matters for a different reason: it anchors India's presence in the Arabian Sea and on the sea lanes to the Gulf."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Peninsula and the Sea Lanes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Indian Ocean is the only ocean named after a country. That is not a coincidence of history; it is a fact of geography. India's peninsula juts about 1,600 km into the ocean, and the ocean itself is the highway between three continents. The peninsula is a shield of ancient rock — the Deccan — bordered by the Western and Eastern Ghats, and it gives India a coastline on two seas, the Arabian Sea and the Bay of Bengal."
+        },
+        {
+          "type": "paragraph",
+          "text": "About 90 per cent of India's trade by volume, and roughly 70 per cent by value, moves by sea. The Indian Ocean carries a very large share of the world's oil trade. The great chokepoints are the Strait of Hormuz, through which Gulf oil passes; the Bab-el-Mandeb, at the mouth of the Red Sea; the Strait of Malacca, between Malaysia and Sumatra; and the Sunda and Lombok straits nearby. India sits between the Suez Canal and the Strait of Malacca — the two funnels through which the trade of Europe, the Gulf and East Asia must pass."
+        },
+        {
+          "type": "figure",
+          "figureId": "indian-ocean-lanes"
+        },
+        {
+          "type": "paragraph",
+          "text": "The monsoon is the other half of the story. The Indian Ocean is the only ocean with a reversing wind system, and the Hippalus wind — which we met in the last lesson — carried Roman and Arab traders across the Arabian Sea long before the Suez Canal existed. The Chola navy, the Gujarati shipowners, the Malabar spice trade: all of it was built on the geography of the peninsula. When Vasco da Gama rounded the Cape in 1498, he was looking for the same winds."
+        },
+        {
+          "type": "paragraph",
+          "text": "So what does the peninsula give India? A long coastline and two sea boards. A maritime climate that moderates the extremes of the interior. Access to the sea lanes. And the ability to project power. But it also makes India dependent on the sea — for oil, for trade, for fertiliser — and therefore vulnerable to blockade. That is why India's maritime strategy, from the SAGAR doctrine to the Andaman command, treats the Indian Ocean not as a distant frontier but as a neighbourhood."
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "india-location-map",
+      "kind": "map",
+      "title": "India: extent, standard meridian and neighbourhood",
+      "caption": "Notice three things. First, the Tropic of Cancer cuts the country roughly in half. Second, the 82°30′E standard meridian runs down the middle of the landmass, which is exactly why it was chosen. Third, the two island groups sit far from the mainland — the Andamans almost at the doorstep of Myanmar, Lakshadweep alone in the Arabian Sea.",
+      "alt": "Schematic outline map of India showing the Tropic of Cancer, the 82 degrees 30 minutes East standard meridian, the surrounding countries, the Arabian Sea, the Bay of Bengal, and the Andaman and Nicobar and Lakshadweep island groups.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 520' role='img' aria-label='Schematic map of India showing its extent, the Tropic of Cancer, the standard meridian, neighbouring countries and the two island groups.'><rect width='800' height='520' fill='var(--paper-2)'/><path d='M250 62 L300 92 L360 118 L430 138 L500 148 L560 138 L622 172 L600 198 L560 192 L540 212 L520 238 L532 268 L500 288 L470 300 L450 330 L430 370 L400 410 L370 450 L340 476 L318 450 L308 410 L298 370 L280 330 L260 300 L240 280 L220 270 L200 250 L182 230 L192 200 L212 180 L202 150 L220 120 L236 92 Z' fill='var(--accent)' fill-opacity='0.20' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round'/><line x1='150' y1='200' x2='660' y2='200' stroke='var(--ink)' stroke-width='1.5' stroke-dasharray='8 5' opacity='0.7'/><text x='668' y='198' font-size='13' fill='var(--ink)' font-family='sans-serif'>23°30′N</text><text x='668' y='214' font-size='11' fill='var(--muted)' font-family='sans-serif'>Tropic of Cancer</text><line x1='430' y1='34' x2='430' y2='498' stroke='var(--accent)' stroke-width='2' stroke-dasharray='10 6'/><text x='436' y='30' font-size='13' fill='var(--accent)' font-family='sans-serif'>82°30′E — Standard Meridian</text><text x='14' y='70' font-size='12' fill='var(--muted)' font-family='sans-serif'>37°6′N</text><text x='14' y='470' font-size='12' fill='var(--muted)' font-family='sans-serif'>8°4′N</text><text x='150' y='18' font-size='12' fill='var(--muted)' font-family='sans-serif'>68°7′E</text><text x='600' y='18' font-size='12' fill='var(--muted)' font-family='sans-serif'>97°25′E</text><text x='60' y='150' font-size='13' fill='var(--ink)' font-family='sans-serif' font-weight='bold'>PAKISTAN</text><text x='118' y='58' font-size='12' fill='var(--ink)' font-family='sans-serif'>AFGHANISTAN</text><text x='330' y='52' font-size='13' fill='var(--ink)' font-family='sans-serif' font-weight='bold'>CHINA</text><text x='300' y='100' font-size='12' fill='var(--ink)' font-family='sans-serif'>NEPAL</text><text x='470' y='112' font-size='12' fill='var(--ink)' font-family='sans-serif'>BHUTAN</text><text x='556' y='252' font-size='12' fill='var(--ink)' font-family='sans-serif'>BANGLADESH</text><text x='648' y='215' font-size='12' fill='var(--ink)' font-family='sans-serif'>MYANMAR</text><text x='100' y='360' font-size='13' fill='var(--muted)' font-family='sans-serif' font-style='italic'>ARABIAN SEA</text><text x='480' y='340' font-size='13' fill='var(--muted)' font-family='sans-serif' font-style='italic'>BAY OF BENGAL</text><text x='180' y='480' font-size='13' fill='var(--muted)' font-family='sans-serif' font-style='italic'>INDIAN OCEAN</text><ellipse cx='400' cy='492' rx='16' ry='12' fill='var(--accent)' fill-opacity='0.20' stroke='var(--ink)' stroke-width='1.2'/><text x='424' y='496' font-size='11' fill='var(--muted)' font-family='sans-serif'>SRI LANKA</text><circle cx='300' cy='392' r='3' fill='var(--ink)'/><circle cx='308' cy='404' r='3' fill='var(--ink)'/><circle cx='316' cy='416' r='3' fill='var(--ink)'/><text x='176' y='432' font-size='11' fill='var(--ink)' font-family='sans-serif'>LAKSHADWEEP</text><ellipse cx='600' cy='360' rx='6' ry='14' fill='var(--ink)'/><ellipse cx='606' cy='392' rx='6' ry='14' fill='var(--ink)'/><ellipse cx='612' cy='424' rx='6' ry='14' fill='var(--ink)'/><ellipse cx='618' cy='456' rx='6' ry='14' fill='var(--ink)'/><text x='636' y='398' font-size='11' fill='var(--ink)' font-family='sans-serif'>ANDAMAN &amp;</text><text x='636' y='414' font-size='11' fill='var(--ink)' font-family='sans-serif'>NICOBAR IS.</text><text x='14' y='512' font-size='10' fill='var(--muted)' font-family='sans-serif'>Schematic — not to scale</text></svg>"
+    },
+    {
+      "id": "maritime-zones",
+      "kind": "diagram",
+      "title": "The law of the sea, drawn as a cross-section",
+      "caption": "Notice the ladder: 12, 24, 200, 350. Sovereignty is strongest closest to the shore and fades outwards into rights over resources, and then into the common heritage of humankind. The 200 nm EEZ is the belt that matters most for India's fisheries, oil and gas.",
+      "alt": "Cross-section of the sea from the coast outwards showing the territorial sea to 12 nautical miles, the contiguous zone to 24, the exclusive economic zone to 200, and the high seas beyond.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 380' role='img' aria-label='Cross-section of maritime zones from the coast: territorial sea, contiguous zone, exclusive economic zone and high seas.'><rect width='800' height='380' fill='var(--paper-2)'/><rect x='0' y='150' width='800' height='230' fill='var(--accent)' fill-opacity='0.12'/><path d='M0 110 L120 110 L120 150 L0 150 Z' fill='var(--ink)' fill-opacity='0.25'/><path d='M0 150 L120 150 L120 380 L0 380 Z' fill='var(--ink)' fill-opacity='0.35'/><text x='16' y='136' font-size='12' fill='var(--ink)' font-family='sans-serif'>LAND</text><path d='M120 300 L800 340 L800 380 L120 380 Z' fill='var(--ink)' fill-opacity='0.25'/><line x1='120' y1='110' x2='120' y2='380' stroke='var(--ink)' stroke-width='2'/><text x='126' y='104' font-size='11' fill='var(--ink)' font-family='sans-serif'>Baseline (low-water line)</text><line x1='220' y1='150' x2='220' y2='380' stroke='var(--ink)' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='290' y1='150' x2='290' y2='380' stroke='var(--ink)' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='640' y1='150' x2='640' y2='380' stroke='var(--ink)' stroke-width='1.2' stroke-dasharray='6 4'/><text x='128' y='180' font-size='12' fill='var(--ink)' font-family='sans-serif'>Territorial</text><text x='128' y='196' font-size='12' fill='var(--ink)' font-family='sans-serif'>sea</text><text x='128' y='214' font-size='11' fill='var(--muted)' font-family='sans-serif'>12 nm</text><text x='228' y='180' font-size='12' fill='var(--ink)' font-family='sans-serif'>Contiguous</text><text x='228' y='196' font-size='12' fill='var(--ink)' font-family='sans-serif'>zone</text><text x='228' y='214' font-size='11' fill='var(--muted)' font-family='sans-serif'>24 nm</text><text x='300' y='180' font-size='12' fill='var(--ink)' font-family='sans-serif'>Exclusive Economic Zone — sovereign rights over resources</text><text x='300' y='198' font-size='11' fill='var(--muted)' font-family='sans-serif'>200 nm</text><text x='650' y='180' font-size='12' fill='var(--ink)' font-family='sans-serif'>High seas</text><line x1='120' y1='250' x2='220' y2='250' stroke='var(--accent)' stroke-width='2'/><polygon points='220,250 210,245 210,255' fill='var(--accent)'/><polygon points='120,250 130,245 130,255' fill='var(--accent)'/><line x1='220' y1='250' x2='290' y2='250' stroke='var(--accent)' stroke-width='2'/><polygon points='290,250 280,245 280,255' fill='var(--accent)'/><line x1='290' y1='250' x2='640' y2='250' stroke='var(--accent)' stroke-width='2'/><polygon points='640,250 630,245 630,255' fill='var(--accent)'/><line x1='640' y1='250' x2='780' y2='250' stroke='var(--muted)' stroke-width='2' stroke-dasharray='6 4'/><polygon points='780,250 770,245 770,255' fill='var(--muted)'/><text x='300' y='290' font-size='11' fill='var(--muted)' font-family='sans-serif'>Extended continental shelf claim up to 350 nm</text><text x='14' y='368' font-size='10' fill='var(--muted)' font-family='sans-serif'>Not to scale — the 200 nm zone is compressed</text></svg>"
+    },
+    {
+      "id": "indian-ocean-lanes",
+      "kind": "map",
+      "title": "The Indian Ocean: chokepoints and sea lanes",
+      "caption": "Notice the shape of the problem. India sits between two funnels — the Suez–Red Sea–Hormuz complex to the west and the Malacca–Sunda–Lombok complex to the east. Almost every tanker and container ship moving between Europe, the Gulf and East Asia must pass close to the Indian peninsula. That is what 'strategic location' actually means on a chart.",
+      "alt": "Schematic map of the Indian Ocean showing the Arabian Peninsula, India, the Malay Peninsula, the major chokepoints at Hormuz, Bab-el-Mandeb and Malacca, and the main sea lanes crossing the ocean.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 440' role='img' aria-label='Schematic map of the Indian Ocean showing India, the major chokepoints and the main sea lanes.'><rect width='800' height='440' fill='var(--paper-2)'/><path d='M180 90 L280 80 L300 130 L260 170 L200 160 L170 120 Z' fill='var(--ink)' fill-opacity='0.22' stroke='var(--ink)' stroke-width='1.5'/><path d='M320 130 L400 150 L440 175 L420 230 L400 290 L380 340 L355 290 L335 230 L315 175 Z' fill='var(--accent)' fill-opacity='0.25' stroke='var(--ink)' stroke-width='2'/><path d='M620 120 L680 140 L690 200 L660 260 L630 220 L615 170 Z' fill='var(--ink)' fill-opacity='0.22' stroke='var(--ink)' stroke-width='1.5'/><path d='M620 290 L700 310 L720 350 L650 350 L610 320 Z' fill='var(--ink)' fill-opacity='0.22' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='400' cy='358' rx='12' ry='9' fill='var(--accent)' fill-opacity='0.25' stroke='var(--ink)' stroke-width='1.2'/><circle cx='330' cy='290' r='3' fill='var(--ink)'/><circle cx='336' cy='302' r='3' fill='var(--ink)'/><circle cx='470' cy='280' r='4' fill='var(--ink)'/><circle cx='475' cy='300' r='4' fill='var(--ink)'/><circle cx='480' cy='320' r='4' fill='var(--ink)'/><path d='M310 110 Q 360 200 390 260 Q 450 320 600 300' fill='none' stroke='var(--accent)' stroke-width='3'/><polygon points='600,300 586,293 588,307' fill='var(--accent)'/><path d='M210 175 Q 260 220 320 250' fill='none' stroke='var(--accent)' stroke-width='3'/><polygon points='320,250 306,246 310,258' fill='var(--accent)'/><path d='M60 420 Q 180 400 260 350 Q 300 330 330 320' fill='none' stroke='var(--muted)' stroke-width='3' stroke-dasharray='8 5'/><polygon points='330,320 316,317 320,329' fill='var(--muted)'/><circle cx='300' cy='100' r='5' fill='var(--ink)'/><circle cx='200' cy='168' r='5' fill='var(--ink)'/><circle cx='615' cy='285' r='5' fill='var(--ink)'/><text x='230' y='62' font-size='12' fill='var(--ink)' font-family='sans-serif'>PERSIAN GULF</text><text x='308' y='96' font-size='11' fill='var(--ink)' font-family='sans-serif'>Hormuz</text><text x='120' y='128' font-size='12' fill='var(--ink)' font-family='sans-serif'>RED SEA</text><text x='96' y='188' font-size='11' fill='var(--ink)' font-family='sans-serif'>Bab-el-Mandeb</text><text x='240' y='250' font-size='12' fill='var(--muted)' font-family='sans-serif' font-style='italic'>ARABIAN SEA</text><text x='500' y='220' font-size='12' fill='var(--muted)' font-family='sans-serif' font-style='italic'>BAY OF BENGAL</text><text x='368' y='200' font-size='13' fill='var(--ink)' font-family='sans-serif' font-weight='bold'>INDIA</text><text x='418' y='362' font-size='10' fill='var(--muted)' font-family='sans-serif'>Sri Lanka</text><text x='240' y='322' font-size='10' fill='var(--ink)' font-family='sans-serif'>Lakshadweep</text><text x='492' y='300' font-size='10' fill='var(--ink)' font-family='sans-serif'>Andaman &amp;</text><text x='492' y='314' font-size='10' fill='var(--ink)' font-family='sans-serif'>Nicobar</text><text x='628' y='278' font-size='11' fill='var(--ink)' font-family='sans-serif'>Malacca</text><text x='640' y='372' font-size='10' fill='var(--muted)' font-family='sans-serif'>Sunda / Lombok</text><text x='700' y='200' font-size='11' fill='var(--muted)' font-family='sans-serif'>to East Asia</text><text x='40' y='404' font-size='11' fill='var(--muted)' font-family='sans-serif'>Cape of Good Hope route</text><text x='330' y='420' font-size='13' fill='var(--muted)' font-family='sans-serif' font-style='italic'>INDIAN OCEAN</text><text x='14' y='432' font-size='10' fill='var(--muted)' font-family='sans-serif'>Schematic — not to scale</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The watch that had to be wound",
+    "body": "Until 1906, India had no single time. Bombay kept its own clock, roughly forty minutes behind Calcutta's. The Great Indian Peninsular Railway ran on Bombay Time; the East Indian Railway ran on Howrah Time. A traveller who boarded at Bombay and stepped off at Howrah had to wind his watch forward by nearly forty minutes — a small ritual that told him he had crossed not just a continent but a system of local time. The railways, not the astronomers, forced the issue: a train cannot run to a timetable that changes at every junction. In 1905 a committee recommended a single standard, and on 1 January 1906 Indian Standard Time was adopted, fixed to the meridian 82°30′E, which passes near Mirzapur. The clock we live by is a railway invention."
+  },
+  "exam": {
+    "prelims": [
+      "India's extent: 8°4′N–37°6′N and 68°7′E–97°25′E. The Tropic of Cancer (23°30′N) passes through eight states — Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+      "The standard meridian 82°30′E passes through five states — Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha and Andhra Pradesh. IST = UTC + 5:30.",
+      "Land neighbours: seven. Longest border with Bangladesh (4,096.7 km); shortest with Afghanistan (106 km). Maritime neighbours: seven — Pakistan, Bangladesh, Myanmar, Thailand, Indonesia, Sri Lanka and Maldives.",
+      "Maritime zones: territorial sea 12 nm, contiguous zone 24 nm, EEZ 200 nm, extended continental shelf claim up to 350 nm. India's EEZ is about 2.02 million sq km.",
+      "Channels: the Ten Degree Channel separates the Andaman and Nicobar groups; the Nine Degree Channel separates Minicoy from the rest of Lakshadweep; the Eight Degree Channel separates Minicoy from the Maldives. Indira Point is India's southernmost point."
+    ],
+    "mains": [
+      "\"India's peninsular location is both an opportunity and a responsibility.\" Examine this statement with reference to India's maritime strategy and the geopolitics of the Indian Ocean. (250 words)",
+      "India lives by a single time zone despite a longitudinal spread of nearly 30 degrees. Examine the case for and against a second time zone, and suggest a way forward. (150 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Standard meridian",
+        "meaning": "The longitude chosen as the reference for a country's uniform time; 82°30′E for India, giving IST = UTC + 5:30."
+      },
+      {
+        "term": "Territorial sea",
+        "meaning": "The first 12 nautical miles from the baseline, over which the coastal state has full sovereignty."
+      },
+      {
+        "term": "Contiguous zone",
+        "meaning": "The belt from 12 to 24 nautical miles, where the coastal state may enforce customs, immigration, fiscal and sanitary laws."
+      },
+      {
+        "term": "Exclusive Economic Zone (EEZ)",
+        "meaning": "The belt from 12 to 200 nautical miles where the coastal state has sovereign rights over living and non-living resources, but not sovereignty over the water."
+      },
+      {
+        "term": "Chokepoint",
+        "meaning": "A narrow maritime passage — Hormuz, Bab-el-Mandeb, Malacca — whose closure would disrupt global trade."
+      },
+      {
+        "term": "Peninsula",
+        "meaning": "Land surrounded by water on three sides; India's Deccan peninsula projects about 1,600 km into the Indian Ocean."
+      },
+      {
+        "term": "Chai bagan time",
+        "meaning": "An informal time zone an hour ahead of IST, kept by Assam's tea gardens so that pluckers can work in daylight."
+      },
+      {
+        "term": "Siliguri Corridor",
+        "meaning": "The roughly 22 km-wide strip of land linking the north-east to the rest of India, often called the 'chicken's neck'."
+      }
+    ]
+  },
+  "recap": [
+    "India lies between 8°4′N and 37°6′N and between 68°7′E and 97°25′E, with the Tropic of Cancer cutting across eight states.",
+    "The standard meridian is 82°30′E, near Mirzapur; IST is UTC + 5:30, and the meridian passes through five states.",
+    "Seven countries share India's roughly 15,200 km land frontier; the longest border is with Bangladesh, the shortest with Afghanistan.",
+    "India's 7,516.6 km coastline generates a 12 nm territorial sea, a 24 nm contiguous zone and a 200 nm EEZ of about 2.02 million sq km.",
+    "The Andaman and Nicobar Islands command the western approaches to the Strait of Malacca; Lakshadweep anchors India in the Arabian Sea."
+  ],
+  "nextUp": "Next time we climb. The Himalayas are the youngest, highest mountain wall on earth, and they are still rising — the Indian plate is still pushing into Eurasia at roughly the speed at which your fingernails grow. We will see how that collision built the Trans-Himalaya, the Greater Himalaya, the Lesser Himalaya and the Shiwaliks; why the range bends at the syntaxial bends; what karewas are; which passes connect which valleys; and why the same mountains that give India its rivers and its monsoon also give it earthquakes and landslides. Bring the map you have just drawn.",
+  "references": [
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+      "kind": "official"
+    },
+    {
+      "label": "Survey of India",
+      "href": "https://surveyofindia.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Himalayas",
+      "href": "https://en.wikipedia.org/wiki/Himalayas",
+      "kind": "wiki"
+    },
+    {
+      "label": "Deccan Plateau",
+      "href": "https://en.wikipedia.org/wiki/Deccan_Plateau",
+      "kind": "wiki"
+    },
+    {
+      "label": "Ganges",
+      "href": "https://en.wikipedia.org/wiki/Ganges",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-india-physiography",
+    "unitTitle": "India: The Land We Inherited",
+    "lessonId": "geo-india-1",
+    "lessonNumber": 1,
+    "lessonCount": 5,
+    "seriesLessonNumber": 25,
+    "syllabusNode": "Geography — India: location, physiography and drainage"
+  },
+  "handoff": {
+    "covered": [
+      "India's latitudinal and longitudinal extent (8°4′N–37°6′N, 68°7′E–97°25′E) and the Tropic of Cancer's passage through eight states",
+      "The standard meridian 82°30′E, why it was chosen, IST = UTC + 5:30, the five states it crosses, and the second-time-zone debate",
+      "India's roughly 15,200 km land frontier, the seven land neighbours and their border lengths, the named boundary lines, and the Siliguri Corridor",
+      "The 7,516.6 km coastline, the nine coastal states and four coastal UTs, and the maritime zones (12/24/200/350 nm) with India's roughly 2.02 million sq km EEZ",
+      "The Andaman and Nicobar Islands (Ten Degree Channel, Duncan Passage, Indira Point, Barren Island) and Lakshadweep (Nine and Eight Degree Channels, Minicoy)",
+      "The Indian Ocean sea lanes, the major chokepoints, and the strategic significance of the peninsula"
+    ],
+    "next": "The Himalayas: The Youngest, Highest Wall — formation by India–Eurasia collision; divisions (Trans-Himalaya, Greater, Lesser, Shiwaliks); ranges (Karakoram, Ladakh, Zanskar, Pir Panjal, Dhauladhar); passes; syntaxial bends; karewas; glacial and fluvial features; Himalayan climate; ecological and strategic significance; earthquakes and landslides.",
+    "notes": "Three new figures built. 'india-location-map' is a schematic outline with the Tropic of Cancer, the 82°30′E meridian, neighbour labels and the two island groups — reuse it for any question on extent, neighbours, the standard meridian, or the island territories. 'maritime-zones' is a coastal cross-section showing the baseline, territorial sea, contiguous zone, EEZ and high seas — reuse it for EEZ, continental shelf, maritime boundaries, or the law of the sea. 'indian-ocean-lanes' is a schematic of the Indian Ocean rim with the major chokepoints and sea lanes — reuse it for Indian Ocean strategy, chokepoints, or India's maritime trade. Callbacks paid: the Hippalus wind and the monsoon-driven Indian Ocean trade from Lesson 24. Still unused and reusable: the Schaefer July 1946 freezer experiment and the November 1946 Mount Greylock flight (cloud physics and weather modification). The Indian monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting remain deliberately untouched and are still available for a later lesson. The Deccan Trap and the peninsula's geology were only touched on here and are available for the plateau lesson."
+  }
+}
