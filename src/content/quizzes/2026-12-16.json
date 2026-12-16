@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T03:30:39.008Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-10",
+  "windowEnd": "2026-12-16",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Supreme Court's recent ruling on Economically Weaker Sections (EWS) reservation:\n1. The Supreme Court has held that the 10% EWS reservation must be accommodated within the 50% general category ceiling.\n2. EWS reservation was introduced by the 103rd Constitutional Amendment Act, 2019, inserting Articles 15(6) and 16(6).\n3. The 50% ceiling on reservation was laid down by the Supreme Court in Indra Sawhney v. Union of India (1992).\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct. The Supreme Court ruled that EWS quota must be carved out of the 50% general category, not from SC/ST/OBC reserved seats; the 103rd Amendment inserted Articles 15(6) and 16(6), and the 50% ceiling was laid down in Indra Sawhney (1992).",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding India's retail inflation and the RBI's inflation-targeting framework:\n1. India's CPI inflation for November stood at 6.17%, above the RBI's upper tolerance limit of 6%.\n2. The RBI's flexible inflation-targeting mandate is 4% CPI inflation with a tolerance band of 2–6%.\n3. The inflation target under the RBI's flexible inflation-targeting framework is set by the Monetary Policy Committee.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct. The inflation target is set by the Central Government in consultation with the RBI, not by the Monetary Policy Committee, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. El Niño is the warm phase of the El Niño-Southern Oscillation (ENSO).\n2. La Niña is the cool phase of ENSO.\n3. Both El Niño and La Niña can influence global weather patterns, including the Indian monsoon.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three are correct. The brief on a possible super El Niño and a weak monsoon links to the ENSO phenomenon, in which El Niño is the warm phase and La Niña the cool phase, both affecting the Indian monsoon.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Toronto, recently in the news during Prime Minister Narendra Modi's visit to Canada, is located on the shore of which one of the following Great Lakes?",
+      "options": [
+        "Lake Superior",
+        "Lake Michigan",
+        "Lake Huron",
+        "Lake Ontario"
+      ],
+      "answer": 3,
+      "explanation": "Toronto is located on the north-western shore of Lake Ontario. The brief mentions Modi's arrival in Toronto for his first Canada visit in over a decade.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Bihu — Assam\n2. Bhangra — Punjab\n3. Chhau — Odisha\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched. Bihu is associated with Assam, Bhangra with Punjab, and Chhau has a major tradition in Odisha (also Jharkhand and West Bengal).",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: India, Australia and Canada launched a trilateral cooperation initiative on artificial intelligence and semiconductors.\nStatement-II: Semiconductor supply chains are highly concentrated geographically, creating resilience concerns.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct, and the concentration of semiconductor supply chains is a key reason for like-minded countries to cooperate on AI and semiconductors, as reported in the December 2026 brief.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Which one of the following countries is to assume the G20 presidency for 2027, following the 2026 Miami summit?",
+      "options": [
+        "India",
+        "United Kingdom",
+        "Brazil",
+        "Saudi Arabia"
+      ],
+      "answer": 1,
+      "explanation": "The 2026 G20 Leaders' Summit in Miami handed over the presidency to the United Kingdom for 2027, with AI guardrails and universal health among its stated priorities.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Election Commission's Special Intensive Revision (SIR) of electoral rolls:\n1. The SIR uses house-to-house verification and data matching.\n2. In West Bengal, about 23 lakh voters were flagged on 'logical discrepancy' grounds such as mismatched father's names.\n3. Electoral rolls are revised under the Representation of the People Act, 1951, and the qualifying date is 1 January.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "Only statement 3 is not correct. Electoral rolls are revised under the Representation of the People Act, 1950, not 1951; statements 1 and 2 reflect the recent West Bengal SIR brief.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "India has pitched a target of 100 GW nuclear capacity by 2047 at the G20. Which one of the following best explains the significance of nuclear energy in India's climate and energy strategy?",
+      "options": [
+        "It is a non-fossil fuel source that can provide baseload power",
+        "It is a renewable source like solar and wind",
+        "It is excluded from India's non-fossil capacity target",
+        "It cannot be used for industrial process heat"
+      ],
+      "answer": 0,
+      "explanation": "Nuclear power is a non-fossil fuel source that can provide baseload electricity, complementing variable renewables. It is not classified as renewable, and it is included in India's non-fossil capacity ambitions.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 10,
+      "question": "The 2026 G20 Leaders' Summit, hosted by the United States near Miami, concluded with the adoption of which one of the following declarations?",
+      "options": [
+        "Doral Declaration",
+        "Miami Declaration",
+        "Florida Declaration",
+        "New Delhi Declaration"
+      ],
+      "answer": 0,
+      "explanation": "The summit at Doral near Miami closed with the Doral Declaration and handed the presidency to the United Kingdom for 2027.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Fifth Schedule and the Panchayats (Extension to Scheduled Areas) Act, 1996:\n1. The Fifth Schedule governs the administration of Scheduled Areas in states other than Assam, Meghalaya, Tripura and Mizoram.\n2. PESA, 1996 extended Part IX of the Constitution to Fifth Schedule areas.\n3. The Gram Sabha is central to decisions on land, minor minerals and minor forest produce under PESA.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct. The Fifth Schedule covers Scheduled Areas outside the four Sixth Schedule states, PESA extended Part IX to those areas, and it strengthens the Gram Sabha's role over land, minor minerals and minor forest produce.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "The US President publicly urges the Federal Reserve to cut interest rates, while the Fed signals further hikes. This situation is best seen as a test of which one of the following principles?",
+      "options": [
+        "Fiscal dominance",
+        "Central bank independence",
+        "Inflation targeting",
+        "Open market operations"
+      ],
+      "answer": 1,
+      "explanation": "The brief on US Fed rate hikes despite Trump pressure illustrates the principle of central bank independence, under which monetary policy decisions are meant to be insulated from short-term political pressure.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "At the Miami G20 Summit, Prime Minister Narendra Modi proposed three initiatives. Which one of the following was among them?",
+      "options": [
+        "A global minimum corporate tax",
+        "Transparency in credit ratings",
+        "A binding global AI treaty",
+        "A global carbon tax"
+      ],
+      "answer": 1,
+      "explanation": "PM Modi proposed initiatives on deregulation to promote enterprise, transparency in credit ratings, and faster cross-border remittances. The other options were not among the three.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "India proposed a G20 initiative on clean cooking fuels. Which one of the following best describes the health-environment rationale for promoting clean cooking fuels?",
+      "options": [
+        "Reducing household air pollution from solid biomass",
+        "Increasing sulphur dioxide emissions",
+        "Promoting coal use in households",
+        "Reducing nuclear waste"
+      ],
+      "answer": 0,
+      "explanation": "Clean cooking fuels reduce household air pollution caused by burning solid biomass, with benefits for health and the environment. The brief mentions India's G20 pitch on clean cooking fuels.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "The Monetary Policy Committee of the Reserve Bank of India, which sets the policy repo rate, has how many members?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "answer": 2,
+      "explanation": "The MPC is a six-member body constituted in 2016, chaired by the RBI Governor, who has a casting vote. The brief on retail inflation breaching the tolerance band refers to the MPC's mandate.",
+      "topic": "Economy"
+    }
+  ]
+}
