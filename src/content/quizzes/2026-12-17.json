@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T04:37:33.199Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-17",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the 84th Constitutional Amendment:\n1. It froze the number of Lok Sabha seats allotted to each State on the basis of the 1971 census.\n2. The freeze was extended by the 87th Amendment, which used the 2001 census for readjustment of constituencies within States without changing State-wise seat totals.\n3. The 84th Amendment provided for 33 per cent reservation for women in the Lok Sabha.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The 84th Amendment froze State-wise Lok Sabha seat allocation on the 1971 census until 2026, and the 87th Amendment extended this using the 2001 census for intra-State readjustment. Women's reservation in the Lok Sabha was provided by the 106th Constitutional Amendment Act, 2023, not the 84th.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the India–European Union Free Trade Agreement signed in December 2026:\n1. India secured immediate duty-free access for about 93 per cent of its exports to the EU by value.\n2. India joined the EU's Horizon Europe research and innovation programme.\n3. The agreement was signed on the sidelines of the G20 Summit in Miami.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The brief notes that about 93% of Indian exports by value gain duty-free access and that India joined Horizon Europe. The India–EU FTA was signed on 16 December 2026, not at the G20 Summit in Miami.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding the Yarlung Tsangpo–Brahmaputra river system:\n1. The Yarlung Tsangpo enters India as the Siang/Dihang in Arunachal Pradesh.\n2. India and China have a formal water-sharing treaty on the Brahmaputra.\n3. A 2002 MoU provides for flood-season hydrological data on the Brahmaputra and Sutlej.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "All three",
+        "Only two",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 3 are correct. India and China have no water-sharing treaty on the Brahmaputra; cooperation rests on the 2002 MoU for flood-season hydrological data.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Asansol, recently in the news after a coal mine explosion, is located in which one of the following districts of West Bengal?",
+      "options": [
+        "Purba Bardhaman",
+        "Bankura",
+        "Birbhum",
+        "Paschim Bardhaman"
+      ],
+      "answer": 3,
+      "explanation": "The brief identifies Asansol/Chinakuri colliery in Paschim Bardhaman district, within the Raniganj coalfield belt.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of traditional theatre/performance forms and their States:\n1. Tamasha — Maharashtra\n2. Bhavai — Gujarat\n3. Jatra — West Bengal\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "All three",
+        "Only two",
+        "Only one",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "All three pairs are correctly matched: Tamasha is associated with Maharashtra, Bhavai with Gujarat, and Jatra with West Bengal.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: Methane accumulation is a principal explosion hazard in underground coal mines.\nStatement-II: Methane is a greenhouse gas.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 1,
+      "explanation": "Both statements are true: methane accumulation is a principal explosion hazard in underground coal mines, and methane is a greenhouse gas. However, being a greenhouse gas does not explain why it is an explosion hazard.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "At the 2026 G20 Summit, which one of the following countries rejected the declaration, citing climate silence and trade measures?",
+      "options": [
+        "Canada",
+        "Mexico",
+        "Brazil",
+        "Argentina"
+      ],
+      "answer": 2,
+      "explanation": "The brief states that Brazil rejected the G20 declaration, citing climate silence and trade measures.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding coal mine safety in India:\n1. The Directorate General of Mines Safety (DGMS) works under the Ministry of Coal.\n2. Methane accumulation is a principal explosion hazard in underground coal mines.\n3. The National Disaster Management Authority is chaired by the Prime Minister and was constituted under the Disaster Management Act, 2005.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 only"
+      ],
+      "answer": 3,
+      "explanation": "DGMS is the statutory mine safety authority under the Ministry of Labour and Employment, not the Ministry of Coal. Statements 2 and 3 are correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "The Strait of Hormuz, recently in the news after an attack on a vessel, is approximately how wide at its narrowest point?",
+      "options": [
+        "21 nautical miles",
+        "11 nautical miles",
+        "51 nautical miles",
+        "101 nautical miles"
+      ],
+      "answer": 0,
+      "explanation": "The brief notes that the Strait of Hormuz is about 21 nautical miles wide at its narrowest point and links the Persian Gulf with the Gulf of Oman.",
+      "topic": "Geography"
+    },
+    {
+      "id": 10,
+      "question": "Horizon Europe, recently in the news in the context of the India–EU FTA, is which one of the following?",
+      "options": [
+        "EU's common currency",
+        "EU's research and innovation funding programme",
+        "EU's defence alliance",
+        "EU's climate fund"
+      ],
+      "answer": 1,
+      "explanation": "Horizon Europe is the EU's €93.5 billion research and innovation programme, which India joined as part of the deepening partnership.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding judicial review in India:\n1. Article 13 declares that laws inconsistent with Fundamental Rights are void.\n2. Article 32, which empowers the Supreme Court to issue writs, is itself a Fundamental Right.\n3. Article 226 empowers High Courts to issue writs only for the enforcement of Fundamental Rights.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Articles 13 and 32 are correctly described. Article 226 is wider than Article 32: High Courts can issue writs not only for Fundamental Rights but also for other legal rights.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding foreign portfolio investment (FPI):\n1. FPI is volatile foreign investment in financial assets.\n2. FPI outflows can weaken the rupee and widen current account deficit pressure.\n3. FPI is a component of foreign direct investment (FDI).\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "FPI is distinct from FDI; it refers to investment in financial assets and can be volatile. Outflows can pressure the rupee and the current account.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The India–EU Free Trade Agreement signed in December 2026 covers a combined market of about two billion people. Approximately what share of global GDP does this combined market represent?",
+      "options": [
+        "One-quarter",
+        "One-fifth",
+        "One-tenth",
+        "One-half"
+      ],
+      "answer": 0,
+      "explanation": "The brief states that the combined India–EU market covers about two billion people and roughly a quarter of global GDP.",
+      "topic": "Economy"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the United Nations Convention to Combat Desertification (UNCCD):\n1. It is one of the three Rio Conventions.\n2. Its Conference of the Parties (COP) is its decision-making body.\n3. India is not a party to the UNCCD.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "UNCCD is one of the three Rio Conventions and its COP is the decision-making body. India is a party to the UNCCD, so statement 3 is incorrect.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following best describes the power of judicial review?",
+      "options": [
+        "Power of Parliament to amend the Constitution",
+        "Power of the President to grant pardons",
+        "Power of the Comptroller and Auditor General to audit accounts",
+        "Power of courts to review legislative and executive actions for constitutional validity"
+      ],
+      "answer": 3,
+      "explanation": "Judicial review is the power of courts to examine the constitutional validity of legislative and executive actions.",
+      "topic": "Polity & Governance"
+    }
+  ]
+}

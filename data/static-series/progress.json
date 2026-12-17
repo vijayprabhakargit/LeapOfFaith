@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-16T03:29:29.505Z",
+  "updatedAt": "2026-12-17T04:28:19.689Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -132,28 +132,34 @@
       "lessonId": "geo-india-2",
       "unitId": "geo-india-physiography",
       "date": "2026-12-16"
+    },
+    {
+      "lessonId": "geo-india-3",
+      "unitId": "geo-india-physiography",
+      "date": "2026-12-17"
     }
   ],
   "current": {
     "unitId": "geo-india-physiography",
-    "lessonId": "geo-india-3"
+    "lessonId": "geo-india-4"
   },
   "lastHandoff": {
-    "date": "2026-12-16",
-    "lessonId": "geo-india-2",
+    "date": "2026-12-17",
+    "lessonId": "geo-india-3",
     "covered": [
-      "Formation of the Himalaya by the India–Eurasia collision (Tethys, drift, folding) and the Indus–Tsangpo Suture Zone as the line of junction; the range as a young fold mountain system still rising at about 5 cm/year.",
-      "The four north–south divisions — Trans-Himalaya, Greater Himalaya (Himadri), Lesser Himalaya (Himachal), Shiwaliks — with their heights, rock types, characteristic ranges, valleys and hill stations; Duns between Shiwaliks and Lesser Himalaya.",
-      "The thrust faults: MCT, MBT and MFT, and their role as earthquake sources.",
-      "Named ranges: Karakoram, Ladakh, Zanskar, Pir Panjal, Dhauladhar, Nag Tibba, Mussoorie, Mahabharat.",
-      "Syntaxial bends at Nanga Parbat and Namcha Barwa, and why they matter (compression, seismicity, river gorges).",
-      "Major passes and their strategic significance: Karakoram, Zoji La, Banihal, Rohtang, Shipki La, Lipulekh, Mana, Niti, Nathu La, Jelep La, Se La, Bomdi La, Diphu.",
-      "Karewas: lacustrine deposits of the Kashmir Valley, saffron at Pampore, fossil archive, erosion and construction fragility.",
-      "Glacial features and glaciers (Siachen, Gangotri, Yamunotri, Zemu, Milam, Pindari), glacial landforms and GLOFs (Kedarnath 2013, Sikkim 2023); antecedent drainage and gorges.",
-      "Himalayan climate: orographic rainfall, rain shadow and cold deserts (Ladakh, Zanskar, Spiti, Kinnaur), the range as a climatic divide, and altitudinal vegetation zonation up to the bugyals.",
-      "Ecological and strategic significance; hazards — earthquakes (Kangra 1905, Bihar–Nepal 1934, Assam 1950, Uttarkashi 1991, Chamoli 1999, Kashmir 2005, Sikkim 2011, Nepal 2015), landslides, cloudbursts, subsidence (Joshimath), and the sustainable-development debate."
+      "Formation of the Indo-Gangetic-Brahmaputra plain as a filled foredeep fed by Himalayan sediment, picking up the sediment story from Lesson 26.",
+      "Extent and divisions of the plain: 2,400 km long, 240–320 km wide, roughly seven lakh sq km; Punjab plains, Ganga plain, Brahmaputra valley.",
+      "The four alluvial belts — Bhabar (8–16 km, porous, streams sink), Terai (marshy, streams re-emerge, wildlife reserves), Bangar (older alluvium, kankar, higher terrace), Khadar (newer alluvium, flood-renewed, most fertile).",
+      "Doabs and their names: Bist, Bari, Rachna, Chaj; the Ganga–Yamuna doab.",
+      "Why the plain is India's granary: deep renewed alluvium, canal and tubewell water, flat relief, Green Revolution concentration in Punjab–Haryana–western UP; the plain as India's transport corridor; its costs — floods (Kosi, Brahmaputra), waterlogging, salinisation, falling water tables.",
+      "The Peninsular Plateau as ancient, stable, worn-down Gondwana crust tilted east; Deccan Trap fissure eruptions around 66 million years ago, basalt up to 2 km thick, and the black soil (regur) it yields.",
+      "Central Highlands (Malwa, Bundelkhand, Baghelkhand, Chota Nagpur) and Deccan Plateau (Maharashtra, Karnataka with Malnad and Maidan, Telangana).",
+      "Chota Nagpur as mineral storehouse — geological reasons plus the named mineral belts (Jharia, Bokaro, Raniganj, Noamundi, Bailadila, Balaghat, Panchpatmali, Singhbhum, Koderma, Jaduguda).",
+      "Hill ranges: Aravalli (Guru Shikhar, Delhi Ridge), Vindhya, Satpura (Dhupgarh, Amarkantak), Ajanta, Kaimur, Maikal, Rajmahal, Garo-Khasi-Jaintia, Mikir.",
+      "Western Ghats versus Eastern Ghats — continuity, height, passes (Thal, Bhor, Pal), the Palghat Gap, Anamudi, Arma Konda, the Nilgiris junction, and the consequences for river length, deltas and rain shadow.",
+      "Synthesis: plain as engine of food and people, plateau as engine of minerals and energy; steel towns at the ore-coal-water junction; environmental and social strains including the Niyamgiri parallel."
     ],
-    "next": "The Plains and the Plateau: India's Two Engines — Indo-Gangetic-Brahmaputra plain: formation, divisions (Bhabar, Terai, Bangar, Khadar); doabs; Peninsular Plateau: Deccan Trap, Central Highlands, Deccan Plateau, Chota Nagpur; Eastern and Western Ghats; hill ranges (Aravalli, Vindhya, Satpura, Ajanta, etc.); mineral wealth; why the plain is India's granary.",
-    "notes": "Three new figures built for this lesson. 'himalayan-cross-section' shows the four belts with ITSZ/MCT/MBT/MFT marked and karewas flagged — reuse it for any question on Himalayan divisions, thrusts, or Duns. 'himalayan-passes-map' is a schematic arc with the two syntaxial bends, thirteen passes and four rivers — reuse it for pass-and-state matching, strategic geography, or boundary questions. 'rain-shadow-diagram' explains orographic rainfall and the cold desert — reuse it for monsoon mechanics, climate divides, or Ladakh/Spiti questions. Callbacks paid: the Siliguri Corridor and Aksai Chin were referenced from Lesson 25's map work, and the 'india-location-map' figure remains reusable for the northern frontier. Deliberately untouched and still available for later lessons: the full monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting; the Schaefer 1946 freezer experiment and Mount Greylock flight (cloud physics and weather modification); and the Deccan Trap and peninsular geology, which belong to the plateau lesson. The plain/plateau lesson should open by picking up the sediment story where this lesson left it — the Himalayan rivers as the suppliers of the Indo-Gangetic alluvium."
+    "next": "Coasts and Islands: India's Maritime Edge — Western and Eastern coastal plains; Malabar, Konkan, Kanara; Coromandel, Northern Circars; deltas (Mahanadi, Godavari, Krishna, Kaveri); lagoons (Chilika, Pulicat); estuaries vs deltas; Andaman and Nicobar; Lakshadweep; coral reefs; mangroves; coastal erosion and cyclones.",
+    "notes": "Three new figures built for this lesson. 'plain-cross-section' shows the Shiwaliks, the four alluvial belts and the water table dipping under the Bhabar and rising in the Terai — reuse it for any question on alluvial belts, floodplain land use, groundwater or the Bhabar–Terai distinction. 'peninsular-sketch' is a schematic peninsula with the Aravalli, Vindhya, Satpura, Deccan Trap, Chota Nagpur and both Ghats drawn with different line styles — reuse it for mineral-belt questions, Ghats comparisons, or river-origin questions. 'two-engines' is a plain-versus-plateau comparison panel — reuse it for any answer needing a balanced conclusion on regional development. Callbacks paid: the lesson opens by picking up the sediment story exactly where Lesson 26 left it (Himalayan rivers as the suppliers of the Indo-Gangetic alluvium), and the rain-shadow idea is deliberately flagged forward to the monsoon lesson. Deliberately untouched and still available for later lessons: the full monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting, the Schaefer 1946 freezer experiment and Mount Greylock flight, and all coastal landforms. The next lesson should open by picking up the peninsular rivers where they reach the sea — the contrast between deltas in the east and estuaries and lagoons in the west is the hinge."
   }
 }

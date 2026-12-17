@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 26 / 347 lessons complete.
-**Next up:** The Plains and the Plateau: India's Two Engines (`geo-india-3`) — Geography, lesson 3 of 5.
+**Progress:** 27 / 347 lessons complete.
+**Next up:** Coasts and Islands: India's Maritime Edge (`geo-india-4`) — Geography, lesson 4 of 5.
 
 ## Subjects
 
-- **Geography** — 26/60 lessons (15 units)
+- **Geography** — 27/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -76,14 +76,14 @@ _Geography — Oceanography and ocean-atmosphere interaction_
 - [x] Ocean Relief, Temperature and Salinity (`geo-oceans-1`) — 2026-12-13
 - [x] Currents, Tides and Upwelling (`geo-oceans-2`) — 2026-12-14
 
-### India: The Land We Inherited — 2/5 · in progress
+### India: The Land We Inherited — 3/5 · in progress
 
 _Geography — India: location, physiography and drainage_
 
 - [x] India: Location, Extent and Neighbourhood (`geo-india-1`) — 2026-12-15
 - [x] The Himalayas: The Youngest, Highest Wall (`geo-india-2`) — 2026-12-16
-- [ ] The Plains and the Plateau: India's Two Engines (`geo-india-3`) — **next**
-- [ ] Coasts and Islands: India's Maritime Edge (`geo-india-4`)
+- [x] The Plains and the Plateau: India's Two Engines (`geo-india-3`) — 2026-12-17
+- [ ] Coasts and Islands: India's Maritime Edge (`geo-india-4`) — **next**
 - [ ] India's Rivers: Himalayan and Peninsular (`geo-india-5`)
 
 ### The Monsoon: India's Annual Gamble — 0/3 · not started
