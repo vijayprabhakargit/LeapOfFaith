@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:07:15.065Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2026-12-18",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989:\n1. The Act was amended in 2018 to insert Section 18A, which bars anticipatory bail and preliminary enquiry in cases under the Act.\n2. The Supreme Court recently granted interim protection from arrest to a journalist booked under the Act on a complaint by a Delhi Police officer.\n3. The Supreme Court can grant such interim protection only after a charge-sheet has been filed in the case.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Section 18A, inserted by the 2018 amendment, bars anticipatory bail and preliminary enquiry under the SC/ST (PoA) Act, and the Supreme Court recently granted interim protection to a journalist booked under it. Statement 3 is wrong: the Court can grant interim protection in pending matters, including at the pre-charge-sheet stage.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the India–European Union Free Trade Agreement signed in December 2026:\n1. The agreement covers about €180 billion in annual bilateral trade.\n2. It includes a €500 million climate support package for India.\n3. Indian pharmaceutical exports secured intellectual property safeguards under the agreement.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct: the India–EU FTA covers roughly €180 billion in annual trade and carries a €500 million climate support package, while Indian pharma exports obtained IP safeguards. The trap is assuming that EU carbon-related regulations fully neutralise the tariff gains — they can offset them, but that does not make these statements false.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. The Supreme Court has barred construction across the Ganga floodplains and directed satellite surveillance to monitor violations.\n2. The Delhi High Court directed the removal of encroachments from Yamuna Zone 'O' and sought a proposal to make the active floodplain a Green Zone.\n3. Floodplains increase flood risk by obstructing the natural flow of a river.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 reflect the recent judicial orders on the Ganga and Yamuna. Statement 3 is wrong: floodplains are ecologically sensitive zones that absorb monsoon peaks and reduce flood risk, rather than increase it.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Golan Heights, recently in the news after Israeli artillery fire struck a UN position, is a plateau that Israel occupied in 1967 from which one of the following countries?",
+      "options": [
+        "Lebanon",
+        "Jordan",
+        "Syria",
+        "Egypt"
+      ],
+      "answer": 2,
+      "explanation": "The Golan Heights is a strategically located plateau captured by Israel from Syria in the 1967 Six-Day War. Reports of Israeli artillery hitting a UN position in southern Syria/Golan Heights, killing peacekeepers, brought the area into the news.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of classical dance forms and their States:\n1. Sattriya — Assam\n2. Manipuri — Manipur\n3. Mohiniyattam — Kerala\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three pairs are correctly matched: Sattriya is the classical dance form of Assam, Manipuri of Manipur, and Mohiniyattam of Kerala. A common trap is to shift Mohiniyattam to Tamil Nadu or to confuse Sattriya with a folk form.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: India's defence modernisation roadmap for the next two years has moved unmanned systems, missiles and artificial intelligence to the front of the acquisition queue.\nStatement-II: The Defence Acquisition Procedure (DAP) 2020 places 'Buy (Indian-IDDM)' at the top of the acquisition priority order.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 1,
+      "explanation": "Both statements are factually correct — the roadmap has been reordered towards drones, missiles and AI, and DAP 2020 does rank 'Buy (Indian-IDDM)' first. However, the priority order among procurement categories does not explain why unmanned systems and AI have been moved up, so Statement-II does not explain Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "UN peacekeepers killed when Israeli artillery struck a UN position in southern Syria/Golan Heights, as recently reported, belonged to which one of the following countries?",
+      "options": [
+        "India",
+        "Bangladesh",
+        "Indonesia",
+        "Nepal"
+      ],
+      "answer": 3,
+      "explanation": "Reports said Nepalese peacekeepers were killed when Israeli artillery hit a UN position in southern Syria/Golan Heights; Israel described the fire as inadvertent. Initial accounts differed on the toll, with later reports putting it at four.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the G20:\n1. The G20 comprises 19 countries plus the European Union and, since 2023, the African Union.\n2. G20 decisions are taken by consensus and are legally binding on all member countries.\n3. India hosted the G20 Leaders' Summit in 2023.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statement 2 is not correct: G20 decisions are taken by consensus but are not legally binding. Statements 1 and 3 are correct — the G20 has 21 members after the African Union's admission in 2023, and India hosted the 2023 summit.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "A merchant vessel is attacked while transiting the Strait of Hormuz, off the coast of Oman. Under the United Nations Convention on the Law of the Sea (UNCLOS), which one of the following best describes the navigational right available to foreign ships in such a strait used for international navigation?",
+      "options": [
+        "Innocent passage, which the coastal State may suspend at will",
+        "Transit passage, which cannot be suspended by the coastal State",
+        "Archipelagic sea lanes passage, available only to archipelagic States",
+        "Freedom of navigation subject to the prior consent of the coastal State"
+      ],
+      "answer": 1,
+      "explanation": "UNCLOS provides for transit passage through straits used for international navigation, a right that cannot be suspended by the coastal State — unlike innocent passage in the territorial sea. The recent attack off Oman, in which Indian seafarers were among the casualties, underlined the strategic importance of the Strait of Hormuz.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 10,
+      "question": "The Framework of India's Climate Finance Taxonomy, released in December 2026, was brought out by which one of the following?",
+      "options": [
+        "Department of Economic Affairs, Ministry of Finance",
+        "Ministry of Environment, Forest and Climate Change",
+        "NITI Aayog",
+        "Reserve Bank of India"
+      ],
+      "answer": 0,
+      "explanation": "The Department of Economic Affairs, Ministry of Finance, released the Framework of India's Climate Finance Taxonomy, which provides a common classification of what counts as climate-aligned finance, helping curb greenwashing and guide green capital.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements:\n1. The Election Commission of India is a constitutional body established under Article 324 of the Constitution.\n2. The Chief Election Commissioner can be removed by the President at any time on the advice of the Council of Ministers.\n3. The Election Commission of India superintends, directs and controls the preparation of electoral rolls.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 3 are correct: the ECI is a constitutional body under Article 324 and is charged with the superintendence, direction and control of electoral rolls. Statement 2 is wrong — the CEC can be removed only in the manner and on the grounds applicable to a Supreme Court judge, not at the pleasure of the Council of Ministers.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding agricultural price policy in India:\n1. Minimum Support Price is announced for 22 mandated crops on the recommendation of the Commission for Agricultural Costs and Prices.\n2. MSP is a price assurance and not a legal right enforceable in courts.\n3. India's import dependence on pulses has been a sensitive issue in its recent trade negotiations.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct: MSP covers 22 mandated crops on CACP recommendations and is a price assurance rather than a legal entitlement, and pulse imports — including duty-free Canadian lentils and yellow peas under the India–Canada CEPA — have been a sensitive issue in trade talks.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Consider the following statements:\n1. The Speaker of a State Legislative Assembly can order the removal of strangers from the House.\n2. Article 194 provides that the powers, privileges and immunities of a State legislature shall be such as may from time to time be defined by the legislature by law.\n3. The privileges of State legislatures are codified in a statute enacted by Parliament.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Statements 1 and 2 are correct: the Speaker may order removal of strangers, and Article 194 mirrors Article 105 on legislative privileges. Statement 3 is wrong — legislative privileges in India are not codified by Parliament; they continue as they existed before the 44th Amendment until the legislature defines them. The recent breach of the Chhattisgarh Assembly by protesters raised questions of legislative privilege and security.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding India's climate commitments:\n1. India's updated Nationally Determined Contribution targets a 45 per cent reduction in the emissions intensity of GDP from 2005 levels by 2030.\n2. India's updated NDC targets 50 per cent installed non-fossil fuel capacity by 2030.\n3. India has committed to achieving net-zero emissions by 2070.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct and form the core of India's updated NDC and long-term climate strategy, which the newly released Climate Finance Taxonomy framework is intended to help finance.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following best explains the strategic importance of critical minerals, in the context of the India–Canada agreements signed in December 2026?",
+      "options": [
+        "They are the largest source of India's export earnings",
+        "They are essential inputs for clean energy, defence and electronics technologies",
+        "They are used only in nuclear reactors",
+        "They are found only in Canada"
+      ],
+      "answer": 1,
+      "explanation": "Critical minerals such as lithium, cobalt and rare earths are essential inputs for clean energy, defence and electronics technologies, which is why India has been signing cooperation agreements — including with Canada — to secure supply chains. The other options are absolute or factually wrong.",
+      "topic": "Economy"
+    }
+  ]
+}

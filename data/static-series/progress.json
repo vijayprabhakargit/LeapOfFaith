@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-17T04:28:19.689Z",
+  "updatedAt": "2026-12-18T03:05:45.209Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -137,29 +137,32 @@
       "lessonId": "geo-india-3",
       "unitId": "geo-india-physiography",
       "date": "2026-12-17"
+    },
+    {
+      "lessonId": "geo-india-4",
+      "unitId": "geo-india-physiography",
+      "date": "2026-12-18"
     }
   ],
   "current": {
     "unitId": "geo-india-physiography",
-    "lessonId": "geo-india-4"
+    "lessonId": "geo-india-5"
   },
   "lastHandoff": {
-    "date": "2026-12-17",
-    "lessonId": "geo-india-3",
+    "date": "2026-12-18",
+    "lessonId": "geo-india-4",
     "covered": [
-      "Formation of the Indo-Gangetic-Brahmaputra plain as a filled foredeep fed by Himalayan sediment, picking up the sediment story from Lesson 26.",
-      "Extent and divisions of the plain: 2,400 km long, 240–320 km wide, roughly seven lakh sq km; Punjab plains, Ganga plain, Brahmaputra valley.",
-      "The four alluvial belts — Bhabar (8–16 km, porous, streams sink), Terai (marshy, streams re-emerge, wildlife reserves), Bangar (older alluvium, kankar, higher terrace), Khadar (newer alluvium, flood-renewed, most fertile).",
-      "Doabs and their names: Bist, Bari, Rachna, Chaj; the Ganga–Yamuna doab.",
-      "Why the plain is India's granary: deep renewed alluvium, canal and tubewell water, flat relief, Green Revolution concentration in Punjab–Haryana–western UP; the plain as India's transport corridor; its costs — floods (Kosi, Brahmaputra), waterlogging, salinisation, falling water tables.",
-      "The Peninsular Plateau as ancient, stable, worn-down Gondwana crust tilted east; Deccan Trap fissure eruptions around 66 million years ago, basalt up to 2 km thick, and the black soil (regur) it yields.",
-      "Central Highlands (Malwa, Bundelkhand, Baghelkhand, Chota Nagpur) and Deccan Plateau (Maharashtra, Karnataka with Malnad and Maidan, Telangana).",
-      "Chota Nagpur as mineral storehouse — geological reasons plus the named mineral belts (Jharia, Bokaro, Raniganj, Noamundi, Bailadila, Balaghat, Panchpatmali, Singhbhum, Koderma, Jaduguda).",
-      "Hill ranges: Aravalli (Guru Shikhar, Delhi Ridge), Vindhya, Satpura (Dhupgarh, Amarkantak), Ajanta, Kaimur, Maikal, Rajmahal, Garo-Khasi-Jaintia, Mikir.",
-      "Western Ghats versus Eastern Ghats — continuity, height, passes (Thal, Bhor, Pal), the Palghat Gap, Anamudi, Arma Konda, the Nilgiris junction, and the consequences for river length, deltas and rain shadow.",
-      "Synthesis: plain as engine of food and people, plateau as engine of minerals and energy; steel towns at the ore-coal-water junction; environmental and social strains including the Niyamgiri parallel."
+      "India's coastline length (about 7,516 km including islands), the nine coastal states and four coastal Union Territories, and Gujarat's longest coastline.",
+      "The western coastal plain as narrow and submerged, the eastern coastal plain as wide and emergent; the two causes — the position of the Western and Eastern Ghats, and submergence versus emergence — with the NCERT Dwaraka example.",
+      "Coastal nomenclature: Kutch–Kathiawar, Konkan, Kanara (Uttara and Dakshina Kannada), Malabar on the west; Utkal, Northern Circars, Coromandel on the east.",
+      "Ports and the submergence link: natural harbours on the indented west (Kandla, Mumbai, Mormugao, New Mangalore, Kochi) versus the artificial or silt-prone east (Chennai, Haldia, with Visakhapatnam as the natural exception).",
+      "Deltas (Mahanadi, Godavari, Krishna, Kaveri, plus the Ganga–Brahmaputra) versus estuaries (Narmada, Tapti, the Kerala rivers), with the rift-valley and submerged-coast explanation.",
+      "Lagoons: Chilika (largest brackish-water lagoon), Pulicat (second largest), Kerala backwaters (Vembanad, Ashtamudi), Kolleru as a freshwater lake.",
+      "Andaman and Nicobar Islands: about 570 islands, Ten Degree Channel, Duncan Passage, Indira Point, the Arakan Yoma extension, the Sunda trench subduction, Barren Island as India's only active volcano, Narcondam dormant.",
+      "Lakshadweep: about 36 coral atolls, roughly ten inhabited, Kavaratti as capital, Nine Degree Channel and Eight Degree Channel.",
+      "Coral reefs (fringing, barrier, atoll; the four Indian reef regions), mangroves (Sundarbans, Bhitarkanika, Coringa, Pichavaram, Muthupet, Gulf of Kachchh, Andamans) and their four functions, coastal erosion (roughly a third of the coastline, NCCR shoreline studies), and cyclone geography with the storm surge as the real killer."
     ],
-    "next": "Coasts and Islands: India's Maritime Edge — Western and Eastern coastal plains; Malabar, Konkan, Kanara; Coromandel, Northern Circars; deltas (Mahanadi, Godavari, Krishna, Kaveri); lagoons (Chilika, Pulicat); estuaries vs deltas; Andaman and Nicobar; Lakshadweep; coral reefs; mangroves; coastal erosion and cyclones.",
-    "notes": "Three new figures built for this lesson. 'plain-cross-section' shows the Shiwaliks, the four alluvial belts and the water table dipping under the Bhabar and rising in the Terai — reuse it for any question on alluvial belts, floodplain land use, groundwater or the Bhabar–Terai distinction. 'peninsular-sketch' is a schematic peninsula with the Aravalli, Vindhya, Satpura, Deccan Trap, Chota Nagpur and both Ghats drawn with different line styles — reuse it for mineral-belt questions, Ghats comparisons, or river-origin questions. 'two-engines' is a plain-versus-plateau comparison panel — reuse it for any answer needing a balanced conclusion on regional development. Callbacks paid: the lesson opens by picking up the sediment story exactly where Lesson 26 left it (Himalayan rivers as the suppliers of the Indo-Gangetic alluvium), and the rain-shadow idea is deliberately flagged forward to the monsoon lesson. Deliberately untouched and still available for later lessons: the full monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting, the Schaefer 1946 freezer experiment and Mount Greylock flight, and all coastal landforms. The next lesson should open by picking up the peninsular rivers where they reach the sea — the contrast between deltas in the east and estuaries and lagoons in the west is the hinge."
+    "next": "India's Rivers: Himalayan and Peninsular — drainage basins; the Indus, Ganga and Brahmaputra systems; the peninsular rivers (Mahanadi, Godavari, Krishna, Kaveri, Narmada, Tapti); perennial versus seasonal flow; antecedent and consequent drainage; water divides; river regimes; interlinking proposals; floods and sediment; and a preview of the Indus Waters Treaty.",
+    "notes": "Three new figures were built for this lesson. 'coastal-map' is a schematic India with the two coastal plains shaded, the four peninsular deltas marked as triangles, Chilika and Pulicat as circles, seven major ports as squares, and both island groups — reuse it for any question on ports, deltas, lagoons or island geography. 'delta-vs-estuary' is the two-panel comparison diagram — reuse it for any answer needing the delta/estuary distinction, including the Narmada–Tapti question. 'coast-profiles' is the submerged-versus-emergent cross-section pair — reuse it for questions on coastal landforms, harbour location or coastal erosion. Callbacks paid: the lesson opens by picking up the peninsular rivers where they reach the sea, exactly as promised at the end of Lesson 27, and the Dwaraka submergence example is taken straight from NCERT. Deliberately untouched and still available for later lessons: the full monsoon onset and withdrawal mechanics, the Madden–Julian Oscillation and monsoon forecasting, the Schaefer 1946 freezer experiment and Mount Greylock flight, and the detailed classification of coastal landforms (sea cliffs, wave-cut platforms, spits, tombolos). The next lesson should open by turning upstream from the river mouths — the delta-versus-estuary contrast established here is the hinge into drainage systems, and the 'coastal-map' figure can be reused to show where each major river system finally discharges."
   }
 }
