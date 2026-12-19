@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:59:45.872Z",
+  "title": "India's Rivers: Himalayan and Peninsular",
+  "subtitle": "Two families of rivers, two calendars, one country — and why the difference decides where India farms, floods and fights.",
+  "readMinutes": 12,
+  "hook": "Last lesson we stood at the coast and watched the peninsular rivers end — some in wide deltas, some in quiet estuaries. Today we do what every geographer secretly loves: we turn around and walk upstream. Follow the Godavari back from its delta near Rajahmundry and you climb for well over a thousand kilometres to a spring at Trimbakeshwar in the Nashik hills. Follow the Ganga back from the Sundarbans and you end at a glacier cave above Gangotri. Same country. Two completely different kinds of river. Understanding why is the whole of this lesson.",
+  "sections": [
+    {
+      "heading": "A River Is a Territory, Not a Line",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is the first idea, and everything else grows out of it. A river is not a line drawn on a map. It is the trunk of a tree. Every stream that feeds it, every slope that sheds its rain into it, every ditch and nullah that eventually finds its way to it — all of that belongs to the river. That whole area is the drainage basin, also called the catchment. The Ganga basin, for instance, covers roughly a quarter of India's land area. When you say 'Ganga', you are not naming a river; you are naming a territory."
+        },
+        {
+          "type": "paragraph",
+          "text": "Basins are separated by higher ground. That boundary — a ridge, a plateau edge, a range — is the water divide. Rain falling a metre to one side of a divide eventually reaches the Bay of Bengal; rain a metre to the other side may reach the Arabian Sea. India's single most consequential divide is the Western Ghats, which run close to the west coast and decide which way half the peninsula's water will travel. Notice how much follows from that one line: which coast gets the short swift rivers, which gets the long slow ones, and where the deltas form."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's rivers fall into two great families. The Himalayan rivers — the Indus, the Ganga and the Brahmaputra — are born in snow and ice, flow across the youngest and most restless mountains on earth, and carry enormous loads of sediment. The peninsular rivers — the Mahanadi, Godavari, Krishna and Kaveri flowing east, the Narmada and Tapti flowing west — are far older, calmer, and fed almost entirely by rain. Hold that contrast in your head; we will spend the rest of the lesson unpacking it."
+        },
+        {
+          "type": "figure",
+          "figureId": "drainage-basins"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Himalayan Rivers: Young, Deep, Perennial",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "The Indus system",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "The Indus rises in the Trans-Himalaya in Tibet, near Lake Mansarovar, and flows north-west through Ladakh before turning south into Pakistan and finally into the Arabian Sea. Its five great tributaries — the Jhelum, Chenab, Ravi, Beas and Satluj — give Punjab its name: panj ab, five waters. Now look closely at the Satluj. It rises in Tibet, enters India through a high pass, and then cuts clean across the entire Himalayan range in a deep, narrow gorge. A river that slices through a mountain range is telling you something about time. We will come back to that."
+        },
+        {
+          "type": "heading",
+          "text": "The Ganga system",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Two headstreams, the Bhagirathi from the Gangotri glacier and the Alaknanda from the Satopanth side, meet at Devprayag. From that confluence the river is called the Ganga. Its left-bank tributaries come off the Nepal Himalaya — the Ramganga, Gomti, Ghaghara, Gandak and the Kosi, known as the sorrow of Bihar. Its right-bank tributaries come from the peninsular edge — the Yamuna, with the Chambal, Betwa and Ken, and further east the Son. The Ganga finally joins the Brahmaputra in Bangladesh, and together they build the Sundarbans, the largest delta in the world."
+        },
+        {
+          "type": "heading",
+          "text": "The Brahmaputra system",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "The Brahmaputra begins in Tibet as the Tsangpo and runs east for hundreds of kilometres — which surprises students, because we expect a Himalayan river to run south. Then it makes a dramatic hairpin turn around Namcha Barwa and enters India in Arunachal Pradesh as the Siang or Dihang. Joined by the Dibang and the Lohit, it becomes the Brahmaputra in Assam. In Bangladesh it is the Jamuna, and after the Meghna joins it, the Padma. Along the way it carries Majuli, the largest river island in the world — and Majuli has been shrinking for a century."
+        },
+        {
+          "type": "callout",
+          "title": "Why is the Brahmaputra so flood-prone?",
+          "text": "Four reasons stack on top of each other. First, enormous discharge: it drains a huge, extremely wet catchment. Second, an enormous sediment load — among the highest of any river on earth — which builds up the bed and forces the channel to braid into shifting threads. Third, a narrow valley: the river is squeezed between the Himalaya to the north and the Shillong and Mikir hills to the south, so it has nowhere to spread. Fourth, the region is seismically active, and earthquakes can tilt the bed and trigger landslides that dump yet more debris into the channel. Add embankments that trap sediment instead of releasing it, and you have a river that changes its mind every few years.",
+          "tone": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the concept that explains the gorges. An antecedent river is one that existed before the land rose beneath it. As the Himalaya was uplifted, these rivers did not divert — they simply kept cutting downward, maintaining their original course and slicing deep gorges across the rising ranges. The Indus, the Satluj and the Brahmaputra are the classic Indian examples. Contrast this with consequent drainage: streams whose courses are simply following the original slope of the land, like the peninsular rivers running east down the plateau's gentle tilt. Antecedent means the river is older than the mountain; consequent means the river is a product of the slope."
+        },
+        {
+          "type": "figure",
+          "figureId": "antecedent-gorge"
+        }
+      ],
+      "refs": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "heading": "The Peninsular Rivers: Old, Shallow, Seasonal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The peninsular rivers are older than the Himalaya. They have been at work for an unimaginably long time on a stable, hard block of granite, gneiss and basalt. The result is what geographers call a graded profile: a mature, almost lazy course with broad shallow valleys, few waterfalls, and none of the headlong descent you see in the mountains. A Himalayan river is a young athlete; a peninsular river is a seasoned walker who has found a comfortable pace and kept it for millions of years."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why are their basins smaller? Because the peninsular water divide — the Western Ghats — runs very close to the west coast. Rivers flowing west have almost no room to gather tributaries; they are short and swift. The Narmada and the Tapti are the great exceptions, and we will see why in a moment. Rivers flowing east have a long run to the Bay of Bengal, but their basins are bounded by the plateau's own size and by the divides between them. So the Godavari, the largest peninsular river and fondly called the Dakshin Ganga, drains roughly a tenth of India — impressive, but nothing like the Ganga's quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "The east-flowing rivers build deltas: the Mahanadi, the Godavari, the Krishna and the Kaveri. The Godavari rises at Trimbakeshwar in the Nashik hills and crosses Maharashtra, Telangana and Andhra Pradesh. The Krishna rises near Mahabaleshwar and gathers the Bhima, Koyna and Tungabhadra. The Kaveri rises at Talakaveri in the Brahmagiri hills of Kodagu and its delta around Thanjavur is the granary of South India. The Mahanadi rises in the Chhattisgarh hills and reaches the sea near Cuttack."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the west-flowing pair. The Narmada rises at Amarkantak and the Tapti near Multai in Betul district. Both flow west through rift valleys — long, straight, steep-sided troughs formed by faulting, the Narmada between the Vindhya and the Satpura, the Tapti just south of the Satpura. Because a rift valley gives a river a straight, confined channel, and because these rivers reach a submerged coast, they empty into the Gulf of Khambhat as estuaries, not deltas. This is exactly the delta-versus-estuary distinction we met at the coast last lesson — now explained by geology rather than by description."
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "heading": "Two Calendars: Regimes, Sediment and Floods",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A river's regime is simply its pattern of flow through the year. Himalayan rivers are perennial — they flow in every month — because they have two independent sources of water. In summer, snow and glacier melt high in the mountains feeds them. In the monsoon, rain feeds them. That gives them a double peak: a snowmelt rise around June and a monsoon peak around August–September. Peninsular rivers are seasonal. They depend almost entirely on the monsoon, so they have a single sharp peak and a long, lean dry season in which many shrink to a trickle or break into disconnected pools."
+        },
+        {
+          "type": "figure",
+          "figureId": "river-regimes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sediment is the second great difference. Himalayan rivers carry a colossal load because the mountains are young, steep, freshly fractured and seismically active — landslides keep feeding debris into the channels. That sediment builds the great deltas, but it also raises river beds, forces channels to braid, and makes floods more destructive. Peninsular rivers carry far less solid sediment, though more dissolved load, which is why their deltas are smaller and their channels more stable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Put the two together and you can predict floods. The Kosi, the Damodar — once called the sorrow of Bengal — and the Brahmaputra are the classic flood rivers. The mechanism is almost always the same: heavy rain, a channel already choked with sediment, embankments that prevent the river from spreading its load across the floodplain, and then a breach. The flood is not merely too much water; it is too much water in a channel that has been made too narrow."
+        }
+      ],
+      "refs": [
+        1
+      ]
+    },
+    {
+      "heading": "Divides, Disputes and the Idea of Linking Rivers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Learn the divides and half of India's river geography falls into place. Near Ambala lies the divide between the Indus system and the Ganga system. The belt running through the Vindhya and Satpura ranges, near Amarkantak, separates the Ganga system from the peninsular rivers. The Western Ghats separate the east-flowing peninsular rivers from the west-flowing ones. Draw these three lines on a blank map and you have drawn the skeleton of Indian drainage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because basins cross state boundaries, rivers become political. The Kaveri dispute involves Karnataka and Tamil Nadu; the Krishna dispute involves Maharashtra, Karnataka, Telangana and Andhra Pradesh; the Ravi-Beas question involves Punjab and Haryana; the Mahanadi involves Odisha and Chhattisgarh. The constitutional machinery is Article 262, which allows Parliament to bar the courts from adjudicating inter-state river disputes, and the Inter-State River Water Disputes Act, 1956, under which tribunals are constituted."
+        },
+        {
+          "type": "paragraph",
+          "text": "Out of this came the grandest and most contested idea in Indian water policy: interlinking rivers. The National Perspective Plan of 1980 proposed transferring water from surplus basins to deficit ones, and the National Water Development Agency was set up in 1982 to study it. The plan has a Himalayan component and a peninsular component. The Ken–Betwa link, connecting a tributary of the Yamuna in Madhya Pradesh to a tributary of the Betwa in Uttar Pradesh, is the first project to receive approval. Supporters point to drought relief and irrigation; critics point to ecological disruption, enormous cost, displacement, and the awkward fact that a river's surplus in one year may be another year's deficit."
+        },
+        {
+          "type": "callout",
+          "title": "A preview: the Indus Waters Treaty",
+          "text": "One river system deserves a flag of its own. The Indus and its tributaries were partitioned in 1960 by the Indus Waters Treaty, brokered by the World Bank and signed by Nehru and Ayub Khan. The treaty allotted the three eastern rivers — Ravi, Beas and Satluj — largely to India, and the three western rivers — Indus, Jhelum and Chenab — largely to Pakistan, with limited permitted Indian use on the western rivers. A Permanent Indus Commission administers it. We will return to this in a later lesson; for now, simply note that a river can be divided by a treaty the way a country is divided by a border.",
+          "tone": "note"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "drainage-basins",
+      "kind": "map",
+      "title": "India's major river systems and water divides",
+      "caption": "Notice three things. First, the Himalayan rivers (thick accent lines) all begin near the top edge and run enormous distances. Second, the peninsular rivers (thin lines) fan out eastward from the Western Ghats, except the Narmada and Tapti, which run west. Third, the dashed lines are the divides: the Ganga–peninsular divide near Amarkantak, and the Western Ghats divide that decides which coast each peninsular river reaches.",
+      "alt": "Schematic map of India showing the Indus, Ganga and Brahmaputra systems in the north, the Mahanadi, Godavari, Krishna and Kaveri flowing east, the Narmada and Tapti flowing west, and two dashed water divides.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 470' role='img' aria-label='Schematic map of India showing major river systems and water divides'><rect x='0' y='0' width='640' height='470' fill='var(--paper-2)'/><g transform='translate(70,25)'><path d='M 215 55 L 265 72 L 315 92 L 365 102 L 415 112 L 452 138 L 438 172 L 425 200 L 432 240 L 418 300 L 398 352 L 368 398 L 342 392 L 322 348 L 300 298 L 276 250 L 242 214 L 202 226 L 186 196 L 196 158 L 176 128 L 186 92 Z' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='2'/><polyline points='250,78 218,70 200,100 190,140 176,172' fill='none' stroke='var(--accent)' stroke-width='3'/><polyline points='262,96 230,112 205,132 190,150' fill='none' stroke='var(--accent)' stroke-width='2'/><polyline points='285,100 300,128 325,150 355,168 385,185 412,198' fill='none' stroke='var(--accent)' stroke-width='3'/><polyline points='272,118 300,142 330,162 358,172' fill='none' stroke='var(--accent)' stroke-width='2'/><polyline points='418,118 402,140 392,162 398,182 415,196 425,200' fill='none' stroke='var(--accent)' stroke-width='3'/><polyline points='305,198 275,208 245,214 215,220' fill='none' stroke='var(--ink)' stroke-width='2'/><polyline points='310,214 280,224 250,230' fill='none' stroke='var(--ink)' stroke-width='2'/><polyline points='352,232 380,246 405,256' fill='none' stroke='var(--ink)' stroke-width='2'/><polyline points='300,252 338,272 378,290 405,300' fill='none' stroke='var(--ink)' stroke-width='2'/><polyline points='296,286 330,306 368,326 400,336' fill='none' stroke='var(--ink)' stroke-width='2'/><polyline points='316,342 346,356 376,366' fill='none' stroke='var(--ink)' stroke-width='2'/><polyline points='230,196 290,200 350,206 410,214' fill='none' stroke='var(--muted)' stroke-width='2' stroke-dasharray='6 5'/><polyline points='300,250 312,300 326,350 344,392' fill='none' stroke='var(--muted)' stroke-width='2' stroke-dasharray='6 5'/><text x='132' y='108' font-size='11' fill='var(--ink)'>Indus</text><text x='212' y='104' font-size='10' fill='var(--ink)'>Satluj</text><text x='330' y='140' font-size='11' fill='var(--ink)'>Ganga</text><text x='282' y='158' font-size='10' fill='var(--ink)'>Yamuna</text><text x='428' y='152' font-size='10' fill='var(--ink)'>Brahmaputra</text><text x='248' y='200' font-size='10' fill='var(--ink)'>Narmada</text><text x='252' y='242' font-size='10' fill='var(--ink)'>Tapti</text><text x='388' y='234' font-size='10' fill='var(--ink)'>Mahanadi</text><text x='348' y='266' font-size='10' fill='var(--ink)'>Godavari</text><text x='338' y='302' font-size='10' fill='var(--ink)'>Krishna</text><text x='348' y='352' font-size='10' fill='var(--ink)'>Kaveri</text><text x='232' y='188' font-size='9' fill='var(--muted)'>Ganga-Peninsular divide</text><text x='352' y='330' font-size='9' fill='var(--muted)'>Western Ghats divide</text><line x1='0' y1='425' x2='30' y2='425' stroke='var(--accent)' stroke-width='3'/><text x='38' y='429' font-size='11' fill='var(--ink)'>Himalayan rivers</text><line x1='180' y1='425' x2='210' y2='425' stroke='var(--ink)' stroke-width='2'/><text x='218' y='429' font-size='11' fill='var(--ink)'>Peninsular rivers</text><line x1='360' y1='425' x2='390' y2='425' stroke='var(--muted)' stroke-width='2' stroke-dasharray='6 5'/><text x='398' y='429' font-size='11' fill='var(--ink)'>Water divide</text><text x='0' y='450' font-size='10' fill='var(--muted)'>Schematic only - not to scale</text></g></svg>"
+    },
+    {
+      "id": "river-regimes",
+      "kind": "chart",
+      "title": "Two river regimes through the year",
+      "caption": "Read the two curves against each other. The Himalayan river (left) has two humps: a snowmelt rise around June and a bigger monsoon peak around September. The peninsular river (right) has one sharp spike in August-September and then falls away to almost nothing from January to May. That single difference explains why north Indian canals run all year while peninsular tanks and reservoirs must store the monsoon.",
+      "alt": "Two line graphs comparing monthly discharge: the Himalayan river shows a double peak from snowmelt and monsoon, while the peninsular river shows a single sharp monsoon peak and a long dry season.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' role='img' aria-label='Comparison of Himalayan and peninsular river flow regimes through the year'><rect x='0' y='0' width='800' height='400' fill='var(--paper-2)'/><text x='60' y='36' font-size='14' fill='var(--ink)'>Himalayan rivers: two peaks</text><line x1='60' y1='300' x2='380' y2='300' stroke='var(--ink)' stroke-width='1.5'/><line x1='60' y1='80' x2='60' y2='300' stroke='var(--ink)' stroke-width='1.5'/><text x='18' y='200' font-size='11' fill='var(--muted)' transform='rotate(-90 18 200)'>Discharge</text><polyline points='60,275 86,270 113,258 140,240 166,215 193,185 220,195 246,150 273,118 300,165 326,220 353,255' fill='none' stroke='var(--accent)' stroke-width='3'/><text x='176' y='176' font-size='10' fill='var(--accent)'>snowmelt</text><text x='262' y='108' font-size='10' fill='var(--accent)'>monsoon</text><text x='60' y='316' font-size='10' fill='var(--muted)'>J</text><text x='84' y='316' font-size='10' fill='var(--muted)'>F</text><text x='110' y='316' font-size='10' fill='var(--muted)'>M</text><text x='137' y='316' font-size='10' fill='var(--muted)'>A</text><text x='163' y='316' font-size='10' fill='var(--muted)'>M</text><text x='190' y='316' font-size='10' fill='var(--muted)'>J</text><text x='217' y='316' font-size='10' fill='var(--muted)'>J</text><text x='243' y='316' font-size='10' fill='var(--muted)'>A</text><text x='270' y='316' font-size='10' fill='var(--muted)'>S</text><text x='297' y='316' font-size='10' fill='var(--muted)'>O</text><text x='323' y='316' font-size='10' fill='var(--muted)'>N</text><text x='350' y='316' font-size='10' fill='var(--muted)'>D</text><text x='440' y='36' font-size='14' fill='var(--ink)'>Peninsular rivers: one sharp peak</text><line x1='440' y1='300' x2='760' y2='300' stroke='var(--ink)' stroke-width='1.5'/><line x1='440' y1='80' x2='440' y2='300' stroke='var(--ink)' stroke-width='1.5'/><polyline points='440,290 466,292 493,293 520,292 546,288 573,250 600,190 626,130 653,122 680,200 706,265 733,285' fill='none' stroke='var(--ink)' stroke-width='3'/><text x='600' y='112' font-size='10' fill='var(--ink)'>monsoon peak</text><text x='462' y='282' font-size='10' fill='var(--muted)'>dry season</text><text x='440' y='316' font-size='10' fill='var(--muted)'>J</text><text x='464' y='316' font-size='10' fill='var(--muted)'>F</text><text x='490' y='316' font-size='10' fill='var(--muted)'>M</text><text x='517' y='316' font-size='10' fill='var(--muted)'>A</text><text x='543' y='316' font-size='10' fill='var(--muted)'>M</text><text x='570' y='316' font-size='10' fill='var(--muted)'>J</text><text x='597' y='316' font-size='10' fill='var(--muted)'>J</text><text x='623' y='316' font-size='10' fill='var(--muted)'>A</text><text x='650' y='316' font-size='10' fill='var(--muted)'>S</text><text x='677' y='316' font-size='10' fill='var(--muted)'>O</text><text x='703' y='316' font-size='10' fill='var(--muted)'>N</text><text x='730' y='316' font-size='10' fill='var(--muted)'>D</text><text x='60' y='360' font-size='10' fill='var(--muted)'>Schematic hydrographs - not to scale</text></svg>"
+    },
+    {
+      "id": "antecedent-gorge",
+      "kind": "diagram",
+      "title": "Antecedent drainage: a river older than the mountain",
+      "caption": "Follow the accent line. The river enters from the left, and every time the ground rises into a range, the river does not divert around it — it cuts a narrow gorge straight through. The dashed ground profile shows the ranges; the notches are the gorges. This is what the Indus, the Satluj and the Brahmaputra do across the Himalaya.",
+      "alt": "Cross-section showing a river cutting narrow gorges straight through three rising Himalayan ranges, illustrating antecedent drainage.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 340' role='img' aria-label='Cross-section of an antecedent river cutting gorges through rising Himalayan ranges'><rect x='0' y='0' width='800' height='340' fill='var(--paper-2)'/><text x='40' y='30' font-size='14' fill='var(--ink)'>The river existed first; the mountains rose under it</text><path d='M 40 240 L 110 235 L 145 105 L 152 148 L 168 148 L 175 100 L 205 205 L 240 205 L 265 90 L 272 138 L 288 138 L 295 85 L 325 200 L 360 200 L 385 80 L 392 128 L 408 128 L 415 75 L 445 195 L 480 195 L 510 145 L 545 155 L 585 230 L 645 250 L 760 255' fill='none' stroke='var(--ink)' stroke-width='2'/><path d='M 40 232 L 110 228 L 145 150 L 152 150 L 168 150 L 175 145 L 205 198 L 240 198 L 265 140 L 272 140 L 288 140 L 295 135 L 325 193 L 360 193 L 385 130 L 392 130 L 408 130 L 415 125 L 445 188 L 480 188 L 510 178 L 545 188 L 585 232 L 645 248 L 760 252' fill='none' stroke='var(--accent)' stroke-width='3'/><text x='140' y='132' font-size='9' fill='var(--muted)'>gorge</text><text x='262' y='120' font-size='9' fill='var(--muted)'>gorge</text><text x='382' y='110' font-size='9' fill='var(--muted)'>gorge</text><text x='60' y='290' font-size='11' fill='var(--ink)'>Trans-Himalaya</text><text x='230' y='290' font-size='11' fill='var(--ink)'>Great Himalaya</text><text x='370' y='290' font-size='11' fill='var(--ink)'>Lesser Himalaya</text><text x='560' y='290' font-size='11' fill='var(--ink)'>Shivalik and plains</text><text x='40' y='325' font-size='10' fill='var(--muted)'>Cross-section - not to scale</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The night the Kosi changed its address",
+    "body": "The Kosi does not stay put. In August 2008, after days of heavy rain, the eastern Kosi embankment — built precisely to pin the river down — breached near Kusaha, just inside Nepal. The river did what rivers do when you cage them: it took a channel it had abandoned roughly two centuries earlier, sweeping east across Supaul, Saharsa, Madhepura and Araria. Over a thousand villages were submerged, and the new course was visible from space. The lesson is uncomfortable for engineers and useful for students: a river in the plains is not a fixed line but a moving body of water and sediment. The Kosi, the sorrow of Bihar, has shifted its channel across north Bihar many times in recorded history."
+  },
+  "exam": {
+    "prelims": [
+      "Which is India's largest river basin? The Ganga basin, covering roughly a quarter of the country's area. The Godavari is the largest peninsular basin, at about a tenth.",
+      "Antecedent drainage: the Indus, Satluj and Brahmaputra existed before the Himalaya rose and cut deep gorges across the ranges instead of diverting. Consequent drainage simply follows the original slope.",
+      "The Narmada and Tapti are the only major peninsular rivers flowing west, through rift valleys, and they form estuaries rather than deltas because of the rift setting and the submerged coast.",
+      "Himalayan rivers are perennial because they are fed by both snowmelt and monsoon rain, giving a double peak; peninsular rivers are seasonal, with a single monsoon peak and a long dry season.",
+      "Water divides to memorise: Ambala between the Indus and Ganga systems; the Vindhya-Satpura belt near Amarkantak between the Ganga system and the peninsular rivers; the Western Ghats between east-flowing and west-flowing peninsular rivers.",
+      "Nicknames: Kosi is the sorrow of Bihar, Damodar the sorrow of Bengal, Godavari the Dakshin Ganga, and the Kaveri delta the granary of South India."
+    ],
+    "mains": [
+      "The Himalayan and peninsular rivers of India differ not merely in their source but in their entire hydrological behaviour. Discuss with reference to river regime, sediment load and the landforms each produces.",
+      "Examine the ecological and federal challenges posed by India's river-interlinking proposals. How far can the Ken-Betwa link serve as a template for the National Perspective Plan?"
+    ],
+    "keyTerms": [
+      {
+        "term": "Drainage basin",
+        "meaning": "The entire area drained by a river and its tributaries; also called the catchment."
+      },
+      {
+        "term": "Water divide",
+        "meaning": "The ridge or high ground separating two adjacent drainage basins."
+      },
+      {
+        "term": "Antecedent drainage",
+        "meaning": "A river that predates the uplift of the land and maintains its course by cutting gorges as the land rises; e.g. Indus, Satluj, Brahmaputra."
+      },
+      {
+        "term": "Consequent drainage",
+        "meaning": "Streams whose courses simply follow the original slope of the land, such as the east-flowing peninsular rivers."
+      },
+      {
+        "term": "Perennial river",
+        "meaning": "A river that flows throughout the year, fed by both snowmelt and rainfall; typical of the Himalaya."
+      },
+      {
+        "term": "River regime",
+        "meaning": "The pattern of a river's flow and volume through the annual cycle."
+      },
+      {
+        "term": "Braided channel",
+        "meaning": "A channel divided into multiple shifting threads by heavy sediment deposition, as in the Brahmaputra."
+      },
+      {
+        "term": "Interlinking of rivers",
+        "meaning": "The proposal, under the 1980 National Perspective Plan, to transfer water from surplus to deficit basins via canals and reservoirs."
+      }
+    ]
+  },
+  "recap": [
+    "A river is a territory: the drainage basin is the unit, and water divides are the boundaries between basins.",
+    "Himalayan rivers (Indus, Ganga, Brahmaputra) are young, deep, sediment-heavy and perennial, with a double peak from snowmelt and monsoon.",
+    "Peninsular rivers (Mahanadi, Godavari, Krishna, Kaveri eastward; Narmada and Tapti westward) are old, shallow, seasonal and rain-fed, with smaller basins because the Western Ghats divide runs close to the west coast.",
+    "Antecedent rivers are older than the mountains they cut through; consequent rivers merely follow the land's original slope.",
+    "The Narmada and Tapti flow through rift valleys and form estuaries, not deltas — the geological explanation for last lesson's coastal observation.",
+    "Basins cross state borders, so rivers become disputes; the interlinking idea and the Indus Waters Treaty are the two big institutional consequences."
+  ],
+  "nextUp": "We have spent five lessons on the land — its mountains, plains, plateau, coasts and rivers. But none of it would look the way it does without one enormous, seasonal, atmospheric event. Next time we ask the question that every Indian asks in June: why does the wind reverse? We will look at the classical explanation of differential heating, the migration of the Inter-Tropical Convergence Zone, the Tibetan Plateau acting as a giant heat pump, the subtropical jet streams, the Somali jet, the Mascarene High, and the two branches of the monsoon over the Arabian Sea and the Bay of Bengal. Then onset and withdrawal, the monsoon trough, the break monsoon, active and weak phases, and how ENSO and the Indian Ocean Dipole tilt the odds. Bring your map of India's rivers — you will need it, because the monsoon is what fills them.",
+  "references": [
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+      "kind": "official"
+    },
+    {
+      "label": "Survey of India",
+      "href": "https://surveyofindia.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Himalayas",
+      "href": "https://en.wikipedia.org/wiki/Himalayas",
+      "kind": "wiki"
+    },
+    {
+      "label": "Deccan Plateau",
+      "href": "https://en.wikipedia.org/wiki/Deccan_Plateau",
+      "kind": "wiki"
+    },
+    {
+      "label": "Ganges",
+      "href": "https://en.wikipedia.org/wiki/Ganges",
+      "kind": "wiki"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-india-physiography",
+    "unitTitle": "India: The Land We Inherited",
+    "lessonId": "geo-india-5",
+    "lessonNumber": 5,
+    "lessonCount": 5,
+    "seriesLessonNumber": 29,
+    "syllabusNode": "Geography — India: location, physiography and drainage"
+  },
+  "handoff": {
+    "covered": [
+      "Drainage basin and water divide as the organising concepts; India's two river families.",
+      "Himalayan systems: Indus (with Jhelum, Chenab, Ravi, Beas, Satluj), Ganga (Bhagirathi-Alaknanda at Devprayag; left-bank Ramganga, Gomti, Ghaghara, Gandak, Kosi; right-bank Yamuna with Chambal, Betwa, Ken, and the Son), and Brahmaputra (Tsangpo, hairpin at Namcha Barwa, Siang/Dihang, Dibang and Lohit, Jamuna and Padma in Bangladesh, Majuli).",
+      "Peninsular rivers: Mahanadi, Godavari (Dakshin Ganga, Trimbakeshwar), Krishna (Mahabaleshwar), Kaveri (Talakaveri, Thanjavur delta), plus the west-flowing Narmada (Amarkantak) and Tapti (Multai) through rift valleys, forming estuaries.",
+      "Antecedent versus consequent drainage, with the Indus, Satluj and Brahmaputra as the classic antecedent examples.",
+      "Perennial versus seasonal regimes, the double peak versus single peak, sediment loads, braiding, and the flood mechanism (Kosi, Damodar, Brahmaputra).",
+      "Water divides: Ambala (Indus-Ganga), Amarkantak belt (Ganga-peninsular), Western Ghats (east-flowing versus west-flowing).",
+      "Inter-state river disputes, Article 262 and the Inter-State River Water Disputes Act 1956; the 1980 National Perspective Plan, NWDA 1982, and the Ken-Betwa link as the first approved project.",
+      "A preview only of the Indus Waters Treaty 1960 (World Bank brokered, Nehru and Ayub Khan, eastern rivers to India, western rivers largely to Pakistan, Permanent Indus Commission)."
+    ],
+    "next": "The Monsoon Mechanism: Why the Wind Reverses — classical and modern explanations; differential heating; ITCZ migration; the Tibetan Plateau heat pump; jet streams; the Somali jet; the Mascarene High; the Bay of Bengal and Arabian Sea branches; onset and withdrawal; the monsoon trough; break monsoon; active and weak phases; ENSO and IOD links.",
+    "notes": "Three new figures were built. 'drainage-basins' is the schematic India map with Himalayan rivers in accent, peninsular rivers in ink, and two dashed divides — reuse it for any question on river systems, basins, deltas or water divides. 'river-regimes' is the two-panel hydrograph — reuse it for any answer on perennial versus seasonal flow, irrigation, reservoir storage or drought. 'antecedent-gorge' is the cross-section of a river cutting gorges through rising ranges — reuse it for antecedent drainage, Himalayan river origins, or the Indus/Satluj/Brahmaputra gorge question. Callbacks paid: the lesson opens by turning upstream from the delta-versus-estuary contrast established in Lesson 28, and the Narmada-Tapti estuary point is explicitly tied back to it. Deliberately untouched and still available for later lessons: the full Indus Waters Treaty detail and its current renegotiation debate, the complete interlinking project list beyond Ken-Betwa, the detailed classification of drainage patterns (dendritic, trellis, radial, centripetal), and the whole monsoon mechanism. The next lesson should open by asking what fills these rivers — the monsoon — and the 'river-regimes' figure can be reused there to show how the monsoon pulse translates into discharge."
+  }
+}

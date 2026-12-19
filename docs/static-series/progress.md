@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 28 / 347 lessons complete.
-**Next up:** India's Rivers: Himalayan and Peninsular (`geo-india-5`) — Geography, lesson 5 of 5.
+**Progress:** 29 / 347 lessons complete.
+**Next up:** The Monsoon Mechanism: Why the Wind Reverses (`geo-india-1-monsoon`) — Geography, lesson 1 of 3.
 
 ## Subjects
 
-- **Geography** — 28/60 lessons (15 units)
+- **Geography** — 29/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -76,7 +76,7 @@ _Geography — Oceanography and ocean-atmosphere interaction_
 - [x] Ocean Relief, Temperature and Salinity (`geo-oceans-1`) — 2026-12-13
 - [x] Currents, Tides and Upwelling (`geo-oceans-2`) — 2026-12-14
 
-### India: The Land We Inherited — 4/5 · in progress
+### India: The Land We Inherited — 5/5 · ✓ complete
 
 _Geography — India: location, physiography and drainage_
 
@@ -84,13 +84,13 @@ _Geography — India: location, physiography and drainage_
 - [x] The Himalayas: The Youngest, Highest Wall (`geo-india-2`) — 2026-12-16
 - [x] The Plains and the Plateau: India's Two Engines (`geo-india-3`) — 2026-12-17
 - [x] Coasts and Islands: India's Maritime Edge (`geo-india-4`) — 2026-12-18
-- [ ] India's Rivers: Himalayan and Peninsular (`geo-india-5`) — **next**
+- [x] India's Rivers: Himalayan and Peninsular (`geo-india-5`) — 2026-12-19
 
 ### The Monsoon: India's Annual Gamble — 0/3 · not started
 
 _Geography — Indian monsoon, climate regions and climate hazards_
 
-- [ ] The Monsoon Mechanism: Why the Wind Reverses (`geo-india-1-monsoon`)
+- [ ] The Monsoon Mechanism: Why the Wind Reverses (`geo-india-1-monsoon`) — **next**
 - [ ] Indian Climate Regions and Rainfall Variability (`geo-india-2-monsoon`)
 - [ ] Droughts, Floods and Climate Hazards (`geo-india-3-monsoon`)
 

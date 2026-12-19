@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T02:01:07.598Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-13",
+  "windowEnd": "2026-12-19",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the veto override process and recent developments in the United States:\n1. In the United States, a presidential veto can be overridden by a two-thirds majority in both chambers of Congress.\n2. The Epstein Files Transparency Act II became law after Congress overrode President Donald Trump's veto.\n3. In India, the President's veto can be overridden by a two-thirds majority in both Houses of Parliament.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "In the US, a two-thirds majority in both the House and Senate is required to override a presidential veto; the Epstein Files Transparency Act II became law after such an override. In India, a Bill returned by the President is passed again by a simple majority, not a two-thirds majority, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding recent liquidity operations of the Reserve Bank of India:\n1. The RBI announced a 28-day Variable Rate Repo (VRR) auction under the Liquidity Adjustment Facility for ₹1,00,000 crore in December 2026.\n2. A Variable Rate Repo auction injects liquidity into the banking system.\n3. RBI Governor Malhotra said a rate cut is off the table for now but there is no preset path.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct. The RBI announced a 28-day VRR auction for ₹1,00,000 crore with reversal on January 18, 2027; VRR injects liquidity; and Governor Malhotra ruled out a rate cut for now while saying there is no preset path.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding India's Climate Finance Taxonomy:\n1. A climate finance taxonomy provides a common classification for economic activities and investments that are climate-aligned.\n2. It is intended to help curb greenwashing and guide capital towards climate objectives.\n3. India's Climate Finance Taxonomy framework was released in December 2026.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three are correct. A climate finance taxonomy classifies climate-aligned activities and helps curb greenwashing; India's framework was released in December 2026.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Kerch Strait, recently in the news after Ukrainian strikes on a bridge, connects the Black Sea to which one of the following?",
+      "options": [
+        "Sea of Azov",
+        "Aegean Sea",
+        "Caspian Sea",
+        "Sea of Marmara"
+      ],
+      "answer": 0,
+      "explanation": "The Kerch Strait connects the Black Sea to the Sea of Azov and separates Crimea from Russia's Taman Peninsula. The Montreux Convention governs transit through the Bosphorus and Dardanelles, not the Kerch Strait.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of tribal communities and their predominantly associated States:\n1. Santhal — Jharkhand\n2. Gond — Chhattisgarh\n3. Toda — Kerala\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The Santhal are predominantly associated with Jharkhand and the Gond with Chhattisgarh, but the Toda are primarily associated with Tamil Nadu, not Kerala.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The Tejas Mk1A variant adds an AESA radar and beyond-visual-range missile capability over the Mk1.\nStatement-II: An AESA radar uses electronically scanned arrays rather than a single mechanically steered antenna.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both are correct. The Mk1A's AESA radar and BVR capability are improvements over the Mk1, and AESA uses electronically scanned arrays, which explains the radar upgrade.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "India and Germany, both marking 75 years of diplomatic ties, are members of the G4, which seeks permanent seats in which one of the following?",
+      "options": [
+        "World Trade Organization",
+        "UN Security Council",
+        "International Monetary Fund",
+        "World Bank"
+      ],
+      "answer": 1,
+      "explanation": "The G4 comprises India, Brazil, Germany and Japan and seeks permanent seats in an expanded UN Security Council.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding recent US sanctions actions:\n1. The US recently designated two Indian entities for allegedly facilitating trade in Iranian petroleum products.\n2. The action was taken under the US's secondary sanctions framework, which can apply to non-US persons.\n3. The US embargo on Cuba dates back to 1990.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 3 only",
+        "3 only"
+      ],
+      "answer": 3,
+      "explanation": "Statements 1 and 2 are correct; the US designated Aacen Shipping Agencies and U.M. Khona and Co. under secondary sanctions. Statement 3 is incorrect because the US embargo on Cuba dates back to 1962, not 1990.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "Indian exporters gain duty-free access to the EU under the recent FTA, but EU carbon-related regulations could offset these gains. Which one of the following best describes such regulations?",
+      "options": [
+        "A ban on imports from countries that do not have a carbon tax",
+        "A carbon border adjustment mechanism that imposes carbon costs on imports of carbon-intensive goods",
+        "A subsidy for EU producers that use fossil fuels",
+        "A tariff exemption for all climate-aligned goods"
+      ],
+      "answer": 1,
+      "explanation": "The EU's carbon border adjustment mechanism (CBAM) imposes carbon costs on imports of carbon-intensive goods, which can offset tariff gains for Indian exporters.",
+      "topic": "Economy"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following best describes a 'continuing resolution' in the US federal budget process?",
+      "options": [
+        "A permanent appropriation act passed after the fiscal year ends",
+        "A presidential veto of a budget bill",
+        "A constitutional amendment requiring a balanced budget",
+        "A temporary funding measure to keep agencies operating when regular appropriations are not enacted"
+      ],
+      "answer": 3,
+      "explanation": "A continuing resolution is a stopgap funding measure that extends federal agency budgets for a limited period when regular appropriations are not enacted, as in the recent US funding bill.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Fifth Schedule of the Constitution:\n1. The President may declare an area as a Scheduled Area under the Fifth Schedule.\n2. The Governor of a state with Scheduled Areas has to submit an annual report to the President on the administration of such areas.\n3. The Tribes Advisory Council is constituted by the President for each state having Scheduled Areas.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The President declares Scheduled Areas and the Governor submits an annual report to the President. The Tribes Advisory Council is constituted by the Governor, not the President, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding the India–Canada economic partnership:\n1. Canada has committed to invest $250 billion in India over 15 years under the proposed CEPA.\n2. The commitment is modelled on the investment arrangement in the India–EFTA TEPA, which carries a $100 billion pledge over 15 years.\n3. A UPI linkage between India and Canada has been finalised, with critical minerals and potash identified as priority areas.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correct. Commerce and Industry Minister Piyush Goyal announced the $250 billion Canadian investment pledge over 15 years, modelled on the India–EFTA TEPA, with a UPI linkage finalised and critical minerals and potash as priorities.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Consider the following statements regarding methane in underground coal mines:\n1. Methane is explosive in air at roughly 5–15% concentration.\n2. Safety lamps in underground coal mines are designed to detect methane and prevent ignition.\n3. Methane is a greenhouse gas with a higher global warming potential than carbon dioxide over a 100-year period.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "All three are correct. Methane (firedamp) is explosive at roughly 5–15% in air, safety lamps detect it, and methane has a much higher 100-year global warming potential than carbon dioxide.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 14,
+      "question": "iDEX, recently in the news in the context of India's defence modernisation, is implemented by which one of the following?",
+      "options": [
+        "Defence Research and Development Organisation (DRDO)",
+        "Department of Defence Production, Ministry of Defence",
+        "Defence Innovation Organisation, a not-for-profit company established by HAL and BEL",
+        "Indian Space Research Organisation (ISRO)"
+      ],
+      "answer": 2,
+      "explanation": "iDEX (Innovations for Defence Excellence) is implemented by the Defence Innovation Organisation, a not-for-profit company established by HAL and BEL.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 15,
+      "question": "Japan, recently in the news for a new security strategy, has approved a record defence spending plan of approximately how much?",
+      "options": [
+        "66.3 trillion yen",
+        "6.63 trillion yen",
+        "663 billion yen",
+        "66.3 billion yen"
+      ],
+      "answer": 0,
+      "explanation": "Japan under Prime Minister Sanae Takaichi approved a record 66.3 trillion-yen defence spending plan as part of its new security strategy.",
+      "topic": "International Relations"
+    }
+  ]
+}
