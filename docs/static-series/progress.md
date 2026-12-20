@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 29 / 347 lessons complete.
-**Next up:** The Monsoon Mechanism: Why the Wind Reverses (`geo-india-1-monsoon`) — Geography, lesson 1 of 3.
+**Progress:** 30 / 347 lessons complete.
+**Next up:** Indian Climate Regions and Rainfall Variability (`geo-india-2-monsoon`) — Geography, lesson 2 of 3.
 
 ## Subjects
 
-- **Geography** — 29/60 lessons (15 units)
+- **Geography** — 30/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -86,12 +86,12 @@ _Geography — India: location, physiography and drainage_
 - [x] Coasts and Islands: India's Maritime Edge (`geo-india-4`) — 2026-12-18
 - [x] India's Rivers: Himalayan and Peninsular (`geo-india-5`) — 2026-12-19
 
-### The Monsoon: India's Annual Gamble — 0/3 · not started
+### The Monsoon: India's Annual Gamble — 1/3 · in progress
 
 _Geography — Indian monsoon, climate regions and climate hazards_
 
-- [ ] The Monsoon Mechanism: Why the Wind Reverses (`geo-india-1-monsoon`) — **next**
-- [ ] Indian Climate Regions and Rainfall Variability (`geo-india-2-monsoon`)
+- [x] The Monsoon Mechanism: Why the Wind Reverses (`geo-india-1-monsoon`) — 2026-12-20
+- [ ] Indian Climate Regions and Rainfall Variability (`geo-india-2-monsoon`) — **next**
 - [ ] Droughts, Floods and Climate Hazards (`geo-india-3-monsoon`)
 
 ### India's Natural Ledger: Soil, Forest, Water, Minerals — 0/4 · not started

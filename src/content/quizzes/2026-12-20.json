@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:22:57.772Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2026-12-20",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Uniform Civil Code (UCC):\n1. Article 44 of the Constitution directs the State to endeavour to secure a UCC throughout the territory of India.\n2. Article 44 is a Directive Principle of State Policy and is non-justiciable.\n3. The Supreme Court in Shah Bano Begum v. Mohd. Ahmed Khan (1985) directed the Union Government to enact a UCC within one year.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Article 44 is a non-justiciable Directive Principle directing the State to endeavour to secure a UCC. In Shah Bano, the Supreme Court made observations on the need for a UCC but did not direct its enactment within one year, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding India's trade agreements:\n1. A Comprehensive Economic Partnership Agreement (CEPA) generally covers goods, services and investment.\n2. An Economic Cooperation and Trade Agreement (ECTA) is narrower than a CEPA and typically does not include an investment chapter.\n3. The EFTA members are Iceland, Liechtenstein, Norway and Switzerland.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "A CEPA is broader than an ECTA and usually includes goods, services and investment. The EFTA comprises Iceland, Liechtenstein, Norway and Switzerland, none of which are EU members.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. The Yamuna is the longest tributary of the Ganga.\n2. The Ganga and Yamuna are perennial rivers.\n3. The Ganga floodplains are ecologically sensitive zones that absorb monsoon peaks and reduce flood risk.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "The Yamuna is the longest tributary of the Ganga, both rivers are perennial, and floodplains perform the ecological function of absorbing monsoon peaks and reducing flood risk. Hence all three statements are correct.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Chinakuri colliery, recently in the news after a mine explosion, is located in which one of the following coalfields?",
+      "options": [
+        "Raniganj",
+        "Jharia",
+        "Korba",
+        "Singrauli"
+      ],
+      "answer": 0,
+      "explanation": "The Chinakuri colliery is located in the Raniganj coalfield in Paschim Bardhaman district, West Bengal. It is operated under Eastern Coalfields Limited.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of tribal communities and their predominantly associated States:\n1. Bhil — Madhya Pradesh\n2. Naga — Nagaland\n3. Munda — Odisha\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The Bhil are predominantly associated with Madhya Pradesh and the Naga with Nagaland, so pairs 1 and 2 are correct. The Munda are predominantly associated with Jharkhand, not Odisha, so pair 3 is incorrectly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: A recent cyber attack on Bank of Maharashtra reportedly siphoned off about ₹92.5 crore with the OTP system compromised.\nStatement-II: One-time passwords are designed to be single-use and time-limited, which reduces the risk of replay attacks.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 1,
+      "explanation": "Both statements are factually correct: the Bank of Maharashtra attack involved a compromised OTP system, and OTPs are designed to be single-use and time-limited. However, the design feature of OTPs does not explain the attack, which points to an implementation or system compromise.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The legislature of Israel, in the news after protests calling for the toppling of the government, is known as which one of the following?",
+      "options": [
+        "Majlis",
+        "Duma",
+        "Cortes",
+        "Knesset"
+      ],
+      "answer": 3,
+      "explanation": "Israel has a unicameral legislature called the Knesset, with 120 members elected through proportional representation. Majlis, Duma and Cortes are legislatures of Iran, Russia and Spain respectively.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding India's trade agreements:\n1. India has a CEPA with the UAE.\n2. India has an ECTA with Australia.\n3. India has a TEPA with the European Union.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "India has a CEPA with the UAE and an ECTA with Australia, so statements 1 and 2 are correct. India's TEPA is with the EFTA, not the European Union, so statement 3 is NOT correct.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "Following a cyber attack on a bank in which the OTP system was compromised, which one of the following is the national nodal agency in India for responding to cyber security incidents?",
+      "options": [
+        "NCIIPC",
+        "CERT-In",
+        "I4C",
+        "NIA"
+      ],
+      "answer": 1,
+      "explanation": "CERT-In, under the Ministry of Electronics and Information Technology, is the national nodal agency for responding to cyber security incidents in India. NCIIPC protects critical information infrastructure, while I4C and NIA have different mandates.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 10,
+      "question": "The recent US designation of two Indian entities over alleged facilitation of Iranian petroleum trade was reported under which one of the following operations?",
+      "options": [
+        "Operation Sentinel",
+        "Operation Inherent Resolve",
+        "Operation Sea Guardian",
+        "Operation Economic Outcast"
+      ],
+      "answer": 3,
+      "explanation": "The US action against Tuticorin-based Aacen Shipping Agencies and Mumbai-based U.M. Khona and Co. was reported under 'Operation Economic Outcast'. The other operations relate to different maritime or military missions.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 11,
+      "question": "Under the National Security Act, 1980, detention may extend up to how long with the approval of an advisory board?",
+      "options": [
+        "Three months",
+        "Six months",
+        "Twelve months",
+        "Twenty-four months"
+      ],
+      "answer": 2,
+      "explanation": "The National Security Act, 1980 permits preventive detention up to 12 months with the approval of an advisory board. This provision was referred to in the context of the Chhattisgarh tribal protests.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "The Consumer Price Index (CPI) inflation data in India is released by which one of the following?",
+      "options": [
+        "Reserve Bank of India",
+        "National Statistical Office under MoSPI",
+        "Commission for Agricultural Costs and Prices",
+        "Ministry of Finance"
+      ],
+      "answer": 1,
+      "explanation": "The Consumer Price Index (CPI) is compiled and released by the National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation. The RBI uses CPI inflation for its flexible inflation-targeting framework.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "At the 2026 G20 Summit in Miami, President Donald Trump rejected binding global regulation on which one of the following?",
+      "options": [
+        "Climate finance",
+        "Trade in critical minerals",
+        "Artificial intelligence",
+        "Migration"
+      ],
+      "answer": 2,
+      "explanation": "At the Miami G20 Summit, President Trump rejected binding global regulation on artificial intelligence, even as other leaders pushed for AI guardrails. The summit concluded with the Doral Declaration and handed the presidency to the UK for 2027.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Which one of the following best describes the ecological function of river floodplains?",
+      "options": [
+        "They increase flood risk by obstructing natural flow",
+        "They store saline water for irrigation",
+        "They prevent groundwater recharge",
+        "They absorb monsoon peaks and reduce flood risk"
+      ],
+      "answer": 3,
+      "explanation": "Floodplains are ecologically sensitive zones that absorb monsoon peaks and reduce flood risk. The Supreme Court and Delhi High Court recently ordered action against encroachments on the Ganga and Yamuna floodplains.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "The Directorate General of Mines Safety (DGMS), the statutory mine-safety regulator in India, is headquartered at which one of the following?",
+      "options": [
+        "Dhanbad",
+        "Ranchi",
+        "Kolkata",
+        "New Delhi"
+      ],
+      "answer": 0,
+      "explanation": "The Directorate General of Mines Safety is headquartered at Dhanbad, Jharkhand. It functions under the Ministry of Labour and Employment and enforces the Mines Act, 1952 and related regulations.",
+      "topic": "Polity & Governance"
+    }
+  ]
+}
