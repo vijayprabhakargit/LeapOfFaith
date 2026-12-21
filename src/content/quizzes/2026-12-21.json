@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T03:32:06.480Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-15",
+  "windowEnd": "2026-12-21",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding women's reservation in India:\n1. The Constitution (106th Amendment) Act, 2023 provides 33% reservation for women in Lok Sabha, State Assemblies and Delhi Assembly.\n2. Women's reservation is linked to delimitation and census and is not yet operational.\n3. The reservation is to be provided for a period of 15 years from the commencement of the amendment.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "The 106th Amendment Act, 2023 provides 33% reservation for women in the Lok Sabha, State Assemblies and Delhi Assembly, and it is linked to delimitation and census, so it is not yet operational. The reservation is for 15 years from commencement, and all three statements are correct. The brief notes the delimitation law challenge and the ongoing women's reservation debate.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the India–US interim trade deal announced in December 2026:\n1. Under the deal, some Indian exports get tariff relief while others face a 17% duty.\n2. Diamonds get preferential access under the deal.\n3. The interim deal is the second phase of a bilateral trade agreement.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The brief states that under the interim deal some Indian exports get tariff relief while others face a 17% duty, and diamonds get preferential access. It is the first phase of a bilateral trade agreement, not the second, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding India's nuclear energy plans:\n1. India has set a target of 100 GW nuclear capacity by 2047.\n2. Nuclear power is a non-fossil fuel source and counts towards India's NDC target of 50% installed non-fossil capacity by 2030.\n3. India's civil nuclear sector has been opened to private participation through recent reforms.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "At the G20, PM Modi pitched a 100 GW nuclear capacity target by 2047, highlighted non-fossil fuel expansion and reforms to attract private participation. Nuclear is a non-fossil source and counts towards the 50% installed non-fossil capacity NDC target, so all three are correct.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Strait of Hormuz, recently in the news after attacks on vessels, connects the Persian Gulf with which one of the following?",
+      "options": [
+        "Red Sea",
+        "Gulf of Oman",
+        "Mediterranean Sea",
+        "Gulf of Aden"
+      ],
+      "answer": 1,
+      "explanation": "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and is a critical global oil chokepoint. The brief notes attacks on vessels in the Strait of Hormuz off Oman.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of martial arts and their predominantly associated States:\n1. Kalaripayattu — Karnataka\n2. Thang-ta — Nagaland\n3. Gatka — Punjab\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Kalaripayattu is associated with Kerala, not Karnataka; Thang-ta is associated with Manipur, not Nagaland; Gatka is associated with Punjab. Hence only one pair is correctly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The US Senate has passed legislation restricting the export of advanced AI chips.\nStatement-II: Advanced AI chips have dual-use applications in military and surveillance systems.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "The brief reports that the US Senate passed AI chip export curbs amid concerns over Chinese access to advanced computing hardware. Advanced AI chips have dual-use military and surveillance applications, which explains why export controls are imposed.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The India–European Union Free Trade Agreement was signed in December 2026 in which one of the following cities?",
+      "options": [
+        "Miami",
+        "New Delhi",
+        "Brussels",
+        "Geneva"
+      ],
+      "answer": 2,
+      "explanation": "The brief states that PM Modi and European leaders gathered in Brussels after the conclusion of the landmark India–EU FTA. The Miami G20 summit was a separate event, making it the main trap.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the recent Delhi court order in a voter-roll case:\n1. A Delhi court directed registration of an FIR against Sonia Gandhi on a complaint alleging her name was on the electoral roll in 1980 before she acquired Indian citizenship.\n2. Under Section 16 of the Representation of the People Act, 1950, a person who is not a citizen of India is not entitled to be registered in an electoral roll.\n3. The Congress welcomed the order and called it a vindication of its stand.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 2 are correct as per the brief and the Representation of the People Act, 1950. The Congress described the order as 'sheer political vendetta', not a vindication, so only statement 3 is NOT correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "Brent crude rises above $90 after attacks on vessels in the Strait of Hormuz and Houthi strikes on Saudi ports. For India, which one of the following is the most direct macroeconomic consequence of such a price rise?",
+      "options": [
+        "Lower import bill",
+        "Appreciation of the rupee",
+        "Decline in freight insurance costs",
+        "Upward pressure on inflation and the current account deficit"
+      ],
+      "answer": 3,
+      "explanation": "India imports a large share of its crude oil, so higher Brent prices raise the import bill, put upward pressure on inflation and widen the current account deficit. The brief links the Hormuz strikes to India's energy-security worries.",
+      "topic": "Economy"
+    },
+    {
+      "id": 10,
+      "question": "India follows a policy of 'de-hyphenation' in its relations with which two of the following?",
+      "options": [
+        "Israel and Palestine",
+        "United States and China",
+        "Russia and Ukraine",
+        "Iran and Saudi Arabia"
+      ],
+      "answer": 0,
+      "explanation": "De-hyphenation refers to India's approach of dealing with Israel and Palestine independently rather than linking the two relationships. The brief on Israel's domestic politics notes India's de-hyphenation approach.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Sixth Schedule of the Constitution:\n1. The Sixth Schedule (Article 244(2)) governs the administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram.\n2. It provides for Autonomous District Councils with legislative, judicial and financial powers.\n3. The Sixth Schedule applies to Scheduled Areas in Chhattisgarh and Jharkhand.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The Sixth Schedule covers tribal areas in Assam, Meghalaya, Tripura and Mizoram and provides for Autonomous District Councils. Chhattisgarh and Jharkhand fall under the Fifth Schedule, not the Sixth, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding India's trade agreements:\n1. The Commerce Ministry is drafting an amendment to the India–UK FTA framework aimed at resolving the dispute over bulk Scotch whisky imports.\n2. India has a Comprehensive Economic Partnership Agreement (CEPA) with the United Kingdom.\n3. A CEPA generally covers goods, services and investment.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The brief notes the Commerce Ministry's amendment to the India–UK FTA framework over bulk Scotch whisky imports, and a CEPA generally covers goods, services and investment. India's agreement with the UK is a CETA, not a CEPA, so statement 2 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Japan's new security strategy and record defence spending plan were approved under which Prime Minister?",
+      "options": [
+        "Fumio Kishida",
+        "Sanae Takaichi",
+        "Yoshihide Suga",
+        "Shigeru Ishiba"
+      ],
+      "answer": 1,
+      "explanation": "The brief states that Japan under Prime Minister Sanae Takaichi approved a new security strategy and a record 66.3 trillion-yen defence spending plan. The other names are former or other Japanese leaders.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "The Chinakuri coal mine, recently in the news after a deadly explosion, is operated by which one of the following?",
+      "options": [
+        "Bharat Coking Coal Limited",
+        "Eastern Coalfields Limited",
+        "Mahanadi Coalfields Limited",
+        "Singareni Collieries Company Limited"
+      ],
+      "answer": 1,
+      "explanation": "The brief identifies the Chinakuri No. 3 mine as belonging to Eastern Coalfields Limited, a Coal India subsidiary, in the Asansol–Raniganj belt. The other companies operate in different coalfields.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Coal India Limited, which operates through subsidiaries such as Eastern Coalfields, was incorporated in which one of the following years?",
+      "options": [
+        "1956",
+        "1991",
+        "2000",
+        "1975"
+      ],
+      "answer": 3,
+      "explanation": "Coal India Limited was incorporated in 1975 and is the world's largest coal-producing company. The brief notes it as the parent of Eastern Coalfields, which operates the Raniganj coalfield.",
+      "topic": "Economy"
+    }
+  ]
+}
