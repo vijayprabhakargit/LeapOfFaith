@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:06:44.979Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-16",
+  "windowEnd": "2026-12-22",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding parliamentary instruments of accountability:\n1. An adjournment motion can be moved only in the Lok Sabha and requires the support of at least 50 members.\n2. An adjournment motion carries an element of censure against the government.\n3. A no-confidence motion must state the reasons for which it is moved.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "An adjournment motion can be moved only in the Lok Sabha, needs the support of at least 50 members and carries an element of censure against the government. A no-confidence motion need not state the reasons for which it is moved, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding India's external sector:\n1. A current account deficit implies that a country's imports of goods, services and transfers exceed its exports of the same.\n2. Foreign portfolio investment is recorded in the capital account of the balance of payments.\n3. A depreciation of the rupee lowers the cost of India's crude oil imports.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "A current account deficit means imports of goods, services and transfers exceed exports, and FPI is recorded in the capital account. A depreciating rupee raises, not lowers, the rupee cost of crude oil imports, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding critical minerals:\n1. Critical minerals are essential inputs for clean energy technologies such as solar panels, wind turbines and electric vehicle batteries.\n2. India has launched a National Critical Mineral Mission to secure domestic and overseas supplies.\n3. India is self-sufficient in its requirements of lithium and cobalt.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Critical minerals are vital for clean energy technologies and India has launched a National Critical Mineral Mission, a priority also pushed at the G20 and in the India–Canada CEPA talks. India remains heavily import-dependent for lithium and cobalt, so statement 3 is incorrect.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Montreux Convention of 1936, often in the news in the context of the Black Sea, governs transit through which one of the following?",
+      "options": [
+        "The Strait of Hormuz",
+        "The Kerch Strait",
+        "The Strait of Malacca",
+        "The Turkish Straits"
+      ],
+      "answer": 3,
+      "explanation": "The Montreux Convention governs commercial and naval transit through the Turkish Straits — the Bosphorus and the Dardanelles — which link the Black Sea to the Mediterranean. The Kerch Strait, connecting the Black Sea to the Sea of Azov, is not covered by it.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of folk dances and their predominantly associated States:\n1. Garba — Gujarat\n2. Lavani — Maharashtra\n3. Yakshagana — Karnataka\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Garba is associated with Gujarat, Lavani with Maharashtra and Yakshagana with Karnataka; all three pairs are correctly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: India and the United States have concluded a submarine rescue arrangement under which their navies will assist each other in the event of a submarine accident at sea.\nStatement-II: Submarine rescue requires specialised external assets such as Deep Submergence Rescue Vessels and rescue modules, which only a few navies possess.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct. Because submarine rescue needs specialised assets such as DSRVs that only a few navies possess, mutual assistance arrangements like the India–US pact are operationally valuable — hence Statement-II explains Statement-I.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Catherine Pollard, recently recommended by the UN Security Council to serve as interim Secretary-General, is a diplomat from which one of the following countries?",
+      "options": [
+        "Ghana",
+        "Guyana",
+        "Norway",
+        "New Zealand"
+      ],
+      "answer": 1,
+      "explanation": "Catherine Pollard, a senior UN official and Guyanese diplomat, was recommended by the UN Security Council as interim, caretaker Secretary-General after months of deadlock among the P5.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Karnataka State Symbols Bill:\n1. It gives statutory recognition and legal protection to the state's flag, emblem and anthem.\n2. Under the proposed law, misuse or disrespect of the state flag attracts a jail term.\n3. The Constitution expressly permits States to adopt their own flags and emblems.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "The Constitution does not expressly provide for State flags or emblems; it is silent on the matter, so statement 3 is not correct. Statements 1 and 2 correctly describe the Karnataka State Symbols Bill.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "The Supreme Court, hearing pleas on the Special Intensive Revision of electoral rolls, asked West Bengal authorities to revisit orders that cut off welfare benefits to persons struck off the rolls. Which one of the following constitutional provisions is most directly engaged by such a direction?",
+      "options": [
+        "Article 19(1)(a) — freedom of speech and expression",
+        "Article 14 — equality before the law and the prohibition of arbitrary State action",
+        "Article 23 — prohibition of traffic in human beings and forced labour",
+        "Article 29 — protection of the interests of minorities"
+      ],
+      "answer": 1,
+      "explanation": "Arbitrary withdrawal of welfare benefits from persons struck off the rolls without due process engages Article 14's guarantee of equality before the law and the prohibition of arbitrary State action. The other Articles deal with speech, forced labour and minority interests respectively.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following best describes the significance of the UN Security Council's recommendation of an interim Secretary-General in 2026?",
+      "options": [
+        "It was the first time the P5 veto was used in the selection of the UN Secretary-General",
+        "It amended the UN Charter to create the office of interim Secretary-General",
+        "It marked the first interim UN head in about 65 years, arising from a deadlock among the P5",
+        "It transferred the appointment power from the General Assembly to the Security Council"
+      ],
+      "answer": 2,
+      "explanation": "The interim appointment of Catherine Pollard was reported as the first interim UN head in about 65 years, arising from P5 deadlock. The Secretary-General is appointed by the General Assembly on the recommendation of the Security Council, and no Charter amendment was involved.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the conclusion of international agreements by India:\n1. International treaties and executive agreements are concluded by the executive and are not ordinarily subject to prior parliamentary ratification.\n2. The Constitution expressly requires the prior approval of Parliament for every international treaty signed by India.\n3. Parliament can scrutinise an executive agreement through debates and its standing committees.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "answer": 3,
+      "explanation": "In India, treaties and executive agreements are concluded by the executive and are not ordinarily subject to prior parliamentary ratification; the Constitution contains no such express requirement. Parliament can nevertheless scrutinise them through debates and committees, so statement 2 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding the impact of a repo rate hike on the Indian corporate sector:\n1. A repo rate hike raises banks' cost of funds, which can transmit into higher lending rates for corporates.\n2. Higher borrowing costs can dampen private capital expenditure.\n3. A repo rate hike directly reduces the fiscal deficit of the Union Government.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "A repo rate hike raises banks' cost of funds and can transmit into higher lending rates, dampening private capital expenditure. It does not directly reduce the Union Government's fiscal deficit, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "Which one of the following was among the stated priorities of the United Kingdom for its G20 presidency in 2027?",
+      "options": [
+        "Nuclear disarmament and outer space governance",
+        "Migration and border security",
+        "Fossil fuel phase-out and carbon pricing",
+        "AI guardrails and universal health"
+      ],
+      "answer": 3,
+      "explanation": "The 2026 G20 Summit at Doral handed the presidency to the United Kingdom for 2027, with AI guardrails and universal health among its stated priorities.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding greenwashing:\n1. Greenwashing refers to misleading claims about the environmental benefits of a product, service or investment.\n2. A climate finance taxonomy helps curb greenwashing by providing a common classification of climate-aligned activities.\n3. Greenwashing is expressly defined and penalised under the Environment (Protection) Act, 1986.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Greenwashing refers to misleading environmental claims, and a climate finance taxonomy helps curb it by classifying climate-aligned activities — the stated purpose of the framework released by the Department of Economic Affairs. Greenwashing is not expressly defined or penalised under the Environment (Protection) Act, 1986, so statement 3 is incorrect.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following best explains the 'most-favoured nation' (MFN) principle in international trade?",
+      "options": [
+        "A country must grant special concessions to its largest trading partner",
+        "A country must grant to all WTO members the same trade advantages it grants to any one of them",
+        "A country must impose identical tariffs on all imports irrespective of origin",
+        "A country must extend preferential treatment only to developing countries"
+      ],
+      "answer": 1,
+      "explanation": "Under the MFN principle, a WTO member must grant to all other members the same trade advantages it grants to any one of them. It does not mean identical tariffs on all imports, nor special treatment for the largest partner.",
+      "topic": "Economy"
+    }
+  ]
+}

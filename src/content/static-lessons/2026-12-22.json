@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:05:58.040Z",
+  "title": "Droughts, Floods and Climate Hazards",
+  "subtitle": "The monsoon is a gamble; this is the ledger of what India loses when the dice fall badly — and the machinery it has built to soften the loss.",
+  "readMinutes": 17,
+  "hook": "India receives roughly 1,170 mm of rain in an average year — more than most of Europe — and yet about one-sixth of its land is officially drought-prone and roughly one-eighth is flood-prone. The same monsoon that drowns Assam can leave Marathwada dry in the same week. Last lesson we learned how the monsoon arrives, where it rains, and how variable that rain is. This lesson is about what happens when the gamble goes wrong, and about the institutions India has built to soften the loss.",
+  "sections": [
+    {
+      "heading": "One Monsoon, Three Droughts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Begin with a definition that sounds like a riddle. Drought is not the absence of rain. It is a deficit relative to what a place normally expects and what its crops, wells and reservoirs need. A 400 mm year in Jaisalmer is an ordinary year; a 400 mm year in Cherrapunji would be a catastrophe. Drought, therefore, is a relationship — between rainfall, demand and timing — and not a number. This is why a national rainfall figure can hide a drought: the all-India seasonal total can sit at minus 10 per cent while Vidarbha is at minus 45 per cent."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first and simplest kind is meteorological drought, and it is the one the India Meteorological Department measures. When the seasonal rainfall over an area falls short of its long-period average by more than 25 per cent, the season is treated as meteorologically drought-affected; a deficit between 26 and 50 per cent is moderate, and beyond 50 per cent it is severe. Notice what this definition does not say. It says nothing about soil, crops, reservoirs or people. It is a rainfall accounting statement, made subdivision by subdivision, and it is the trigger for everything downstream."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hydrological drought is what happens when the deficit reaches the water bodies — reservoirs, lakes, streams and aquifers. It lags meteorological drought by weeks or months, because a catchment is a slow accountant. A poor July shows up in IMD's rainfall map in August, in the Central Water Commission's reservoir storage table in September, in the well hydrographs of Marathwada by December, and in a city's water rationing the following summer. This lag explains why two consecutive bad years are so much worse than one: the second year begins with the soil and the aquifers already overdrawn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agricultural drought is the one that hurts first and is measured last. It exists when soil moisture in the root zone is inadequate during the growing season, so that the crop wilts, stalls or fails. Here timing matters more than the total. A twenty-day dry spell in the last week of July, exactly when kharif sowing and transplanting are due, can wreck a season even if the monsoon ends at 95 per cent of normal. This is why our vocabulary from Lesson 30 matters: late onset, a long break in the monsoon trough, and early withdrawal are three different ways to lose a crop, and none of them appears in the annual total."
+        },
+        {
+          "type": "callout",
+          "title": "Three droughts, three referees",
+          "text": "Meteorological drought is judged by IMD from rainfall; hydrological drought is read by the Central Water Commission and state irrigation departments from reservoir and groundwater data; agricultural drought is assessed by state agriculture departments using soil moisture, crop condition and satellite vegetation indices. Because no single agency owns 'drought', a state can be in agricultural distress while the national rainfall number still looks respectable.",
+          "tone": "note"
+        },
+        {
+          "type": "figure",
+          "figureId": "drought-cascade"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Where India Goes Dry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now open the map. India's drought-prone belt is not random; it is the interior peninsula and the west — exactly the places where the coefficient of variation we drew last lesson runs high. Western Rajasthan and the Thar; Kutch and Saurashtra; Bundelkhand, straddling Uttar Pradesh and Madhya Pradesh; large parts of Madhya Pradesh, Vidarbha and Marathwada; Telangana and Rayalaseema; the interior districts of Karnataka; the Ramanathapuram–Sivaganga belt of Tamil Nadu; and the Kalahandi–Bolangir–Koraput districts of Odisha. Look at what they share: they sit either in the rain shadow of a ghat, or at the far end of the monsoon's journey, or in the zone where the monsoon trough rarely parks."
+        },
+        {
+          "type": "paragraph",
+          "text": "It helps to separate two kinds of drought-proneness. There is chronic aridity — western Rajasthan simply does not receive much rain, ever — and there is recurrent variability, which is the Deccan's problem. Marathwada gets a respectable average; it just cannot be relied upon to get it. The second kind is crueller, because farmers there have invested in a crop plan that assumes the average. Add a third dimension, the shape of the season: a monsoon that withdraws three weeks early is a drought for a rain-fed Deccan farmer even when the June–September total looks respectable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Independent India's first institutional response was the Drought Prone Areas Programme of 1973–74, followed by the Desert Development Programme, both built on the idea that drought is a land-and-water problem to be treated by watershed development rather than a calamity to be relieved. That idea survives in today's watershed and groundwater programmes. But the legal trigger remains with the states: drought is declared by the state government, using the parameters in the Manual for Drought Management — rainfall departure, soil moisture, crop condition from satellite indices, groundwater levels and a set of impact indicators. Because the declaration unlocks relief and compensation, it is also a political act, and it is litigated."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does India take this so seriously? Because for most of its recorded history, a monsoon failure was a famine. The Great Famine of 1876–78, which killed millions across Madras, Bombay and the Deccan, coincided with one of the strongest El Niño events on record and a back-to-back failure of the monsoon. The Famine Commissions of 1880 and 1896–97 responded by writing the famous 'famine codes' — early warning, relief works, gratuitous relief — an early, colonial ancestor of disaster management. The Bengal Famine of 1943 is the necessary corrective to any simple rainfall story: the rain was not the only culprit; war-time procurement, the loss of Burma's rice and the denial of entitlements did much of the killing, as Amartya Sen argued. Famine is an entitlement failure, not merely a harvest failure."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Four Kinds of Flood",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now turn the monsoon up instead of down. A flood is not an abnormality; it is what a river does in a good year. The Ganga–Brahmaputra system carries a colossal volume, and when it spills onto its floodplain it is recharging groundwater and depositing silt — the very processes that made the Indo-Gangetic plain the most fertile large tract on earth. A flood becomes a hazard only when it meets people, property and crops. Keep that in mind, because it changes the policy question from 'how do we stop floods?' to 'how do we live with them?'"
+        },
+        {
+          "type": "paragraph",
+          "text": "River, or fluvial, floods are the slow kind. A large basin — the Ganga, the Brahmaputra, the Mahanadi — takes days to gather its water, so the flood builds over days and can persist for weeks. It is driven by prolonged or repeated rainfall over a huge catchment, and often by several tributaries arriving together. Because the basin is large, the forecaster gets time; because the flood lasts, the damage to standing crops, embankments, roads and houses is enormous."
+        },
+        {
+          "type": "paragraph",
+          "text": "Flash floods are the opposite. In a small, steep catchment — a Himalayan valley, a Western Ghats scarp — rain that falls in one afternoon can be in the bazaar by evening. The lag between rainfall and peak is measured in hours, sometimes less, which is why warning is so hard and deaths so sudden. The Uttarakhand disaster of June 2013, when intense rain and a choked valley turned the Mandakini into a debris-laden torrent around Kedarnath, is the standard Indian example. Cloudbursts, glacial-lake outburst floods and the breaching of landslide-dammed lakes all belong to this family."
+        },
+        {
+          "type": "paragraph",
+          "text": "Coastal floods come from the sea. A cyclone pushes a storm surge ahead of it; if the surge coincides with a high tide and a river in spate, the water has nowhere to go. The Odisha super cyclone of October 1999, which drove a surge several metres high into the coastal districts and killed thousands, remains the reference disaster. Add tsunami — the 2004 Indian Ocean event — and, in the long run, sea-level rise, and you have a hazard that is not about rainfall at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "And then there is the flood that has nothing to do with a river: the urban flood. This is the one that puzzles students, because it happens in ordinary rainfall years. The mechanism is simple. A city paves over its catchment, so rain that used to infiltrate now runs off — often 70 to 80 per cent of it. It builds over its lakes, marshes and nullahs, which were the sponges and the drains. It lays storm-water drains for a design storm of, say, 25 mm an hour and then receives 90 mm an hour. And in Mumbai, a high tide holds the sea at the mouth of the drains so that the city cannot drain at all. On 26 July 2005, Santa Cruz recorded 944 mm in twenty-four hours; the drains were not the whole problem, the land use was. Chennai in 2015 and Bengaluru in 2022 told the same story."
+        },
+        {
+          "type": "figure",
+          "figureId": "flood-hydrograph"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Where India Goes Under",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The National Commission on Floods — the Rashtriya Barh Ayog — reported in 1980 that about 40 million hectares of India's land is flood-prone, of which roughly 32 million hectares is actually inundated in an average year. The distribution is not even. The Ganga–Brahmaputra–Meghna basin accounts for the bulk of it: the Brahmaputra valley in Assam, where the river braids and shifts across a wide bed; eastern Uttar Pradesh and the whole of north Bihar; and West Bengal with the Sundarbans. Then come the deltas — the Mahanadi, Godavari, Krishna and Cauvery — and the Gujarat coast."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why here? Three reasons stack up. First, gradient: a river that falls a few centimetres per kilometre cannot carry a monsoon's load quickly. Second, sediment: the Kosi, the 'sorrow of Bihar', carries so much silt from the Himalaya that it raises its own bed and changes course — it shifted by over a hundred kilometres in 2008 when it breached at Kusaha. Third, timing: in the Himalaya the monsoon peak can coincide with snowmelt, so the river receives two inputs at once."
+        },
+        {
+          "type": "paragraph",
+          "text": "The classic Indian response has been the embankment, and the classic Indian debate is about whether it works. An embankment protects the land behind it — until it does not. It also raises the river's bed between the bunds, so each year the river runs higher than the land it is supposed to be draining, and a breach becomes catastrophic rather than merely damaging. Drainage gets choked, waterlogging spreads, and people settle behind the bund because it feels safe. The alternative, floodplain zoning — keeping the river's natural storage area free of construction — has been recommended since a model bill in 1975 and endorsed by the National Water Policy, yet almost no state has enacted it, because floodplains are precisely where people live."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Reading the River Before It Rises",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is where the monsoon gamble becomes a forecasting problem. India's flood forecasting is a relay with three runners. IMD forecasts the rain. The Central Water Commission, which has been issuing forecasts since 1959, converts rainfall and upstream gauge readings into a forecast river level at a network of some 325 stations on the major rivers. The state irrigation and disaster management departments then act — close a gate, warn a village, evacuate a school."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Commission issues two kinds of forecast: a water-level forecast at a gauge station, and an inflow forecast for a reservoir. The physics is straightforward. Each gauge station has a rating curve relating water level to discharge. Rainfall over the catchment is converted to runoff by a rainfall-runoff model. And because water takes time to travel downstream, the forecaster knows roughly when the crest will arrive. That travel time is the forecaster's friend: the bigger the basin, the longer the lag, and the more warning you get. In the Brahmaputra valley a forecast can buy a day or two; in a Himalayan torrent it buys an hour. Look again at the hydrograph above — the gap between the rainfall peak and the discharge peak is literally the warning time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reservoirs add a second lever. A dam is operated on a rule curve — a schedule of how much water to hold at each point in the year — and the operator's dilemma is that the space kept empty as a flood cushion is space not storing water for irrigation and power. Release too little and you risk a flood later; release too much and you flood the downstream district now. This is exactly the dispute that flares on the Mahanadi between Odisha and Chhattisgarh over Hirakud's releases, and it is why reservoir operation is as much a political problem as a hydrological one. India has more than five thousand large dams, many of them decades old and losing storage to silt; the Dam Safety Act of 2021 created a National Dam Safety Authority to watch over them."
+        },
+        {
+          "type": "paragraph",
+          "text": "And the last mile. A forecast that does not reach the person in the hut is a scientific paper, not a warning. India now pushes colour-coded warnings, SMS alerts and a common alerting protocol, but the weakest link is still the local relay — the village-level official, the temple loudspeaker, the panchayat group message. When you evaluate flood forecasting, do not ask only how accurate the model is. Ask how long the message took to travel the last five kilometres."
+        }
+      ],
+      "refs": [
+        2
+      ]
+    },
+    {
+      "heading": "Cyclones, Heat, Cold — and the Shift from Relief to Resilience",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The north Indian Ocean spawns about five cyclones in a typical year, and the Bay of Bengal is roughly four times more productive than the Arabian Sea — warmer, more humid, and with a shallower shelf that piles up a bigger surge. The east coast therefore carries the risk: Odisha, Andhra Pradesh, West Bengal and Tamil Nadu. The comparison that matters is 1999 versus 2019. The Odisha super cyclone of 1999 killed thousands; Cyclone Fani in May 2019, of comparable intensity, killed a few dozen, because Odisha evacuated more than a million people in about forty-eight hours. That is what a functioning early-warning-and-evacuation system looks like."
+        },
+        {
+          "type": "paragraph",
+          "text": "Heat is the quiet hazard. IMD declares a heat wave when a station's maximum temperature reaches at least 40°C in the plains, 37°C on the coast or 30°C in the hills, with a departure of 4.5 to 6.4°C from normal; beyond 6.4°C it is a severe heat wave, and a heat wave is also declared when the actual maximum crosses 45°C. The deaths are not dramatic — they are cardiovascular and respiratory, concentrated among the elderly, the poor and outdoor workers — which is why heat is under-counted. The 2015 spell in Andhra Pradesh and Telangana killed over two thousand people. Ahmedabad's Heat Action Plan of 2013, India's first, showed what adaptation looks like in practice: early warning, cooling centres, changed working hours, and training for doctors."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cold waves are the winter mirror image. IMD declares a cold wave when the minimum temperature is 10°C or less in the plains with a departure of −4.5 to −6.4°C, and a severe cold wave beyond that. The mechanism is usually a western disturbance passing to the north, followed by clear skies, calm air and rapid radiative cooling at night — plus fog that can shut down airports and railways for days. The victims are the homeless, the elderly and the very young, and the agricultural cost is frost damage to standing rabi crops."
+        },
+        {
+          "type": "paragraph",
+          "text": "The framework that ties all of this together is disaster risk reduction. The Disaster Management Act of 2005 created the National Disaster Management Authority, state authorities and the National Disaster Response Force, and it marked a philosophical shift — from relief after the event to preparedness before it. India's National Disaster Management Plan of 2016 aligns with the Sendai Framework, which asks countries to understand risk, strengthen governance, invest in resilience and improve preparedness. The Indian Ocean tsunami warning system, run from INCOIS in Hyderabad since 2007, is a good example of the first of these."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adaptation is the same idea applied to slow-onset hazards. The National Action Plan on Climate Change of 2008 set up missions on water, agriculture and the Himalayan ecosystem, and states have their own action plans. On the ground, adaptation looks unglamorous and specific: drought-tolerant seed varieties, watershed treatment and farm ponds, groundwater recharge under the Atal Bhujal Yojana, crop insurance under the Pradhan Mantri Fasal Bima Yojana, mangrove planting as a bio-shield along the Odisha coast, sponge-city drainage in Chennai and Bengaluru, and heat action plans in a growing list of cities. The arithmetic that drives all of it is simple: a rupee spent on early warning and preparedness saves several rupees in relief."
+        },
+        {
+          "type": "callout",
+          "title": "The monsoon in your wallet",
+          "text": "This is where the unit's promise comes due. A deficient monsoon lowers kharif output, raises food prices, cuts rural wages and drags down rural demand — which is why the Economic Survey and the Reserve Bank watch the monsoon as an inflation variable, not just a weather one. Drought relief, crop insurance payouts and food subsidy are the fiscal cost of a bad season; flood damage to infrastructure is the capital cost. Climate hazard is macroeconomic policy wearing a meteorological mask.",
+          "tone": "note"
+        }
+      ],
+      "refs": [
+        2,
+        4
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "drought-cascade",
+      "kind": "diagram",
+      "title": "The drought cascade",
+      "caption": "Read it left to right, and then read the time axis. Meteorological drought is a rainfall statement; hydrological drought is a water-storage statement; agricultural drought is a soil-moisture statement; socio-economic drought is what people actually experience. Each stage lags the one before it, which is why a drought is usually declared late and felt early.",
+      "alt": "Four boxes in sequence — meteorological, hydrological, agricultural and socio-economic drought — with a time axis below running from weeks to a year or more.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Cascade diagram: meteorological drought leads to hydrological, then agricultural, then socio-economic drought over increasing time'><defs><marker id='arw' markerWidth='10' markerHeight='10' refX='9' refY='3' orient='auto'><path d='M0,0 L0,6 L9,3 Z' fill='var(--ink)'/></marker></defs><rect width='800' height='420' fill='var(--paper-2)'/><g stroke='var(--ink)' stroke-width='1.6' fill='none'><rect x='30' y='110' width='160' height='110' rx='8'/><rect x='220' y='110' width='160' height='110' rx='8'/><rect x='410' y='110' width='160' height='110' rx='8'/><rect x='600' y='110' width='160' height='110' rx='8'/></g><g stroke='var(--ink)' stroke-width='1.6' marker-end='url(#arw)'><line x1='192' y1='165' x2='214' y2='165'/><line x1='382' y1='165' x2='404' y2='165'/><line x1='572' y1='165' x2='594' y2='165'/></g><g font-family='sans-serif'><text x='110' y='140' font-size='13' fill='var(--ink)' text-anchor='middle'>Meteorological</text><text x='110' y='164' font-size='11' fill='var(--muted)' text-anchor='middle'>Seasonal rainfall more</text><text x='110' y='180' font-size='11' fill='var(--muted)' text-anchor='middle'>than 25% below normal</text><text x='300' y='140' font-size='13' fill='var(--ink)' text-anchor='middle'>Hydrological</text><text x='300' y='164' font-size='11' fill='var(--muted)' text-anchor='middle'>Reservoirs, streams</text><text x='300' y='180' font-size='11' fill='var(--muted)' text-anchor='middle'>and aquifers deplete</text><text x='490' y='140' font-size='13' fill='var(--ink)' text-anchor='middle'>Agricultural</text><text x='490' y='164' font-size='11' fill='var(--muted)' text-anchor='middle'>Soil moisture short</text><text x='490' y='180' font-size='11' fill='var(--muted)' text-anchor='middle'>in the root zone</text><text x='680' y='140' font-size='13' fill='var(--ink)' text-anchor='middle'>Socio-economic</text><text x='680' y='164' font-size='11' fill='var(--muted)' text-anchor='middle'>Rationing, migration,</text><text x='680' y='180' font-size='11' fill='var(--muted)' text-anchor='middle'>distress sales, relief</text></g><line x1='30' y1='290' x2='760' y2='290' stroke='var(--rule)' stroke-width='1.5'/><g stroke='var(--muted)' stroke-width='1.2'><line x1='110' y1='284' x2='110' y2='296'/><line x1='300' y1='284' x2='300' y2='296'/><line x1='490' y1='284' x2='490' y2='296'/><line x1='680' y1='284' x2='680' y2='296'/></g><g font-size='11' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'><text x='110' y='314'>weeks</text><text x='300' y='314'>1-3 months</text><text x='490' y='314'>a season</text><text x='680' y='314'>a year or more</text></g><text x='758' y='282' font-size='11' fill='var(--muted)' font-family='sans-serif' text-anchor='end'>time</text><text x='400' y='370' font-size='12' fill='var(--muted)' font-family='sans-serif' text-anchor='middle'>Each stage lags the one before it - which is why drought is declared late and felt early.</text></svg>"
+    },
+    {
+      "id": "flood-hydrograph",
+      "kind": "chart",
+      "title": "A flood hydrograph, and the forecaster's friend",
+      "caption": "The bars hanging from the top are rainfall; the curve is the river's discharge at a gauge downstream. Notice three things: the river keeps flowing even before the rain (base flow); the peak discharge arrives after the peak rainfall; and the gap between the two — the lag time — is exactly the warning window a flood forecaster works with. A small, steep catchment has a short lag and a spiky peak; a large basin has a long lag and a broad one.",
+      "alt": "A hydrograph with rainfall bars at the top, a discharge curve rising to a peak and receding, dashed warning and danger levels, and a lag-time arrow between the rainfall peak and the discharge peak.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Flood hydrograph showing rainfall bars, rising limb, peak discharge, recession limb and lag time'><rect width='800' height='420' fill='var(--paper-2)'/><line x1='90' y1='60' x2='90' y2='360' stroke='var(--ink)' stroke-width='1.5'/><line x1='90' y1='360' x2='750' y2='360' stroke='var(--ink)' stroke-width='1.5'/><g fill='var(--muted)' opacity='0.5'><rect x='170' y='60' width='20' height='34'/><rect x='200' y='60' width='20' height='58'/><rect x='230' y='60' width='20' height='82'/><rect x='260' y='60' width='20' height='104'/><rect x='290' y='60' width='20' height='76'/><rect x='320' y='60' width='20' height='48'/><rect x='350' y='60' width='20' height='26'/></g><line x1='90' y1='60' x2='750' y2='60' stroke='var(--rule)' stroke-width='1'/><line x1='90' y1='215' x2='750' y2='215' stroke='var(--accent)' stroke-width='1.2' stroke-dasharray='6 5'/><line x1='90' y1='255' x2='750' y2='255' stroke='var(--muted)' stroke-width='1.2' stroke-dasharray='6 5'/><path d='M90,340 L150,338 C200,334 240,318 280,288 C320,256 350,208 400,190 C440,176 470,188 510,212 C560,244 620,286 680,312 L750,330' fill='none' stroke='var(--ink)' stroke-width='2.6' stroke-linecap='round'/><circle cx='400' cy='190' r='4' fill='var(--accent)'/><g stroke='var(--muted)' stroke-width='1' stroke-dasharray='4 4'><line x1='270' y1='168' x2='270' y2='345'/><line x1='400' y1='194' x2='400' y2='345'/></g><line x1='270' y1='350' x2='400' y2='350' stroke='var(--accent)' stroke-width='1.4'/><polygon points='270,350 282,345 282,355' fill='var(--accent)'/><polygon points='400,350 388,345 388,355' fill='var(--accent)'/><g font-size='12' fill='var(--muted)' font-family='sans-serif'><text x='100' y='52'>Rainfall (mm per hour) - bars hang from the top</text><text x='335' y='342' text-anchor='middle' fill='var(--accent)'>lag time</text><text x='410' y='182'>peak</text><text x='196' y='300'>rising limb</text><text x='560' y='262'>recession limb</text><text x='150' y='354'>base flow</text><text x='96' y='210'>Danger level</text><text x='96' y='250'>Warning level</text></g><text x='30' y='210' font-size='12' fill='var(--muted)' font-family='sans-serif' transform='rotate(-90 30 210)' text-anchor='middle'>Discharge (cumec)</text><text x='700' y='382' font-size='12' fill='var(--muted)' font-family='sans-serif'>Time (hours to days)</text></svg>"
+    },
+    {
+      "id": "hazard-map",
+      "kind": "map",
+      "title": "India's drought-prone and flood-prone regions",
+      "caption": "Hatching marks the drought-prone belt — the Thar, Kutch and Saurashtra, Bundelkhand and Madhya Pradesh, Vidarbha and Marathwada, Telangana and Rayalaseema, interior Karnataka, interior Tamil Nadu and the KBK districts of Odisha. Stippling marks the flood-prone belt — the Ganga plain, the Brahmaputra valley, the coastal deltas and the Sundarbans. Notice how rarely the two overlap: the same monsoon that is too little for one half of the country is too much for the other. Keep this map; we return to the stippled half in a moment.",
+      "alt": "Schematic outline map of India with hatched drought-prone regions in the west and interior peninsula and stippled flood-prone regions along the Ganga-Brahmaputra plain and the coastal deltas.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Schematic map of India showing drought-prone regions hatched and flood-prone regions stippled'><defs><pattern id='dHatch' width='7' height='7' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='7' stroke='var(--accent)' stroke-width='2.2'/></pattern><pattern id='fDots' width='7' height='7' patternUnits='userSpaceOnUse'><circle cx='2' cy='2' r='1.5' fill='var(--ink)'/></pattern></defs><rect width='800' height='420' fill='var(--paper-2)'/><path d='M300,50 L360,70 L400,95 L470,110 L520,120 L560,130 L600,150 L620,175 L590,190 L570,205 L545,200 L530,230 L500,250 L470,290 L440,330 L415,375 L395,350 L380,310 L360,270 L340,230 L300,215 L270,200 L250,170 L260,130 L280,90 Z' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round'/><g stroke='var(--ink)' stroke-width='1'><ellipse cx='445' cy='172' rx='72' ry='23' fill='url(#fDots)'/><ellipse cx='580' cy='163' rx='36' ry='13' fill='url(#fDots)'/><ellipse cx='520' cy='222' rx='17' ry='13' fill='url(#fDots)'/><ellipse cx='487' cy='268' rx='17' ry='23' fill='url(#fDots)'/><ellipse cx='458' cy='305' rx='15' ry='15' fill='url(#fDots)'/></g><g stroke='var(--ink)' stroke-width='1'><ellipse cx='282' cy='158' rx='30' ry='36' fill='url(#dHatch)'/><ellipse cx='296' cy='208' rx='27' ry='13' fill='url(#dHatch)'/><ellipse cx='360' cy='190' rx='30' ry='19' fill='url(#dHatch)'/><ellipse cx='362' cy='250' rx='29' ry='25' fill='url(#dHatch)'/><ellipse cx='398' cy='296' rx='27' ry='23' fill='url(#dHatch)'/><ellipse cx='420' cy='348' rx='15' ry='13' fill='url(#dHatch)'/><ellipse cx='482' cy='248' rx='19' ry='13' fill='url(#dHatch)'/></g><g stroke='var(--muted)' stroke-width='1' stroke-dasharray='3 3'><line x1='215' y1='100' x2='268' y2='140'/><line x1='570' y1='90' x2='500' y2='152'/><line x1='215' y1='300' x2='352' y2='272'/><line x1='620' y1='300' x2='498' y2='272'/></g><g font-size='12' fill='var(--muted)' font-family='sans-serif'><text x='60' y='96'>Thar and western Rajasthan</text><text x='575' y='86'>Ganga-Brahmaputra plain</text><text x='120' y='304'>Interior Deccan</text><text x='625' y='304'>Coastal deltas</text></g><g font-size='12' fill='var(--muted)' font-family='sans-serif'><rect x='40' y='336' width='26' height='16' fill='url(#dHatch)' stroke='var(--ink)' stroke-width='1'/><text x='74' y='349'>Drought-prone</text><rect x='40' y='362' width='26' height='16' fill='url(#fDots)' stroke='var(--ink)' stroke-width='1'/><text x='74' y='375'>Flood-prone</text></g><text x='690' y='405' font-size='10' fill='var(--muted)' font-family='sans-serif'>Schematic - not to scale</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The drought that built India's food system",
+    "body": "In 1965 the monsoon failed over large parts of India, and it failed again in 1966. India then depended heavily on American wheat under the PL-480 programme, and the drought pushed the country into what officials grimly called a 'ship-to-mouth' existence — national grain stocks were so thin that they were measured in the number of ships at sea. The government of Lal Bahadur Shastri, and then Indira Gandhi's, responded by adopting the new high-yielding wheat varieties, importing fertiliser, and building the institutions — the Agricultural Prices Commission, the Food Corporation of India — that would later hold buffer stocks. The Green Revolution is usually told as a story of seeds and irrigation. It is also a story of a drought that frightened a country into building a food system."
+  },
+  "exam": {
+    "prelims": [
+      "IMD's meteorological drought thresholds: a seasonal rainfall deficit of more than 25 per cent of the long-period average is drought-affected; 26–50 per cent is moderate and above 50 per cent is severe. Do not confuse this with IMD's rainfall categories (deficient, scanty, no rain).",
+      "Heat wave: maximum temperature of at least 40°C in the plains, 37°C on the coast, 30°C in the hills, with a departure of 4.5–6.4°C from normal; severe beyond 6.4°C; also declared when the actual maximum crosses 45°C.",
+      "Cold wave: minimum temperature of 10°C or less in the plains with a departure of −4.5 to −6.4°C; severe beyond −6.4°C.",
+      "Rashtriya Barh Ayog (National Commission on Floods), 1980: about 40 million hectares flood-prone, with the Ganga–Brahmaputra–Meghna basin accounting for the largest share.",
+      "Institutional map: IMD does meteorological forecasting; the Central Water Commission (flood forecasting since 1959) does hydrological forecasting; INCOIS, Hyderabad runs the tsunami early warning centre; NDMA and NDRF flow from the Disaster Management Act, 2005.",
+      "Drought is declared by the state government, guided by the Manual for Drought Management; the Sendai Framework for Disaster Risk Reduction runs from 2015 to 2030."
+    ],
+    "mains": [
+      "“Drought in India is as much a failure of water management as of rainfall.” Discuss, distinguishing between meteorological, hydrological and agricultural drought, and suggest institutional reforms. (250 words)",
+      "Urban flooding is a land-use problem disguised as a rainfall problem. Examine with examples from Indian cities and suggest a policy response. (250 words)",
+      "Evaluate India's shift from a relief-centric to a preparedness-centric disaster management framework since the Disaster Management Act, 2005, using cyclones and heat waves as examples. (250 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Meteorological drought",
+        "meaning": "A seasonal rainfall deficit of more than 25 per cent below the long-period average over an area; IMD's rainfall accounting statement."
+      },
+      {
+        "term": "Hydrological drought",
+        "meaning": "Depletion of surface water and groundwater — reservoirs, lakes, streams, aquifers — lagging the rainfall deficit by weeks or months."
+      },
+      {
+        "term": "Agricultural drought",
+        "meaning": "Inadequate soil moisture in the root zone during the growing season, so that crops wilt or fail; driven by timing as much as by total rainfall."
+      },
+      {
+        "term": "Flash flood",
+        "meaning": "A sudden flood in a small, steep catchment with a lag of hours or less between rainfall and peak discharge, typically from cloudbursts or glacial-lake outbursts."
+      },
+      {
+        "term": "Storm surge",
+        "meaning": "The dome of sea water driven ashore ahead of a cyclone; most destructive when it coincides with high tide and a river in spate."
+      },
+      {
+        "term": "Rule curve",
+        "meaning": "The schedule telling a reservoir operator how much water to hold at each point in the year, balancing storage for irrigation and power against an empty flood cushion."
+      },
+      {
+        "term": "Floodplain zoning",
+        "meaning": "Regulating land use in the river's natural storage area so that floods have somewhere to spread; recommended in India since a model bill in 1975 but rarely enacted."
+      },
+      {
+        "term": "Sendai Framework",
+        "meaning": "The 2015–2030 global agreement on disaster risk reduction, with four priorities: understanding risk, strengthening governance, investing in resilience, and improving preparedness."
+      }
+    ]
+  },
+  "recap": [
+    "Drought is a deficit relative to expectation, not an absence of rain. It comes in three linked forms — meteorological (rainfall), hydrological (reservoirs and aquifers) and agricultural (soil moisture) — each lagging the one before it.",
+    "India's drought-prone belt is the Thar, Kutch and Saurashtra, Bundelkhand and Madhya Pradesh, Vidarbha and Marathwada, Telangana and Rayalaseema, interior Karnataka, interior Tamil Nadu and the KBK districts of Odisha — the high-variability interior and west.",
+    "Floods come in four types: slow river floods in large basins, flash floods in small steep catchments, coastal floods from storm surge and tide, and urban floods caused by paving, encroached wetlands and undersized drains — which is why cities flood in normal rainfall years.",
+    "The flood-prone belt is the Ganga–Brahmaputra–Meghna plain, the coastal deltas and the Gujarat coast; about 40 million hectares are flood-prone by the Rashtriya Barh Ayog's 1980 estimate.",
+    "Flood forecasting is a relay — IMD forecasts rain, the Central Water Commission converts it into river-level and reservoir-inflow forecasts, and states act. The lag between rainfall peak and discharge peak is the warning window.",
+    "Cyclones, heat waves and cold waves complete the hazard menu. Since the Disaster Management Act of 2005, India has shifted from relief to preparedness, and adaptation — early warning, watershed treatment, crop insurance, heat action plans — is now the cheaper half of the policy."
+  ],
+  "nextUp": "Next time we leave the sky and look down at what the monsoon falls on. India's soils are the slowest resource we have — a centimetre of topsoil can take centuries to build and one bad monsoon to wash away. We will walk through the alluvial plains of the north, the black cotton soils of the Deccan that crack open in May, the red and laterite soils of the peninsula, the saline and alkaline patches of Rajasthan and western Uttar Pradesh, and the peaty pockets of Kerala. And we will ask why a country that must feed 1.4 billion people is losing its soil faster than it is making it.",
+  "references": [
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+      "kind": "official"
+    },
+    {
+      "label": "India Meteorological Department",
+      "href": "https://mausam.imd.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Monsoon",
+      "href": "https://en.wikipedia.org/wiki/Monsoon",
+      "kind": "wiki"
+    },
+    {
+      "label": "NASA Earth Observatory",
+      "href": "https://earthobservatory.nasa.gov/",
+      "kind": "official"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I",
+    "unitId": "geo-india-climate",
+    "unitTitle": "The Monsoon: India's Annual Gamble",
+    "lessonId": "geo-india-3-monsoon",
+    "lessonNumber": 3,
+    "lessonCount": 3,
+    "seriesLessonNumber": 32,
+    "syllabusNode": "Geography — Indian monsoon, climate regions and climate hazards"
+  },
+  "handoff": {
+    "covered": [
+      "Drought typology: meteorological (IMD's 25 per cent threshold, moderate 26–50 per cent, severe above 50 per cent), hydrological (reservoirs, streams, aquifers; lagged), agricultural (root-zone soil moisture; timing over total), with the socio-economic stage added in the cascade figure.",
+      "Drought-prone regions of India and the distinction between chronic aridity (Rajasthan) and recurrent variability (Marathwada, Rayalaseema); DPAP 1973–74 and the Desert Development Programme; drought declaration as a state subject under the Manual for Drought Management.",
+      "Famine history: the Great Famine of 1876–78 and its El Niño link, the Famine Commissions of 1880 and 1896–97 and the famine codes, the Bengal Famine of 1943 as an entitlement failure, and the 1965–66 droughts as the trigger for the Green Revolution.",
+      "Flood typology: river/fluvial, flash, coastal (storm surge, tsunami, sea-level rise) and urban; the urban-flood mechanism (impervious cover, encroached wetlands, undersized drains, tide locking) with Mumbai 2005, Chennai 2015 and Bengaluru 2022.",
+      "Flood-prone regions and the Rashtriya Barh Ayog 1980 estimate of about 40 million hectares; the Kosi breach at Kusaha in 2008; the embankment-versus-floodplain-zoning debate and the unenacted model bill of 1975.",
+      "Flood forecasting: the IMD–CWC–state relay, level and inflow forecasts, rating curves and rainfall-runoff models, lead time and lag, reservoir rule curves and the Mahanadi/Hirakud dispute, the Dam Safety Act 2021.",
+      "Cyclone risk (Bay of Bengal dominance, 1999 versus Fani 2019), heat wave and cold wave criteria, and the DRR framework — DM Act 2005, NDMA, NDRF, NDMP 2016, Sendai Framework, INCOIS tsunami warning — plus adaptation instruments (NAPCC, SAPCCs, PMFBY, Atal Bhujal, heat action plans, sponge cities)."
+    ],
+    "next": "Soils of India: A Living Resource — soil types (alluvial, black, red, laterite, arid, forest, mountain, saline/alkaline, peaty), distribution, characteristics, crop suitability, degradation, salinity and alkalinity, conservation, soil health cards, organic farming, desertification and land-use change.",
+    "notes": "Three new figures were built. 'drought-cascade' is the four-stage drought sequence with a time axis — reuse it for any question on drought typology, drought declaration, or the lag between rainfall deficit and distress. 'flood-hydrograph' is the rainfall-and-discharge hydrograph with warning and danger levels and a marked lag time — reuse it for flood forecasting, flash versus river floods, or catchment response. 'hazard-map' is the schematic India map with hatched drought-prone and stippled flood-prone zones — reuse it for regional hazard questions, and note that it deliberately pairs with the 'cv-chart' from Lesson 31, which should be called back whenever drought proneness is explained. The 'river-regimes' hydrograph from Lesson 29 remains unused in this unit and is the natural next figure for showing how a rainfall deficit translates into low reservoir inflow and river discharge — consider it for a revision lesson or a water-resources lesson. Callbacks paid: the coefficient of variation and the isohyet map from Lesson 31, and the break-monsoon, late-onset and early-withdrawal vocabulary from Lesson 30. Deliberately left for later: the detailed economics of drought relief and crop insurance, interstate water disputes beyond the passing Mahanadi and Mullaperiyar mentions, and the full climate-change projection literature. The lesson closes the three-part monsoon unit; the next unit opens on soils."
+  }
+}
