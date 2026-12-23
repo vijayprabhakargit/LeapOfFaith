@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T01:33:13.481Z",
+  "title": "Soils of India: A Living Resource",
+  "subtitle": "The thin, breathing skin of the subcontinent — how it was made, what it grows, and why it is running out faster than it forms.",
+  "readMinutes": 14,
+  "hook": "If the earth were an apple, the soil would be its skin — and everything we eat comes from that skin. Soil is not dirt. It is a living system of minerals, organic matter, air, water and a microbial population more numerous than the stars in our galaxy. India's soils are a diary written by its mountains, its monsoons and its farmers. This lesson teaches you to read that diary.",
+  "sections": [
+    {
+      "heading": "How a Rock Becomes a Resource",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every soil begins as a rock and ends as a story. Five things decide how that story turns out — the parent rock beneath, the climate above, the slope of the land, the living things in and on it, and time. In India, two of these five shout louder than the rest: parent material and the monsoon. Where the rock has stayed put and weathered in place, you get the old, thin, leached soils of the Peninsula. Where rivers have picked up rock flour from the Himalaya and dumped it hundreds of kilometres downstream, you get the deep, young, endlessly renewed soils of the plains. Hold that contrast in your head, and the soil map of India stops being a memory test."
+        },
+        {
+          "type": "paragraph",
+          "text": "Geographers call the first group residual soils and the second transported soils. The Peninsular shield — granite, gneiss, basalt, sandstone, some of it over two billion years old — has sat under a tropical monsoon for so long that rain has washed much of its silica and lime downwards and away. What remains is often iron-rich and hungry. The Indo-Gangetic-Brahmaputra plain, by contrast, is a geological infant: a few thousand to a few million years of sediment, laid down in layers, with no time yet to develop distinct horizons. Youth, in soils, is a form of wealth."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Indian Council of Agricultural Research groups the country's soils into eight major types — alluvial, black, red, laterite, forest, arid, saline and alkaline, and peaty. Notice that this is a genetic classification: it tells you how a soil was born, not merely what colour it is. Colour is a clue, never a definition. Red soils are red because of iron oxides; black soils are black because of iron and titanium compounds in weathered basalt; laterite is brick-red because almost everything except iron and aluminium has been washed out of it."
+        },
+        {
+          "type": "figure",
+          "figureId": "soil-map"
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "heading": "Alluvium: The Soil That Rivers Keep Giving",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Alluvial soils cover roughly two-fifths of India's land area, and they carry most of its food. Follow the Ganga from Haridwar to the Sundarbans, the Brahmaputra from Dibrugarh to Dhubri, the Indus tributaries across Punjab, and the deltas of the Mahanadi, Godavari, Krishna and Kaveri — everywhere the same story. A river has sorted and deposited Himalayan sediment into a flat, deep, easily ploughed field. Add the Narmada and Tapi valleys and the Gujarat plains, and you have drawn the outline of India's granary."
+        },
+        {
+          "type": "paragraph",
+          "text": "Within the alluvium there is a crucial distinction. Khadar is the new alluvium of the floodplain — sandy, loamy, light, and renewed by every flood, which is why it is prized for sugarcane, rice and wheat. Bhangar is the older alluvium, sitting on higher terraces beyond the reach of ordinary floods — clayey, darker, often studded with kankar, the calcareous concretions that make ploughing hard. The Kosi, which has shifted its course westward across north Bihar more than once, is a reminder that alluvium is not a fixed asset. It is a flow, and the river can redirect it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chemically, alluvial soils are rich in potash and lime but poor in nitrogen, phosphorus and humus. That is the quiet paradox of Indian agriculture: the country's most fertile soils still respond to urea, because fertility is not the same thing as nutrient balance. Along the Himalayan foothills runs the terai — a belt of marshy, organic-rich land cleared and drained for farming in the nineteenth and twentieth centuries, which now grows some of India's finest rice and sugarcane."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Black Soil: Why Cotton Loves the Deccan",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "About sixty-six million years ago, at the end of the Cretaceous, a vast volcanic province erupted across what is now western and central India. We call it the Deccan Traps. Weathering of that basalt under a semi-arid climate with a sharp wet season produced one of India's most distinctive soils — regur, or black cotton soil. It stretches across Maharashtra, Madhya Pradesh, Gujarat, Karnataka, Telangana and parts of Andhra Pradesh and Tamil Nadu, and it is the reason the Deccan became India's cotton country."
+        },
+        {
+          "type": "paragraph",
+          "text": "Its properties come from clay. Black soil is dominated by montmorillonite, a clay mineral that swells when it absorbs water and shrinks as it dries. In the dry season the field opens into deep cracks; farmers call this self-ploughing, because the cracks break up the soil and let air down to the roots without a plough. The soil is rich in iron, lime, magnesia, alumina and potash, and poor in nitrogen, phosphorus and organic matter. It is heavy, sticky when wet, and it holds moisture like a sponge."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the exam question: why is black soil good for cotton? Cotton is a deep-rooted, long-duration crop that must find moisture through a dry spell. Black soil holds water through that spell and releases it slowly; it is rich in the lime and potash cotton needs; and its stickiness grips the root system firmly. The same qualities suit wheat, gram, linseed and jowar, and where irrigation is available, sugarcane and citrus. In modern soil science these soils are called vertisols — the swelling and shrinking clays."
+        },
+        {
+          "type": "callout",
+          "title": "The one-line answer",
+          "text": "Black soil = basalt + semi-arid monsoon. Moisture-retentive montmorillonite clay + lime and potash + self-ploughing cracks = cotton. If you can say that sentence, you can answer any question on regur.",
+          "tone": "exam"
+        }
+      ],
+      "refs": [
+        1
+      ]
+    },
+    {
+      "heading": "Red, Yellow and Laterite: The Leached Soils",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Red soils form on the crystalline rocks of the eastern and southern Deccan — Tamil Nadu, Karnataka, Andhra Pradesh, Odisha, Chhattisgarh, Jharkhand and Madhya Pradesh — in areas of lower rainfall. The colour comes from iron oxides diffused through the profile. They are generally thin, sandy to loamy, and low in nitrogen, phosphorus and humus, but they respond generously to irrigation and fertiliser, which is why so much of the red-soil belt now grows groundnut, millets, pulses and cotton. Where the iron is hydrated rather than oxidised, the same soil looks yellow — hence the yellow soils of the eastern plateau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Laterite is the monsoon's chemistry experiment. Take a rock, put it under high temperature and heavy seasonal rainfall, and let water work on it for a very long time. Silica and the bases are leached downwards and carried away; iron and aluminium oxides stay behind and concentrate. Expose the result to air and it hardens into a crust that can be cut into blocks like brick. The Scottish surveyor Francis Buchanan-Hamilton coined the name in 1807 while travelling through Malabar, from the Latin later, meaning brick. The word describes the material perfectly."
+        },
+        {
+          "type": "paragraph",
+          "text": "Laterite covers the Malabar coast and Kerala, coastal Karnataka, the Konkan, parts of Odisha, Tamil Nadu and the hill country of Meghalaya and Assam. It is acidic, poor in nitrogen and phosphate, and often has a hardpan below the surface that roots cannot penetrate. Yet with heavy manuring and the right crops it is productive — tea, coffee, cashew, rubber and tapioca all do well on laterite. And the stone itself built the walls of countless temples, forts and houses along the western coast."
+        }
+      ],
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "heading": "The Marginal Soils: Arid, Forest, Mountain, Saline, Peaty",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Arid soils occupy western Rajasthan and adjoining Gujarat, Punjab and Haryana. They are sandy, often saline, low in organic matter and studded with kankar; nitrogen and phosphorus are scarce. With irrigation they can grow wheat, cotton, maize, millets and pulses — which is exactly what the Indira Gandhi Canal command set out to do. Forest and mountain soils are the opposite problem: thin, immature, rich in humus at the surface but easily lost on steep slopes. The Himalayan and Western Ghat forests hold them in place; strip the trees and the soil follows the rain downhill."
+        },
+        {
+          "type": "paragraph",
+          "text": "Saline and alkaline soils go by many local names — reh, kallar, usar, rakar. They occur naturally in arid western Gujarat, the coastal deltas, the Sundarbans and parts of Rajasthan, where high evaporation draws salts upward and leaves them at the surface. But the more instructive case is the man-made one. Canal irrigation without adequate drainage raises the water table; the water table reaches the root zone; capillary action lifts salty water to the surface; the sun evaporates it; and a white crust appears. This is secondary salinisation, and it turned parts of the Punjab and Haryana canal colonies into land that would not grow wheat."
+        },
+        {
+          "type": "callout",
+          "title": "Two pathways, one result",
+          "text": "Natural salinity: arid climate + high evaporation + capillary rise. Induced salinity: irrigation without drainage + waterlogging + capillary rise. The second is the one policy can prevent — and the one that has cost India the most.",
+          "tone": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reclamation follows the chemistry in reverse. Gypsum — calcium sulphate — is spread on the field so that calcium displaces sodium on the clay complex, and the sodium is then flushed out. Sub-surface drainage lowers the water table. Leaching with good-quality water carries the salts away. Salt-tolerant crops such as barley, cotton and kallar grass, and green manures such as dhaincha, hold the soil together while it recovers. Peaty soils, finally, are the waterlogged organic soils of Kuttanad in Kerala, parts of Odisha and Tamil Nadu, and the Sundarbans — heavy with organic matter, highly acidic, low in phosphate, and farmed in Kuttanad by fields that actually lie below sea level."
+        },
+        {
+          "type": "figure",
+          "figureId": "salinity-reclamation"
+        }
+      ],
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "heading": "Degradation, Conservation and the Soil Health Card",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soil is renewable, but only on a timescale measured in centuries. Lose it faster than it forms and you are mining it. India loses soil mainly to water erosion — sheet wash, rills and gullies, of which the Chambal ravines are the most dramatic example — and to wind erosion in the Thar. Add salinity and alkalinity, waterlogging, nutrient depletion, compaction and the loss of organic carbon, and you have the full ledger."
+        },
+        {
+          "type": "paragraph",
+          "text": "These processes do not act alone; they form a cycle. Erosion strips the topsoil, taking organic matter and nutrients with it. The exposed subsoil has weaker structure, so it crusts and compacts. Compacted soil absorbs less rain, so runoff increases, and runoff erodes more soil. Salinity enters the same loop from the side. This is why treating soil degradation as a single problem — 'just add fertiliser' — never works."
+        },
+        {
+          "type": "figure",
+          "figureId": "degradation-cycle"
+        },
+        {
+          "type": "paragraph",
+          "text": "ISRO's Desertification and Land Degradation Atlas puts the affected area at close to thirty per cent of India's land. At the UNCCD's COP14 in New Delhi in 2019, India committed to restoring 26 million hectares of degraded land by 2030. Land-use change is the quieter half of the story: as cities expand, they take the flattest, deepest, most fertile alluvium first, because that is where building is easiest. Every hectare of prime farmland converted to a township is a hectare that will not come back."
+        },
+        {
+          "type": "paragraph",
+          "text": "Conservation is a set of small, well-known techniques applied consistently. On slopes: contour bunding and ploughing, terracing, and gully plugging with check dams. On plains: strip cropping, shelter belts of trees, mulching, green manuring with dhaincha or sunhemp, and rotations that include legumes. In canal commands: drainage, so that irrigation does not become the cause of the next problem. At the scale of a village: watershed development, which treats the slope, the field and the stream as one system."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then there is the question of knowing what your soil actually needs. The Soil Health Card Scheme, launched in 2015, tests each holding for twelve parameters — macronutrients, the secondary nutrient sulphur, micronutrients such as zinc, iron, copper, manganese and boron, and physical measures of pH, electrical conductivity and organic carbon — and hands the farmer a prescription rather than a slogan. This matters for nutrition in the most literal sense. Crops grown on zinc- and iron-deficient soil are themselves deficient, and the people who eat them carry the same deficiency. Soil health and human health are one conversation. Organic farming is the other half of it: Sikkim became India's first fully organic state in 2016, and the Paramparagat Krishi Vikas Yojana supports the shift elsewhere. Organic matter is the soil's bank balance — it feeds microbial life, improves structure and holds water. But organic is not automatically sustainable. A field can be free of chemicals and still be mined of its nutrients. The test is always the balance sheet, not the label."
+        }
+      ],
+      "refs": [
+        2,
+        3
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "soil-map",
+      "kind": "map",
+      "title": "India's major soil types — a schematic",
+      "caption": "Notice the pattern rather than the precise boundaries. The yellow band across the north is the alluvium of the Ganga and Brahmaputra; the grey-brown core of the Deccan is black regur; the terracotta south-east is red and yellow soil; the brick-red strip down the west coast is laterite; the orange corner in the north-west is arid soil; and green marks the forest and mountain soils of the Himalaya, the north-east and the Ghats. Real soil boundaries are far more interleaved than this — soils grade into one another across a slope or a river terrace.",
+      "alt": "Schematic outline map of India with coloured zones marking alluvial, arid, black, red and yellow, laterite, and forest and mountain soils, with a legend below.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 470\" role=\"img\" aria-label=\"Schematic map of India showing major soil types\"><defs><clipPath id=\"soilClip\"><path d=\"M 300 40 L 345 56 L 390 76 L 435 92 L 480 104 L 520 112 L 550 116 L 580 124 L 615 142 L 606 160 L 572 152 L 545 146 L 540 178 L 546 214 L 536 254 L 522 294 L 502 334 L 482 374 L 462 404 L 448 406 L 432 372 L 414 332 L 398 292 L 380 252 L 362 216 L 342 190 L 316 168 L 290 148 L 266 122 L 246 94 L 252 66 L 276 48 Z\"/></clipPath></defs><rect x=\"0\" y=\"0\" width=\"800\" height=\"470\" fill=\"var(--paper-2)\"/><g clip-path=\"url(#soilClip)\"><ellipse cx=\"430\" cy=\"150\" rx=\"150\" ry=\"40\" fill=\"#f0e0a0\"/><ellipse cx=\"272\" cy=\"152\" rx=\"60\" ry=\"50\" fill=\"#f3c98b\"/><ellipse cx=\"405\" cy=\"268\" rx=\"88\" ry=\"60\" fill=\"#6b6259\"/><ellipse cx=\"480\" cy=\"302\" rx=\"64\" ry=\"50\" fill=\"#c96f4a\"/><ellipse cx=\"352\" cy=\"332\" rx=\"50\" ry=\"44\" fill=\"#a8452a\"/><ellipse cx=\"360\" cy=\"70\" rx=\"130\" ry=\"32\" fill=\"#7fa86a\"/><ellipse cx=\"580\" cy=\"140\" rx=\"44\" ry=\"26\" fill=\"#7fa86a\"/></g><path d=\"M 300 40 L 345 56 L 390 76 L 435 92 L 480 104 L 520 112 L 550 116 L 580 124 L 615 142 L 606 160 L 572 152 L 545 146 L 540 178 L 546 214 L 536 254 L 522 294 L 502 334 L 482 374 L 462 404 L 448 406 L 432 372 L 414 332 L 398 292 L 380 252 L 362 216 L 342 190 L 316 168 L 290 148 L 266 122 L 246 94 L 252 66 L 276 48 Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><g font-family=\"sans-serif\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"360\" y=\"74\">Mountain &amp; forest</text><text x=\"272\" y=\"156\">Arid</text><text x=\"430\" y=\"154\">Alluvial</text><text x=\"405\" y=\"272\">Black (regur)</text><text x=\"480\" y=\"306\">Red &amp; yellow</text><text x=\"352\" y=\"336\">Laterite</text><text x=\"580\" y=\"144\">NE forests</text></g><g font-family=\"sans-serif\" font-size=\"12\" fill=\"var(--ink)\"><rect x=\"30\" y=\"424\" width=\"14\" height=\"14\" fill=\"#f0e0a0\" stroke=\"var(--rule)\"/><text x=\"50\" y=\"436\">Alluvial</text><rect x=\"130\" y=\"424\" width=\"14\" height=\"14\" fill=\"#f3c98b\" stroke=\"var(--rule)\"/><text x=\"150\" y=\"436\">Arid</text><rect x=\"210\" y=\"424\" width=\"14\" height=\"14\" fill=\"#6b6259\" stroke=\"var(--rule)\"/><text x=\"230\" y=\"436\">Black</text><rect x=\"300\" y=\"424\" width=\"14\" height=\"14\" fill=\"#c96f4a\" stroke=\"var(--rule)\"/><text x=\"320\" y=\"436\">Red &amp; yellow</text><rect x=\"430\" y=\"424\" width=\"14\" height=\"14\" fill=\"#a8452a\" stroke=\"var(--rule)\"/><text x=\"450\" y=\"436\">Laterite</text><rect x=\"530\" y=\"424\" width=\"14\" height=\"14\" fill=\"#7fa86a\" stroke=\"var(--rule)\"/><text x=\"550\" y=\"436\">Forest &amp; mountain</text></g><text x=\"30\" y=\"460\" font-family=\"sans-serif\" font-size=\"10\" fill=\"var(--muted)\">Schematic only — not to scale, not a political map. Soil zones are broad belts, not survey lines.</text></svg>"
+    },
+    {
+      "id": "degradation-cycle",
+      "kind": "diagram",
+      "title": "The soil degradation cycle",
+      "caption": "Read it clockwise. Erosion strips topsoil and takes nutrients with it; the exposed subsoil loses structure and compacts; compacted soil absorbs less rain, so runoff rises; and higher runoff erodes more soil. Salinity and waterlogging join the loop from the side. Because each stage strengthens the next, a single intervention rarely breaks the cycle — you have to attack it at more than one point.",
+      "alt": "Four-box cycle diagram linking water and wind erosion, nutrient loss, compaction and crusting, and salinity and waterlogging.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 380\" role=\"img\" aria-label=\"Cycle of soil degradation\"><defs><marker id=\"arrowDeg\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"var(--accent)\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"800\" height=\"380\" fill=\"var(--paper-2)\"/><g font-family=\"sans-serif\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\"><rect x=\"50\" y=\"50\" width=\"210\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"155\" y=\"80\">Water &amp; wind erosion</text><text x=\"155\" y=\"100\">topsoil stripped</text><rect x=\"540\" y=\"50\" width=\"210\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"645\" y=\"80\">Nutrient &amp; organic-</text><text x=\"645\" y=\"100\">matter loss</text><rect x=\"540\" y=\"254\" width=\"210\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"645\" y=\"284\">Compaction &amp; crusting</text><text x=\"645\" y=\"304\">less infiltration</text><rect x=\"50\" y=\"254\" width=\"210\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"155\" y=\"284\">Salinity, waterlogging,</text><text x=\"155\" y=\"304\">alkalinity</text></g><line x1=\"262\" y1=\"88\" x2=\"536\" y2=\"88\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowDeg)\"/><line x1=\"645\" y1=\"128\" x2=\"645\" y2=\"250\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowDeg)\"/><line x1=\"538\" y1=\"292\" x2=\"264\" y2=\"292\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowDeg)\"/><line x1=\"155\" y1=\"252\" x2=\"155\" y2=\"130\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowDeg)\"/><g font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"var(--muted)\"><text x=\"400\" y=\"182\" font-size=\"13\">Each stage feeds the next.</text><text x=\"400\" y=\"202\" font-size=\"13\">Degradation is a loop, not an event.</text></g></svg>"
+    },
+    {
+      "id": "salinity-reclamation",
+      "kind": "diagram",
+      "title": "How salinity builds — and how it is reclaimed",
+      "caption": "The top row is the mechanism you must be able to narrate: irrigation without drainage, a rising water table, capillary rise, evaporation, and a salt crust at the surface. The bottom row is the remedy, and it works by reversing the same chemistry — put calcium back on the clay, take the water table down, flush the salt out, and keep the soil covered while it heals.",
+      "alt": "Two-row flow diagram: the top row shows four steps by which canal irrigation produces a salt crust; the bottom row shows four reclamation steps.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 360\" role=\"img\" aria-label=\"How soil salinity builds and how it is reclaimed\"><defs><marker id=\"arrowSal\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"var(--accent)\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"800\" height=\"360\" fill=\"var(--paper-2)\"/><text x=\"30\" y=\"32\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"var(--ink)\">How salinity builds</text><g font-family=\"sans-serif\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"middle\"><rect x=\"30\" y=\"48\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"112\" y=\"80\">Canal irrigation</text><text x=\"112\" y=\"98\">without drainage</text><rect x=\"220\" y=\"48\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"302\" y=\"80\">Water table rises;</text><text x=\"302\" y=\"98\">waterlogging</text><rect x=\"410\" y=\"48\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"492\" y=\"80\">Capillary rise;</text><text x=\"492\" y=\"98\">evaporation</text><rect x=\"600\" y=\"48\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"682\" y=\"80\">Salt crust forms:</text><text x=\"682\" y=\"98\">reh / kallar / usar</text></g><line x1=\"197\" y1=\"86\" x2=\"216\" y2=\"86\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowSal)\"/><line x1=\"387\" y1=\"86\" x2=\"406\" y2=\"86\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowSal)\"/><line x1=\"577\" y1=\"86\" x2=\"596\" y2=\"86\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowSal)\"/><line x1=\"30\" y1=\"176\" x2=\"770\" y2=\"176\" stroke=\"var(--rule)\" stroke-dasharray=\"5 5\"/><text x=\"30\" y=\"208\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"var(--ink)\">How it is reclaimed</text><g font-family=\"sans-serif\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"middle\"><rect x=\"30\" y=\"224\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"112\" y=\"256\">Gypsum: calcium</text><text x=\"112\" y=\"274\">displaces sodium</text><rect x=\"220\" y=\"224\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"302\" y=\"256\">Sub-surface drainage</text><text x=\"302\" y=\"274\">lowers water table</text><rect x=\"410\" y=\"224\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"492\" y=\"256\">Leaching with</text><text x=\"492\" y=\"274\">good-quality water</text><rect x=\"600\" y=\"224\" width=\"165\" height=\"76\" rx=\"8\" fill=\"var(--paper)\" stroke=\"var(--rule)\"/><text x=\"682\" y=\"256\">Salt-tolerant crops;</text><text x=\"682\" y=\"274\">green manuring</text></g><line x1=\"197\" y1=\"262\" x2=\"216\" y2=\"262\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowSal)\"/><line x1=\"387\" y1=\"262\" x2=\"406\" y2=\"262\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowSal)\"/><line x1=\"577\" y1=\"262\" x2=\"596\" y2=\"262\" stroke=\"var(--accent)\" stroke-width=\"2\" marker-end=\"url(#arrowSal)\"/><text x=\"30\" y=\"336\" font-family=\"sans-serif\" font-size=\"11\" fill=\"var(--muted)\">Reclamation reverses the chemistry: remove the sodium, lower the water, flush the salt, keep the soil covered.</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The card that told a farmer what his soil was missing",
+    "body": "On 19 February 2015, at Suratgarh in Rajasthan — a town in the middle of an arid, canal-irrigated tract — the Soil Health Card Scheme was launched. The idea was disarmingly simple. Instead of guessing, a farmer would send a sample of his soil to a laboratory and receive a card telling him what his field had and what it lacked: nitrogen, phosphorus, potash, sulphur, zinc, iron, pH, organic carbon. The scheme's real target was not the soil but the habit — the reflex of reaching for another bag of urea. A farmer who knows his field is short of zinc and long on phosphorus will not buy the same fertiliser twice. That is what a soil health card is: a bank statement for the ground under your feet."
+  },
+  "exam": {
+    "prelims": [
+      "Match the soil to its parent material: black soil to Deccan basalt, red soil to crystalline igneous and metamorphic rock, laterite to intense leaching under alternating wet and dry monsoon, alluvium to Himalayan river sediment.",
+      "Khadar versus Bhangar: new floodplain alluvium versus older, higher, clayey terrace alluvium with kankar concretions. Bhangar is the less fertile of the two.",
+      "Laterite is a product of leaching, not of aridity — high temperature plus heavy seasonal rainfall removes silica and bases and concentrates iron and aluminium oxides. It hardens on exposure and is used as a building material.",
+      "Saline soils carry sodium chloride and sulphate; alkaline soils carry sodium carbonate. Gypsum (calcium sulphate) is the standard chemical amendment, and it must be paired with drainage and leaching.",
+      "Peaty soils are waterlogged, highly organic and acidic — Kuttanad in Kerala, parts of Odisha and Tamil Nadu, and the Sundarbans. Kuttanad's paddy fields lie below sea level.",
+      "Know the institutional names: Soil Health Card Scheme (2015, twelve parameters), Paramparagat Krishi Vikas Yojana, National Programme for Organic Production, Sikkim as India's first fully organic state (2016), and ISRO's Desertification and Land Degradation Atlas."
+    ],
+    "mains": [
+      "India's most fertile soils are also its most nutrient-deficient. Examine how the Soil Health Card Scheme seeks to shift Indian agriculture from a fertiliser-subsidy mindset to a nutrient-balance mindset, and what limits its effectiveness.",
+      "Discuss the causes of secondary salinisation and waterlogging in India's canal commands. Evaluate the technical and institutional measures available for reclaiming saline-alkaline land, with examples.",
+      "Land degradation is a slow disaster that rarely makes headlines. Analyse the interlinkages between soil degradation, food security and human nutrition, and suggest how watershed development and organic farming can be made complementary rather than competing strategies."
+    ],
+    "keyTerms": [
+      {
+        "term": "Regur",
+        "meaning": "Black cotton soil formed from the weathering of Deccan basalt; clayey, moisture-retentive, self-ploughing, rich in lime and potash."
+      },
+      {
+        "term": "Khadar / Bhangar",
+        "meaning": "New alluvium of the active floodplain versus older alluvium on higher terraces; the first is renewed by floods and more fertile."
+      },
+      {
+        "term": "Laterite",
+        "meaning": "A leached soil of the humid tropics in which silica and bases are removed and iron and aluminium oxides remain; hardens into brick-like blocks on exposure."
+      },
+      {
+        "term": "Usar / Reh / Kallar",
+        "meaning": "Local names for saline and alkaline soils of the Indo-Gangetic plain and coastal tracts, marked by a white salt crust at the surface."
+      },
+      {
+        "term": "Secondary salinisation",
+        "meaning": "Salt accumulation caused by human action — usually irrigation without drainage raising the water table and bringing salts to the surface by capillary rise."
+      },
+      {
+        "term": "Self-ploughing",
+        "meaning": "The deep cracks that open in black soil as it dries, aerating the soil and breaking it up without mechanical ploughing."
+      },
+      {
+        "term": "Soil Health Card",
+        "meaning": "A card issued to each farm holding reporting twelve soil parameters — macronutrients, sulphur, micronutrients, pH, electrical conductivity and organic carbon — with crop-wise nutrient advice."
+      },
+      {
+        "term": "Desertification",
+        "meaning": "Land degradation in arid, semi-arid and dry sub-humid areas resulting from climatic variation and human activity; India is a party to the UNCCD and hosted COP14 in 2019."
+      }
+    ]
+  },
+  "recap": [
+    "Soil forms from five factors — parent rock, climate, relief, organisms and time. In India, parent material and the monsoon dominate, which is why the country splits into transported alluvium in the plains and residual, leached soils on the Peninsula.",
+    "The ICAR's eight major soil types are a genetic classification: alluvial, black, red, laterite, forest, arid, saline-alkaline and peaty. Colour is a clue to formation, not a definition.",
+    "Black soil is good for cotton because montmorillonite clay holds moisture through a dry spell, the soil is rich in lime and potash, and its stickiness anchors a deep root system. Laterite forms by intense leaching under alternating wet and dry conditions, leaving iron and aluminium oxides behind.",
+    "Salinity has two pathways — natural capillary rise in arid climates, and induced waterlogging from irrigation without drainage. Reclamation means gypsum to displace sodium, drainage to lower the water table, leaching to flush the salt, and salt-tolerant crops to hold the soil meanwhile.",
+    "Degradation is a self-reinforcing cycle: erosion, nutrient loss, compaction, reduced infiltration, more runoff, more erosion. Conservation therefore has to work at several points at once — bunding, terracing, shelter belts, green manuring, drainage and watershed development.",
+    "Soil health is human health. Crops grown on zinc- and iron-deficient soil are themselves deficient, which is why the Soil Health Card Scheme and organic farming matter beyond the farm gate."
+  ],
+  "nextUp": "Soils are the stage; vegetation is the cast that stands on it. Next time we walk into India's forests — the tropical evergreen of the Western Ghats and the north-east, the vast sal and teak deciduous belt, the thorn scrub of the semi-arid interior, the montane and alpine communities of the Himalaya, and the mangroves of the Sundarbans and the Bhitarkanika. We will ask how rainfall, temperature and altitude decide which forest grows where, how India measures its forest cover and why 'forest cover' and 'forest' are not the same thing, and what sacred groves, the Joint Forest Management experiment, the Forest Rights Act and the growing menace of invasive species and forest fires tell us about who actually looks after India's green cover.",
+  "references": [
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+      "kind": "official"
+    },
+    {
+      "label": "NCERT Class XII — India: People and Economy",
+      "href": "https://ncert.nic.in/textbook.php?legy2=0-9",
+      "kind": "official"
+    },
+    {
+      "label": "Ministry of Environment, Forest and Climate Change",
+      "href": "https://moef.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Soil",
+      "href": "https://en.wikipedia.org/wiki/Soil",
+      "kind": "wiki"
+    },
+    {
+      "label": "Survey of India",
+      "href": "https://surveyofindia.gov.in/",
+      "kind": "official"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I · Mains GS-III",
+    "unitId": "geo-india-resources",
+    "unitTitle": "India's Natural Ledger: Soil, Forest, Water, Minerals",
+    "lessonId": "geo-india-res-1",
+    "lessonNumber": 1,
+    "lessonCount": 4,
+    "seriesLessonNumber": 33,
+    "syllabusNode": "Geography — Soils, vegetation, water, minerals and energy resources of India"
+  },
+  "handoff": {
+    "covered": [
+      "How a Rock Becomes a Resource",
+      "Alluvium: The Soil That Rivers Keep Giving",
+      "Black Soil: Why Cotton Loves the Deccan",
+      "Red, Yellow and Laterite: The Leached Soils",
+      "The Marginal Soils: Arid, Forest, Mountain, Saline, Peaty",
+      "Degradation, Conservation and the Soil Health Card"
+    ],
+    "next": "Forests and Vegetation: The Green Cover — forest types (tropical evergreen, deciduous, thorn, montane, mangrove, alpine), distribution and climate controls, forest cover assessment, sacred groves, biodiversity hotspots, deforestation and afforestation, Joint Forest Management, the Forest Rights Act, invasive species and forest fires.",
+    "notes": "Three new figures were built. 'soil-map' is the schematic India outline with clipped colour zones for alluvial, arid, black, red and yellow, laterite, and forest and mountain soils, plus a legend — reuse it for any question on soil distribution, crop suitability or the transported-versus-residual contrast. 'degradation-cycle' is the four-box clockwise loop (erosion, nutrient loss, compaction, salinity) with the line 'degradation is a loop, not an event' — reuse it for soil conservation, land degradation, desertification and any question on why single interventions fail. 'salinity-reclamation' is the two-row flow diagram, build-versus-reclaim — reuse it for salinity, alkalinity, canal-command waterlogging, and the gypsum question. Callbacks paid: the monsoon's alternating wet and dry rhythm from Lessons 30 and 31 is the mechanism behind laterite formation, and the drought-prone regions from Lesson 32's 'hazard-map' overlap almost exactly with the arid-soil belt, which is worth pointing out explicitly next time. Deliberately left for later: the detailed chemistry of soil profiles and horizons, the full ICAR soil survey classification hierarchy, the economics of fertiliser subsidy, and the climate-change projection literature on soil carbon. The 'river-regimes' hydrograph from Lesson 29 is still unused and remains the natural figure for a water-resources lesson. This lesson opens the four-part resources unit; the next three are forests and vegetation, water resources, and minerals and energy."
+  }
+}

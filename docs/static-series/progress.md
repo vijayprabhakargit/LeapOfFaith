@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 32 / 347 lessons complete.
-**Next up:** Soils of India: A Living Resource (`geo-india-res-1`) — Geography, lesson 1 of 4.
+**Progress:** 33 / 347 lessons complete.
+**Next up:** Forests and Vegetation: The Green Cover (`geo-india-res-2`) — Geography, lesson 2 of 4.
 
 ## Subjects
 
-- **Geography** — 32/60 lessons (15 units)
+- **Geography** — 33/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -94,12 +94,12 @@ _Geography — Indian monsoon, climate regions and climate hazards_
 - [x] Indian Climate Regions and Rainfall Variability (`geo-india-2-monsoon`) — 2026-12-21
 - [x] Droughts, Floods and Climate Hazards (`geo-india-3-monsoon`) — 2026-12-22
 
-### India's Natural Ledger: Soil, Forest, Water, Minerals — 0/4 · not started
+### India's Natural Ledger: Soil, Forest, Water, Minerals — 1/4 · in progress
 
 _Geography — Soils, vegetation, water, minerals and energy resources of India_
 
-- [ ] Soils of India: A Living Resource (`geo-india-res-1`) — **next**
-- [ ] Forests and Vegetation: The Green Cover (`geo-india-res-2`)
+- [x] Soils of India: A Living Resource (`geo-india-res-1`) — 2026-12-23
+- [ ] Forests and Vegetation: The Green Cover (`geo-india-res-2`) — **next**
 - [ ] Water Resources and Irrigation (`geo-india-res-3`)
 - [ ] Minerals and Energy: The Resource Base (`geo-india-res-4`)
 

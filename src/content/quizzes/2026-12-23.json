@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T01:33:40.425Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2026-12-23",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Special Intensive Revision (SIR) of electoral rolls:\n1. The Supreme Court extended the deadline for submission of enumeration forms in the Delhi SIR to December 31.\n2. Final electoral rolls for Delhi are to be published on January 31.\n3. Electoral rolls are prepared under the Representation of the People Act, 1950.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "The Supreme Court extended the Delhi SIR enumeration deadline to December 31 and final rolls are due on January 31; electoral rolls are prepared under the RP Act, 1950. Hence all three statements are correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding India's monetary policy framework:\n1. The RBI's flexible inflation target is 4% CPI inflation with a tolerance band of 2–6%.\n2. The Monetary Policy Committee has six members, and the Governor has a casting vote.\n3. The inflation target is set by the Monetary Policy Committee.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "The RBI's flexible inflation target is 4% CPI with a 2–6% band, and the six-member MPC includes the Governor with a casting vote. The target itself is set by the Government in consultation with the RBI, not by the MPC, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. In late 2026, global temperatures exceeded 2°C above pre-industrial levels for 12 consecutive days starting 19 November.\n2. The Paris Agreement aims to keep warming well below 2°C, ideally 1.5°C.\n3. A breach of the 2°C threshold automatically triggers binding sanctions under the Paris Agreement.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The brief notes a 12-day breach above 2°C from 19 November 2026, and the Paris Agreement's goal is well below 2°C, ideally 1.5°C. The Paris Agreement does not impose automatic binding sanctions for such a breach, so only two statements are correct.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Strait of Hormuz lies between Iran and the Musandam Peninsula of which one of the following countries?",
+      "options": [
+        "Oman",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Qatar"
+      ],
+      "answer": 0,
+      "explanation": "The Strait of Hormuz narrows between Iran to the north and Oman's Musandam Peninsula to the south; it connects the Persian Gulf with the Gulf of Oman.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Madhubani — Bihar\n2. Warli — Maharashtra\n3. Pattachitra — Odisha\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Madhubani is associated with Bihar, Warli with Maharashtra and Pattachitra with Odisha; all three pairs are correctly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The FP-7 is a domestically produced Ukrainian ballistic missile.\nStatement-II: Ballistic missiles are powered throughout their flight.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 2,
+      "explanation": "Ukraine claimed the first combat use of its domestically produced FP-7 ballistic missile in December 2026. Ballistic missiles are powered mainly during the boost phase and then follow a ballistic trajectory, so Statement-II is incorrect.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The Black Sea Grain Initiative, brokered in July 2022, was an agreement between the United Nations and which one of the following countries?",
+      "options": [
+        "Russia",
+        "Türkiye",
+        "Ukraine",
+        "Romania"
+      ],
+      "answer": 1,
+      "explanation": "The Black Sea Grain Initiative was brokered in July 2022 by the UN and Türkiye through a Joint Coordination Centre in Istanbul; Russia withdrew in July 2023.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements:\n1. Section 16 of the Representation of the People Act, 1950, provides that a person who is not a citizen of India is not entitled to be registered in an electoral roll.\n2. Electoral rolls are prepared under the Representation of the People Act, 1950.\n3. The Election Commission of India is a statutory body created by the Representation of the People Act, 1950.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "3 only"
+      ],
+      "answer": 3,
+      "explanation": "Section 16 of the RP Act, 1950 bars non-citizens from electoral rolls, and rolls are prepared under that Act. The ECI is a constitutional body under Article 324, not a statutory body under the RP Act, so only statement 3 is NOT correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "India and Canada finalised a UPI linkage under the proposed CEPA. UPI is best described as which one of the following?",
+      "options": [
+        "A wholesale securities settlement system operated by the RBI",
+        "A real-time retail payment system operated by the National Payments Corporation of India",
+        "A cross-border messaging network operated by SWIFT",
+        "A central bank digital currency issued by the RBI"
+      ],
+      "answer": 1,
+      "explanation": "UPI is a real-time retail payment system operated by the National Payments Corporation of India; the India–Canada CEPA process finalised a UPI linkage.",
+      "topic": "Economy"
+    },
+    {
+      "id": 10,
+      "question": "The phrase 'Vasudhaiva Kutumbakam', used as the theme of India's G20 presidency, is drawn from which one of the following?",
+      "options": [
+        "Rigveda",
+        "Arthashastra",
+        "Maha Upanishad",
+        "Bhagavad Gita"
+      ],
+      "answer": 2,
+      "explanation": "Vasudhaiva Kutumbakam, meaning 'the world is one family', is a Sanskrit maxim from the Maha Upanishad and was the theme of India's G20 presidency.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding Ladakh:\n1. Ladakh became a Union Territory without a legislature on 31 October 2019 under the Jammu and Kashmir Reorganisation Act, 2019.\n2. LAHDC Leh and LAHDC Kargil are elected Hill Councils.\n3. The Sixth Schedule of the Constitution applies to Ladakh.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Ladakh became a UT without a legislature on 31 October 2019, and LAHDC Leh and Kargil are elected Hill Councils. The Sixth Schedule applies to Assam, Meghalaya, Tripura and Mizoram, not Ladakh.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements regarding the India-US interim trade pact:\n1. It has drawn scrutiny over its likely effects on Indian farmers and MSMEs.\n2. MSP is announced for 22 mandated crops on the recommendation of the Commission for Agricultural Costs and Prices.\n3. MSP is a legal right enforceable in courts.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The India-US interim trade pact has been criticised for its possible impact on farmers and MSMEs, and MSP is announced for 22 mandated crops on CACP recommendations. MSP is a price assurance, not a legal right enforceable in courts.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "In the same sanctions round in which the United States designated two Indian entities over alleged Iranian petroleum trade, it also targeted the solar industry of which one of the following countries?",
+      "options": [
+        "Venezuela",
+        "Iran",
+        "North Korea",
+        "Cuba"
+      ],
+      "answer": 3,
+      "explanation": "The US sanctions round that designated two Indian entities over Iranian petroleum trade also targeted Cuba's solar industry, which relies on Chinese panels.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding climate extremes in late 2026:\n1. Canada experienced a snow drought.\n2. Bolivia experienced floods.\n3. These events occurred while climate negotiators were meeting.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "The brief records Canada's snow drought and Bolivia's floods in late 2026, occurring while climate negotiators were meeting; all three statements are correct.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following is the world's largest coal-producing company?",
+      "options": [
+        "Coal India Limited",
+        "Shenhua Group",
+        "Peabody Energy",
+        "BHP"
+      ],
+      "answer": 0,
+      "explanation": "Coal India Limited, incorporated in 1975, is described as the world's largest coal-producing company; Eastern Coalfields is one of its subsidiaries.",
+      "topic": "Economy"
+    }
+  ]
+}
