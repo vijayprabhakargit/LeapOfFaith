@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-23T01:33:13.483Z",
+  "updatedAt": "2026-12-24T03:23:24.232Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -167,24 +167,33 @@
       "lessonId": "geo-india-res-1",
       "unitId": "geo-india-resources",
       "date": "2026-12-23"
+    },
+    {
+      "lessonId": "geo-india-res-2",
+      "unitId": "geo-india-resources",
+      "date": "2026-12-24"
     }
   ],
   "current": {
     "unitId": "geo-india-resources",
-    "lessonId": "geo-india-res-2"
+    "lessonId": "geo-india-res-3"
   },
   "lastHandoff": {
-    "date": "2026-12-23",
-    "lessonId": "geo-india-res-1",
+    "date": "2026-12-24",
+    "lessonId": "geo-india-res-2",
     "covered": [
-      "How a Rock Becomes a Resource",
-      "Alluvium: The Soil That Rivers Keep Giving",
-      "Black Soil: Why Cotton Loves the Deccan",
-      "Red, Yellow and Laterite: The Leached Soils",
-      "The Marginal Soils: Arid, Forest, Mountain, Saline, Peaty",
-      "Degradation, Conservation and the Soil Health Card"
+      "Climate controls on forest type: rainfall amount and seasonality at low altitude, altitude and temperature above",
+      "Tropical evergreen forest and why the Western Ghats carry it (orographic rainfall on the windward slope, rain shadow on the leeward side)",
+      "Tropical deciduous forest (moist and dry) as India's most widespread type, keyed to the monsoon's wet-dry rhythm",
+      "Thorn forest of the dry northwest; montane zonation (wet temperate to temperate) and alpine scrub and bugyals; mangrove adaptations — stilt roots, pneumatophores, vivipary",
+      "Champion and Seth's sixteen major forest types; distribution of the three dense-forest concentrations; largest forest cover by area (Madhya Pradesh) and by proportion (Mizoram)",
+      "Forest cover assessment: Forest Survey of India, biennial ISFR since 1987, canopy-density classes, tree cover, and the Recorded Forest Area versus Forest Cover distinction",
+      "National Forest Policy 1988 targets (33 per cent overall, 60 per cent in hills); ISFR 2021 figures; forests as a carbon sink and India's NDC pledge",
+      "Sacred groves (devrai, kavu, oran, sarna, devarakadu, law kyntang) and the four biodiversity hotspots touching India",
+      "Joint Forest Management (1990 circular, Arabari precedent) and the Forest Rights Act, 2006, including Community Forest Resource rights and the Gram Sabha's role",
+      "Invasive alien species and forest fires: causes, season, fire-prone chir pine forests, fire ecology and FSI's satellite fire alerts"
     ],
-    "next": "Forests and Vegetation: The Green Cover — forest types (tropical evergreen, deciduous, thorn, montane, mangrove, alpine), distribution and climate controls, forest cover assessment, sacred groves, biodiversity hotspots, deforestation and afforestation, Joint Forest Management, the Forest Rights Act, invasive species and forest fires.",
-    "notes": "Three new figures were built. 'soil-map' is the schematic India outline with clipped colour zones for alluvial, arid, black, red and yellow, laterite, and forest and mountain soils, plus a legend — reuse it for any question on soil distribution, crop suitability or the transported-versus-residual contrast. 'degradation-cycle' is the four-box clockwise loop (erosion, nutrient loss, compaction, salinity) with the line 'degradation is a loop, not an event' — reuse it for soil conservation, land degradation, desertification and any question on why single interventions fail. 'salinity-reclamation' is the two-row flow diagram, build-versus-reclaim — reuse it for salinity, alkalinity, canal-command waterlogging, and the gypsum question. Callbacks paid: the monsoon's alternating wet and dry rhythm from Lessons 30 and 31 is the mechanism behind laterite formation, and the drought-prone regions from Lesson 32's 'hazard-map' overlap almost exactly with the arid-soil belt, which is worth pointing out explicitly next time. Deliberately left for later: the detailed chemistry of soil profiles and horizons, the full ICAR soil survey classification hierarchy, the economics of fertiliser subsidy, and the climate-change projection literature on soil carbon. The 'river-regimes' hydrograph from Lesson 29 is still unused and remains the natural figure for a water-resources lesson. This lesson opens the four-part resources unit; the next three are forests and vegetation, water resources, and minerals and energy."
+    "next": "Water Resources and Irrigation — water availability and demand; precipitation and river basins; groundwater and aquifers; irrigation types (canal, tank, well, drip, sprinkler); major irrigation projects; inter-basin transfer debates; dam impacts; water quality; rainwater harvesting; watershed management; water-use efficiency; India's water crisis.",
+    "notes": "Three new figures were built. 'forest-profile' is the two-axis schematic — rainfall falling left to right along the bottom band, altitude rising up the left — with evergreen, moist deciduous, dry deciduous and thorn in the low band, montane and alpine above, and mangrove as a separate strip below the axis. Reuse it for any question on forest types, vegetation belts, or the rainfall-versus-altitude control. 'forest-map' is the schematic India outline with clipped colour zones for evergreen (Western Ghats strip plus northeast), deciduous (central belt), thorn (northwest), a stroked montane/alpine arc along the Himalaya, mangrove dots on the coasts, and the four biodiversity hotspots marked with leader lines — reuse it for forest distribution, biodiversity, protected areas and wildlife questions. 'isfr-flow' is the five-box chain from satellite data to the biennial ISFR, with a panel below carrying the Recorded Forest Area versus Forest Cover distinction — reuse it for any question on forest cover measurement, forest policy targets, or the 'cover up, quality down' debate. Callbacks paid: the monsoon's alternating wet-and-dry rhythm from Lessons 30 and 31 is named explicitly as the mechanism behind deciduous leaf-shedding, and the overlap between the thorn forest belt, the arid soil belt and the drought-prone regions from Lesson 32's 'hazard-map' is pointed out in the distribution section. The 'soil-map' figure from Lesson 33 sits directly under 'forest-map' and the two can be shown together to make the soil-vegetation correspondence visible. Deliberately left for later: the full Champion and Seth sub-type hierarchy, the economics of compensatory afforestation and CAMPA funds, the detailed law on critical wildlife habitats, and the climate-change projection literature on forest dieback and shifting vegetation belts. The 'river-regimes' hydrograph from Lesson 29 is still unused and is the natural figure for the water-resources lesson that follows."
   }
 }

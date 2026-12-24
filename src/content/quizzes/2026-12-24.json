@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T03:23:52.720Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-18",
+  "windowEnd": "2026-12-24",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA):\n1. PESA extends Part IX of the Constitution to Fifth Schedule Areas and came into force on 24 December 1996.\n2. It covers Scheduled Areas in ten States, including Chhattisgarh, Jharkhand and Telangana.\n3. Under PESA, the Gram Sabha must be consulted before land acquisition and before rehabilitation of persons displaced from Scheduled Areas.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three statements are correct. PESA, 1996 extends Part IX to Fifth Schedule Areas, applies to ten States including Chhattisgarh, Jharkhand and Telangana, and mandates Gram Sabha consultation on land acquisition and rehabilitation. The Chhattisgarh Adivasi protest has again focused attention on PESA implementation.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the US–China trade truce:\n1. The US and China extended their trade truce, reached at Busan, by six months to 10 July 2027.\n2. The extension followed talks between Donald Trump and Xi Jinping.\n3. The Busan agreement is a comprehensive free trade agreement ratified by the legislatures of both countries.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 are correct: the Busan trade truce was extended by six months to 10 July 2027 after Trump–Xi talks. Statement 3 is wrong because the Busan arrangement is a trade truce, not a ratified comprehensive FTA.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. Reservoir storage in India has fallen below 2023 levels and is approaching 2015 drought levels.\n2. Wheat acreage is at risk of its steepest drop in 26 years amid a weak monsoon.\n3. The southwest monsoon delivers about 50 per cent of India's annual rainfall during June–September.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Statements 1 and 2 are correct as per the news briefs on weak monsoon stress. Statement 3 is incorrect because the southwest monsoon delivers about 75 per cent of India's annual rainfall during June–September.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Reko Diq, recently in the news in the context of Pakistan–Afghanistan tensions, is a copper-gold mine located in which one of the following provinces of Pakistan?",
+      "options": [
+        "Khyber Pakhtunkhwa",
+        "Sindh",
+        "Balochistan",
+        "Punjab"
+      ],
+      "answer": 2,
+      "explanation": "Reko Diq is a copper-gold mine in Balochistan's Chagai district. Pakistan cited an attack on the Reko Diq project while announcing strikes inside Afghanistan.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs:\n1. Bihu — Assam\n2. Chhau — West Bengal\n3. Theyyam — Tamil Nadu\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Bihu is associated with Assam and Chhau with West Bengal (among other eastern States), so pairs 1 and 2 are correct. Theyyam is a ritual performance form of Kerala, not Tamil Nadu.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: Mule accounts are bank accounts used by fraudsters to receive, layer and withdraw illicit money.\nStatement-II: Mule accounts are typically opened using fraudulently obtained KYC.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Both statements are correct. Fraudulently obtained KYC enables mule accounts, which are then used to layer and withdraw illicit funds; the Bank of Maharashtra fraud probe involved mule accounts across 14 States.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Romania, recently in the news after drone attacks on ships in the Black Sea, is a member of which one of the following?",
+      "options": [
+        "NATO only",
+        "European Union only",
+        "Both NATO and the European Union",
+        "Neither NATO nor the European Union"
+      ],
+      "answer": 2,
+      "explanation": "Romania is a NATO and EU member on the Black Sea, forming part of NATO's eastern flank. The reported attack involved a Panama-flagged oil tanker and two Indian seafarers were evacuated to Romania.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements:\n1. The Madras High Court has set aside backward classes reservation extended to Christian communities in Tamil Nadu.\n2. High Courts exercise writ jurisdiction under Article 226 of the Constitution.\n3. The Supreme Court alone can strike down a State law as unconstitutional; High Courts cannot.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Only statement 3 is not correct. High Courts can strike down State laws as unconstitutional under their power of judicial review; the Madras High Court's quota verdict illustrates this. Statements 1 and 2 are correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "A passer-by helps victims of a road accident and later fears being harassed for giving details. Which one of the following provisions of Indian law is most directly intended to protect such a Good Samaritan?",
+      "options": [
+        "Section 144 of the Code of Criminal Procedure, 1973",
+        "Section 16 of the Representation of the People Act, 1950",
+        "Section 70B of the Information Technology Act, 2000",
+        "Section 134A of the Motor Vehicles Act, 1988"
+      ],
+      "answer": 3,
+      "explanation": "Section 134A of the Motor Vehicles Act, 1988, inserted by the 2019 amendment, protects Good Samaritans who assist road-crash victims. The Delhi DTC bus crash has renewed attention on road-safety governance.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "El Niño, often referred to in discussions on monsoon variability, is best described as which one of the following?",
+      "options": [
+        "A periodic cooling of the eastern tropical Pacific Ocean",
+        "A periodic warming of the central and eastern tropical Pacific Ocean",
+        "A periodic warming of the Indian Ocean",
+        "A weakening of the Walker circulation over the Atlantic Ocean"
+      ],
+      "answer": 1,
+      "explanation": "El Niño is a naturally recurring warming of central and eastern tropical Pacific waters. It can intensify droughts in some regions and floods in others, affecting monsoon variability.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding citizenship in India:\n1. The Citizenship Act, 1955 provides for acquisition of citizenship by birth, descent, registration, naturalisation and incorporation of territory.\n2. The Constitution of India provides for single citizenship.\n3. The Constitution permits dual citizenship for Persons of Indian Origin.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "Statements 1 and 2 are correct. India provides for single citizenship and does not permit dual citizenship; Overseas Citizenship of India is not dual citizenship, so statement 3 is wrong.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Consider the following statements:\n1. The GST Council is a constitutional body established under Article 279A of the Constitution.\n2. The Central GST (Amendment) Bill, 2026, was recently in the news.\n3. Under the GST framework, rate changes are decided by the Union Finance Minister alone.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "Statements 1 and 2 are correct. GST rate changes are decided by the GST Council, not by the Union Finance Minister alone, so statement 3 is incorrect.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The Durand Line, often in the news in the context of Afghanistan–Pakistan tensions, is the border between which two countries?",
+      "options": [
+        "Afghanistan and Pakistan",
+        "India and Pakistan",
+        "Iran and Pakistan",
+        "China and Afghanistan"
+      ],
+      "answer": 0,
+      "explanation": "The Durand Line is the border between Afghanistan and Pakistan. Pakistan's recent strikes inside Afghanistan have again focused attention on this disputed frontier.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 14,
+      "question": "Commercial coal mining auctions for private sale of coal began in India in which one of the following years?",
+      "options": [
+        "2014",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "answer": 2,
+      "explanation": "Commercial coal mining auctions for private sale of coal began in 2020, opening the sector beyond captive mining. The Chinakuri disaster has renewed scrutiny of coal-sector safety and regulation.",
+      "topic": "Economy"
+    },
+    {
+      "id": 15,
+      "question": "India shares its longest land border with which one of the following countries?",
+      "options": [
+        "China",
+        "Pakistan",
+        "Nepal",
+        "Bangladesh"
+      ],
+      "answer": 3,
+      "explanation": "India shares its longest land border, about 4,096 km, with Bangladesh. The recent political unrest in Bangladesh has kept this border and India–Bangladesh relations in focus.",
+      "topic": "Geography"
+    }
+  ]
+}
