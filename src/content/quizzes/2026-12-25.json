@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T03:18:15.192Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-25",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the Departmentally Related Standing Committees (DRSCs) of Parliament:\n1. A Bill referred to a DRSC is not withdrawn and returns to the House after the committee tables its report.\n2. Recommendations of a DRSC on a Bill are binding on the House.\n3. The Standing Committee on Finance is one of the 24 DRSCs, each with 31 members (21 Lok Sabha + 10 Rajya Sabha).\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "A Bill referred to a DRSC is not withdrawn; it returns to the House after the committee reports. Committee recommendations are advisory, not binding, so statement 2 is incorrect. The Standing Committee on Finance is one of the 24 DRSCs with 31 members.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding the recent GST legislative changes:\n1. The Lok Sabha passed three Bills reworking the GST framework.\n2. The Bills withdraw the arrest powers earlier available to tax officials in specified GST cases.\n3. The Bills become law after passage by both Houses of Parliament and assent of the President.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "The Lok Sabha passed three GST-related Bills, including withdrawal of arrest powers of tax officials in specified cases. Like other ordinary Bills, they require passage by both Houses and Presidential assent to become law.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements regarding the Forest Rights Act, 2006:\n1. It recognises individual and community forest rights.\n2. It applies only to forest land located in Fifth Schedule Areas.\n3. It is relevant to rehabilitation concerns in mining belts.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The Forest Rights Act recognises individual and community forest rights and is relevant to displacement and rehabilitation issues in mining belts. It is not confined only to Fifth Schedule Areas, so statement 2 is incorrect.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "The Kerch Strait, recently in the news after strikes on a bridge, separates the Crimean Peninsula from which one of the following?",
+      "options": [
+        "Taman Peninsula",
+        "Kola Peninsula",
+        "Yamal Peninsula",
+        "Chukchi Peninsula"
+      ],
+      "answer": 0,
+      "explanation": "The Kerch Strait connects the Black Sea to the Sea of Azov and separates Crimea from Russia's Taman Peninsula. The other peninsulas are located far to the north or east and are not associated with the Kerch Strait.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of traditional textile crafts and their predominantly associated States:\n1. Chikankari — Uttar Pradesh\n2. Kantha — West Bengal\n3. Phulkari — Haryana\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Chikankari is associated with Uttar Pradesh and Kantha with West Bengal. Phulkari is predominantly associated with Punjab, not Haryana, so only two pairs are correctly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: The Centre's consultation paper on AI regulation favours a risk-based, techno-neutral approach instead of blanket curbs.\nStatement-II: A risk-based approach ties compliance obligations to the level of harm a system can cause.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 0,
+      "explanation": "The consultation paper proposes a risk-based, techno-neutral AI framework rather than blanket rules. A risk-based approach calibrates obligations according to potential harm, which is precisely why it is preferred over blanket curbs.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "The US-brokered Christmas ceasefire between Russia and Ukraine in December 2026 was the first of how many 48-hour pauses?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 2,
+      "explanation": "The Christmas ceasefire was the first of three planned 48-hour pauses: Christmas, New Year, and Orthodox Christmas. It took effect on 23 December 2026 at 2101 GMT.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements regarding the Banking Corporate Governance Reforms Bill, 2026:\n1. The Lok Sabha referred the Bill to the Standing Committee on Finance for detailed scrutiny.\n2. A Bill referred to a Departmentally Related Standing Committee is deemed withdrawn.\n3. Committee recommendations on a Bill are advisory; the House may accept, modify or reject them.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 only",
+        "2 only",
+        "3 only",
+        "1 and 3 only"
+      ],
+      "answer": 1,
+      "explanation": "A Bill referred to a DRSC is not deemed withdrawn; it returns to the House after the committee tables its report. Committee recommendations are advisory, so statement 2 alone is NOT correct.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 9,
+      "question": "In the wake of attacks on vessels in the Strait of Hormuz, India's energy security concerns intensify. Which one of the following best explains why the Strait is strategically critical for India?",
+      "options": [
+        "It is the only route for India's crude oil imports from Russia.",
+        "It connects the Mediterranean Sea to the Red Sea.",
+        "It is the sole route for India's coal imports from Australia.",
+        "A large share of India's crude oil and LNG imports from West Asia transits it."
+      ],
+      "answer": 3,
+      "explanation": "The Strait of Hormuz is a critical chokepoint through which a large share of India's crude oil and LNG imports from West Asia passes. The other options misdescribe the Strait's location or India's import routes.",
+      "topic": "Economy"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following gives the correct chronological order of India's foundational defence agreements with the United States?",
+      "options": [
+        "GSOMIA – LEMOA – COMCASA – BECA",
+        "LEMOA – GSOMIA – COMCASA – BECA",
+        "COMCASA – GSOMIA – LEMOA – BECA",
+        "GSOMIA – COMCASA – LEMOA – BECA"
+      ],
+      "answer": 0,
+      "explanation": "The correct order is GSOMIA (2002), LEMOA (2016), COMCASA (2018) and BECA (2020). These foundational agreements underpin India-US defence interoperability.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding the Collegium system of judicial appointments:\n1. The Collegium system evolved through the Three Judges Cases (1981, 1993, 1998).\n2. It is expressly mentioned in the Constitution of India.\n3. Supersession refers to passing over a senior judge for appointment or elevation.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The Collegium system evolved through the Three Judges Cases and is not expressly mentioned in the Constitution. Supersession means passing over a senior judge for appointment or elevation.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "In the recent Bank of Maharashtra cyber fraud, approximately how much was withdrawn through mule accounts across 14 States?",
+      "options": [
+        "₹51 crore",
+        "₹9 crore",
+        "₹92.5 crore",
+        "₹645 crore"
+      ],
+      "answer": 0,
+      "explanation": "Investigators found that roughly ₹51 crore was withdrawn through mule accounts spread across 14 States. The ₹92.5 crore figure relates to the broader cyber heist, while ₹9 crore was frozen.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "The India–Bangladesh Land Boundary Agreement was operationalised in 2015 through which one of the following Constitutional Amendments?",
+      "options": [
+        "99th Amendment",
+        "100th Amendment",
+        "101st Amendment",
+        "102nd Amendment"
+      ],
+      "answer": 1,
+      "explanation": "The India–Bangladesh Land Boundary Agreement was operationalised through the 100th Constitutional Amendment Act, 2015, which exchanged enclaves and settled adverse possessions.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements regarding the global stocktake under the Paris Agreement:\n1. It assesses collective progress towards the long-term goals of the Paris Agreement.\n2. It is conducted every five years.\n3. The first global stocktake concluded in 2023.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "The global stocktake assesses collective progress under the Paris Agreement, is conducted every five years, and its first cycle concluded in 2023. All three statements are correct.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Which one of the following operates the Unified Payments Interface (UPI), RuPay, IMPS and NACH?",
+      "options": [
+        "Reserve Bank of India",
+        "Securities and Exchange Board of India",
+        "Insurance Regulatory and Development Authority of India",
+        "National Payments Corporation of India"
+      ],
+      "answer": 3,
+      "explanation": "The National Payments Corporation of India (NPCI) operates UPI, RuPay, IMPS and NACH, making it the core operator of India's retail payment rails. The RBI regulates the payments system but does not operate these platforms.",
+      "topic": "Economy"
+    }
+  ]
+}

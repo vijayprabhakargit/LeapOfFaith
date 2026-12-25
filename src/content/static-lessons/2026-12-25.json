@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T03:17:40.462Z",
+  "title": "Water Resources and Irrigation",
+  "subtitle": "India's ledger of rivers, aquifers and canals — and the arithmetic of a thirsty republic",
+  "readMinutes": 11,
+  "hook": "Every June, the sky over India opens. In a good monsoon year, the country receives nearly 4,000 billion cubic metres of water — enough to cover the entire subcontinent half a metre deep. And yet, every summer, we read that Chennai has run dry, that Punjab's tube wells are drilling deeper and deeper, that the Cauvery dispute has flared again. How does a land of such abundance become a land of such anxiety? The answer lies not in how much water India receives, but in how, where, and how wisely it uses it. This lesson is about that arithmetic — and about the choices that flow from it.",
+  "sections": [
+    {
+      "heading": "The Arithmetic of Abundance and Anxiety",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Begin with a number that ought to astonish you. Every year, India receives about 4,000 billion cubic metres (BCM) of water as precipitation — rain and snow. That is roughly four times the volume of Lake Victoria, or enough to cover the entire country half a metre deep. Of this, the Central Water Commission estimates that about 1,869 BCM becomes 'water resource potential' — the water that flows in rivers and recharges aquifers. But not all of it can be used. After accounting for evaporation, soil moisture, and flows that cannot be captured, only about 1,123 BCM is 'utilisable' — 690 BCM of surface water and 433 BCM of groundwater."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the demand side. India has about 17–18 per cent of the world's population but only about 4 per cent of its freshwater. Per capita water availability has fallen from roughly 5,177 cubic metres per year in 1951 to around 1,500 cubic metres today. The Falkenmark Water Stress Index — a standard measure — says that below 1,700 cubic metres per person per year, a country is 'water-stressed'; below 1,000, it is 'water-scarce'. India is already in the stressed category, and some regions are well into scarcity."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where does the water go? Agriculture takes about 78 per cent of India's freshwater use, industry about 6 per cent, domestic use about 6 per cent, and energy and other uses the rest. This is the fundamental asymmetry of Indian water: the sector that produces the least economic value per drop — agriculture — consumes the most. Any serious conversation about India's water future must begin with this arithmetic."
+        },
+        {
+          "type": "figure",
+          "figureId": "water-budget"
+        },
+        {
+          "type": "callout",
+          "title": "A word of caution",
+          "text": "The Falkenmark index is a useful shorthand, but remember it is a national average. Within India, per capita availability varies enormously — from water-rich Brahmaputra basins to water-scarce regions of Rajasthan and Tamil Nadu.",
+          "tone": "note"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Where the Rain Falls — Precipitation and River Basins",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The monsoon delivers about 75 per cent of India's annual rainfall in just four months, June to September. But it is wildly uneven in space. Mawsynram and Cherrapunji in Meghalaya receive over 11,000 millimetres a year — among the wettest places on Earth. Jaisalmer in Rajasthan receives less than 150 millimetres. The Western Ghats and the northeast get drenched; the leeward Deccan and the northwest stay dry. This spatial unevenness is the first fact of India's water geography."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's rivers fall into two great families. The Himalayan rivers — the Indus, the Ganga, the Brahmaputra — are snow-fed and perennial. They flow all year, fed by glaciers in summer and monsoon rain in the rainy season. The peninsular rivers — the Godavari, Krishna, Cauvery, Mahanadi, Narmada, Tapti — are rain-fed and seasonal. They swell in the monsoon and shrink to a trickle in summer. The Ganga basin alone covers about a quarter of India's land area and supports over 40 per cent of its population."
+        },
+        {
+          "type": "paragraph",
+          "text": "Put the two facts together — uneven rainfall and seasonal rivers — and you have the root of India's water problem. Water falls in the wrong places at the wrong times. The monsoon is a 'boom or bust' phenomenon: too much rain in too few days, then nothing for months. The challenge of Indian water management is, at its heart, the challenge of moving water from where and when it is abundant to where and when it is needed."
+        },
+        {
+          "type": "figure",
+          "figureId": "basin-map"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Hidden Reservoir — Groundwater and Aquifers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An aquifer is a body of rock or sediment that can hold and transmit water. Think of it as a sponge buried underground. In India, there are two broad types. The alluvial aquifers of the Indo-Gangetic plains — made of sand, silt, and gravel — are porous and hold vast quantities of water. The hard-rock aquifers of the Deccan — granite, basalt, gneiss — hold water only in fractures and weathered zones, and are far less productive."
+        },
+        {
+          "type": "paragraph",
+          "text": "India is the world's largest user of groundwater, extracting about 25 per cent of the global total. The Green Revolution of the 1960s and 1970s, combined with subsidised electricity and the spread of cheap tube wells, triggered what is often called a 'tubewell revolution'. Today, groundwater irrigates more than 60 per cent of India's irrigated area — a share that has grown steadily as canal irrigation has stagnated."
+        },
+        {
+          "type": "paragraph",
+          "text": "But recharge is not keeping pace with extraction. The Central Ground Water Board (CGWB) classifies assessment units — usually blocks or mandals — as 'safe', 'semi-critical', 'critical', or 'over-exploited'. In recent assessments, over 1,100 blocks across the country were categorised as over-exploited, meaning annual extraction exceeds annual recharge. The concentration is striking: Punjab, Haryana, Rajasthan, western Uttar Pradesh, and parts of Tamil Nadu and Karnataka."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why is north-west India so severely depleted? Three reasons stand out. First, the paddy–wheat cropping cycle, which demands enormous quantities of water — a single hectare of paddy can consume 10–15 million litres in a season. Second, free or heavily subsidised electricity for pumping, which removes any incentive to conserve. Third, the semi-arid climate, with low and erratic rainfall. The result is a 'cone of depression' — the water table falling by a metre or more a year in some districts, and tube wells having to be drilled deeper and deeper."
+        },
+        {
+          "type": "figure",
+          "figureId": "aquifer"
+        },
+        {
+          "type": "callout",
+          "title": "Exam focus",
+          "text": "Prelims favourite: the CGWB's four-fold classification of groundwater blocks (safe, semi-critical, critical, over-exploited) and the concentration of over-exploited blocks in the north-west. Mains: link groundwater depletion to the Green Revolution, electricity subsidies, and crop patterns.",
+          "tone": "exam"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "How India Waters Its Fields — The Four Irrigations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Canal irrigation is the oldest modern system. Water is diverted from a river or reservoir through a network of canals and distributaries, flowing by gravity. The Upper Ganga Canal, built in 1854, was one of the first; the Indira Gandhi Canal in Rajasthan is the world's longest. Canals are capital-intensive but efficient at scale. Their problems are equally well known: waterlogging and salinity in command areas (because of over-irrigation and poor drainage), and tail-end farmers often getting little or no water."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tank irrigation is a traditional system, especially in peninsular India. Rainwater is stored in artificial tanks — called eri in Tamil Nadu, kere in Karnataka, cheruvu in Telangana. Tanks are decentralised, community-managed, and recharge groundwater. But they have declined sharply over the past century, due to silting, encroachment, and competition from tube wells. In Tamil Nadu, the area under tank irrigation has fallen by more than half since the 1960s."
+        },
+        {
+          "type": "paragraph",
+          "text": "Well irrigation — dug wells and tube wells — is now the dominant source of irrigation in India, accounting for over 60 per cent of irrigated area. It is cheap, on-demand, and controlled by the farmer. But it is also the most vulnerable to over-extraction, because the same aquifer that supplies one farmer is drawn down by his neighbour."
+        },
+        {
+          "type": "paragraph",
+          "text": "Drip and sprinkler irrigation — collectively called micro-irrigation — are the most water-efficient methods. Drip irrigation delivers water directly to the root zone through emitters, drop by drop; it can save 30–60 per cent of water compared with flood irrigation, and often increases yields. Sprinkler irrigation sprays water overhead, mimicking rainfall. The Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) promotes micro-irrigation under the slogan 'Per Drop More Crop'."
+        },
+        {
+          "type": "callout",
+          "title": "Canal vs tank irrigation",
+          "text": "Canals are gravity-fed from rivers or reservoirs, capital-intensive, prone to waterlogging and tail-end deprivation. Tanks are rainwater-fed, decentralised, community-managed, and recharge groundwater — but have declined due to silting and encroachment.",
+          "tone": "exam"
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "Dams, Links and Disputes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has over 5,000 large dams. The Bhakra-Nangal project on the Sutlej, the Hirakud on the Mahanadi, the Nagarjuna Sagar on the Krishna, the Sardar Sarovar on the Narmada, the Tehri on the Bhagirathi — these are the 'temples of modern India', as Jawaharlal Nehru called them. They provide irrigation, electricity, flood control, and drinking water. Without them, the Green Revolution would have been impossible."
+        },
+        {
+          "type": "quote",
+          "text": "Dams are the temples of modern India.",
+          "attribution": "Jawaharlal Nehru"
+        },
+        {
+          "type": "paragraph",
+          "text": "But dams also have costs. Submergence displaces communities — the Narmada Bachao Andolan, led by Medha Patkar, became the symbol of this struggle. Dams trap silt, starving deltas and causing coastal erosion. They block fish migration and alter downstream ecology. The World Commission on Dams, in its 2000 report, argued for a more balanced approach that weighs benefits against social and environmental costs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inter-basin transfer — the idea of moving water from 'surplus' basins to 'deficit' ones — has a long history in India. The National Perspective Plan of 1980 proposed 30 links: 16 peninsular and 14 Himalayan. The Ken-Betwa link, connecting the Ken and Betwa rivers in Madhya Pradesh and Uttar Pradesh, is the first to be taken up. Arguments for: balancing regional disparities, providing drought relief, and controlling floods. Arguments against: ecological disruption, displacement, huge costs, interstate disputes, and the uncertainty of climate change — what if the 'surplus' basin dries up?"
+        },
+        {
+          "type": "callout",
+          "title": "Interlinking rivers — the debate",
+          "text": "For: surplus-deficit balancing, drought and flood management, increased irrigation and power. Against: ecological damage, displacement, cost overruns, interstate disputes, and climate uncertainty. The Ken-Betwa link is the first to be implemented.",
+          "tone": "exam"
+        }
+      ],
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "heading": "The Way Forward — Harvesting, Managing, Conserving",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rainwater harvesting — capturing and storing rain for later use — is an ancient Indian practice. Khadin in Rajasthan, johad and kund, baoli (stepwells), tanka, ahar-pyne in Bihar, zabo in Nagaland — the list is long. Modern rooftop harvesting is now mandatory in Tamil Nadu, and is being promoted in other states. The principle is simple: catch water where it falls, rather than letting it run off."
+        },
+        {
+          "type": "paragraph",
+          "text": "Watershed management treats a watershed as a unit, from ridge to valley. It combines soil conservation, water harvesting, afforestation, and livelihood support. Sukhomajri in Haryana and Ralegan Siddhi in Maharashtra are the classic examples. The idea is that if you protect the catchment, you get more water — and if people have a stake in the water, they will protect the catchment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Water-use efficiency is the third pillar. Micro-irrigation, crop diversification (moving away from paddy in dry areas), laser levelling of fields, and canal lining all help. The goal, as PMKSY puts it, is 'more crop per drop'. Water quality is the fourth. Pollution from sewage, industry, and agriculture has made many of India's rivers unfit for drinking or bathing. The Ganga and Yamuna are among the most polluted; Namami Gange is the flagship cleanup programme. Groundwater contamination is also widespread: arsenic in West Bengal, fluoride in Rajasthan and Gujarat, salinity in coastal areas."
+        },
+        {
+          "type": "paragraph",
+          "text": "India's water crisis is not a crisis of scarcity alone; it is a crisis of management. NITI Aayog's Composite Water Management Index (2018) warned that 600 million Indians face high water stress and that 21 cities could run out of groundwater. The way forward is not more dams alone, but better institutions, pricing, and technology — and a recognition that water is a shared resource that must be governed, not just extracted."
+        }
+      ],
+      "refs": [
+        2,
+        3
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "water-budget",
+      "kind": "diagram",
+      "title": "India's water budget — from precipitation to utilisation",
+      "caption": "Notice how the 4,000 BCM of precipitation shrinks to just 1,123 BCM of utilisable water — and how agriculture consumes nearly four-fifths of what is used. The demand bar is the punchline: the sector that produces the least value per drop uses the most water.",
+      "alt": "Flow diagram showing India's annual precipitation of about 4,000 BCM reducing to 1,869 BCM of water resource potential and 1,123 BCM of utilisable water, with a bar showing agriculture at 78 per cent of demand.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Flow diagram of India annual water budget from precipitation to utilisation, with a bar showing sectoral demand'><defs><marker id='wb-arr' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><path d='M0,0 L7,3 L0,6 Z' fill='var(--muted)'/></marker></defs><text x='400' y='24' text-anchor='middle' font-family='sans-serif' font-size='15' font-weight='bold' fill='var(--ink)'>India's water budget — schematic (not to scale)</text><rect x='30' y='50' width='200' height='62' rx='6' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='1.5'/><text x='130' y='76' text-anchor='middle' font-family='sans-serif' font-size='13' fill='var(--ink)'>Precipitation</text><text x='130' y='96' text-anchor='middle' font-family='sans-serif' font-size='12' fill='var(--muted)'>~4,000 BCM / year</text><line x1='230' y1='81' x2='280' y2='81' stroke='var(--muted)' stroke-width='1.5' marker-end='url(#wb-arr)'/><rect x='285' y='50' width='210' height='62' rx='6' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='1.5'/><text x='390' y='76' text-anchor='middle' font-family='sans-serif' font-size='13' fill='var(--ink)'>Water resource potential</text><text x='390' y='96' text-anchor='middle' font-family='sans-serif' font-size='12' fill='var(--muted)'>~1,869 BCM</text><line x1='495' y1='81' x2='545' y2='81' stroke='var(--muted)' stroke-width='1.5' marker-end='url(#wb-arr)'/><rect x='550' y='50' width='220' height='62' rx='6' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='1.5'/><text x='660' y='76' text-anchor='middle' font-family='sans-serif' font-size='13' fill='var(--ink)'>Utilisable water</text><text x='660' y='96' text-anchor='middle' font-family='sans-serif' font-size='12' fill='var(--muted)'>~1,123 BCM</text><rect x='30' y='150' width='200' height='62' rx='6' fill='none' stroke='var(--rule)' stroke-width='1.2' stroke-dasharray='5 3'/><text x='130' y='176' text-anchor='middle' font-family='sans-serif' font-size='12' fill='var(--muted)'>Evaporation, soil moisture,</text><text x='130' y='194' text-anchor='middle' font-family='sans-serif' font-size='12' fill='var(--muted)'>unutilised flows</text><line x1='660' y1='112' x2='660' y2='140' stroke='var(--muted)' stroke-width='1.5'/><line x1='580' y1='140' x2='740' y2='140' stroke='var(--muted)' stroke-width='1.5'/><line x1='580' y1='140' x2='580' y2='150' stroke='var(--muted)' stroke-width='1.5' marker-end='url(#wb-arr)'/><line x1='740' y1='140' x2='740' y2='150' stroke='var(--muted)' stroke-width='1.5' marker-end='url(#wb-arr)'/><rect x='510' y='155' width='140' height='52' rx='6' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='1.5'/><text x='580' y='178' text-anchor='middle' font-family='sans-serif' font-size='12' fill='var(--ink)'>Surface water</text><text x='580' y='196' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--muted)'>~690 BCM</text><rect x='670' y='155' width='140' height='52' rx='6' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='1.5'/><text x='740' y='178' text-anchor='middle' font-family='sans-serif' font-size='12' fill='var(--ink)'>Groundwater</text><text x='740' y='196' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--muted)'>~433 BCM</text><text x='30' y='270' font-family='sans-serif' font-size='13' font-weight='bold' fill='var(--ink)'>Where the water goes</text><rect x='30' y='285' width='578' height='38' fill='var(--accent)' opacity='0.85'/><rect x='608' y='285' width='44' height='38' fill='var(--ink)' opacity='0.55'/><rect x='652' y='285' width='44' height='38' fill='var(--muted)' opacity='0.7'/><rect x='696' y='285' width='74' height='38' fill='var(--rule)'/><text x='319' y='309' text-anchor='middle' font-family='sans-serif' font-size='13' fill='#ffffff'>Agriculture ~78%</text><text x='30' y='350' font-family='sans-serif' font-size='11' fill='var(--muted)'>Industry ~6%  |  Domestic ~6%  |  Energy &amp; others ~10%</text><text x='30' y='370' font-family='sans-serif' font-size='11' fill='var(--muted)'>Broad Central Water Commission estimates; percentages rounded.</text></svg>"
+    },
+    {
+      "id": "aquifer",
+      "kind": "diagram",
+      "title": "Aquifer cross-section — recharge, water table and the cone of depression",
+      "caption": "Notice the dashed line: that is the natural water table. Around the tube well, it dips into a cone of depression — the signature of over-extraction. The deeper the cone, the more energy and money it takes to lift the same water.",
+      "alt": "Cross-section of an aquifer showing rainfall recharge, the unsaturated zone, the water table, a tube well and its cone of depression, and impermeable bedrock.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Cross-section of an aquifer showing rainfall recharge, the water table, a tube well and its cone of depression'><defs><marker id='aq-rain' markerWidth='7' markerHeight='7' refX='3.5' refY='6' orient='auto'><path d='M0,0 L3.5,6 L7,0 Z' fill='var(--accent)'/></marker></defs><rect x='0' y='0' width='800' height='90' fill='var(--paper-2)'/><ellipse cx='180' cy='38' rx='55' ry='18' fill='var(--rule)'/><ellipse cx='230' cy='32' rx='38' ry='14' fill='var(--rule)'/><ellipse cx='600' cy='42' rx='60' ry='18' fill='var(--rule)'/><ellipse cx='650' cy='36' rx='38' ry='14' fill='var(--rule)'/><g stroke='var(--accent)' stroke-width='1.5' marker-end='url(#aq-rain)'><line x1='140' y1='60' x2='140' y2='82'/><line x1='180' y1='58' x2='180' y2='80'/><line x1='220' y1='60' x2='220' y2='82'/><line x1='260' y1='58' x2='260' y2='80'/><line x1='560' y1='62' x2='560' y2='84'/><line x1='600' y1='60' x2='600' y2='82'/><line x1='640' y1='62' x2='640' y2='84'/><line x1='680' y1='60' x2='680' y2='82'/></g><line x1='0' y1='90' x2='800' y2='90' stroke='var(--ink)' stroke-width='2'/><rect x='0' y='90' width='800' height='110' fill='var(--paper-2)' opacity='0.6'/><rect x='0' y='200' width='800' height='150' fill='var(--accent)' opacity='0.12'/><rect x='0' y='350' width='800' height='70' fill='var(--ink)' opacity='0.22'/><path d='M0,200 L400,200 C450,200 480,212 510,250 C530,276 540,292 550,292 C560,292 570,276 590,250 C620,212 650,200 700,200 L800,200' stroke='var(--accent)' stroke-width='2.5' fill='none' stroke-dasharray='7 4'/><rect x='544' y='90' width='12' height='230' fill='var(--ink)' opacity='0.8'/><rect x='530' y='78' width='40' height='16' rx='3' fill='var(--ink)'/><text x='20' y='28' font-family='sans-serif' font-size='13' font-weight='bold' fill='var(--accent)'>Rainfall recharge</text><text x='20' y='125' font-family='sans-serif' font-size='12' fill='var(--muted)'>Unsaturated zone</text><text x='20' y='235' font-family='sans-serif' font-size='12' fill='var(--accent)'>Saturated zone (aquifer)</text><text x='20' y='390' font-family='sans-serif' font-size='12' fill='var(--ink)'>Impermeable bedrock</text><text x='120' y='192' font-family='sans-serif' font-size='12' fill='var(--accent)'>Water table (natural)</text><text x='620' y='300' font-family='sans-serif' font-size='12' fill='var(--accent)'>Cone of depression</text><line x1='618' y1='295' x2='580' y2='285' stroke='var(--accent)' stroke-width='1'/><text x='560' y='70' font-family='sans-serif' font-size='12' fill='var(--ink)'>Tube well</text><text x='400' y='412' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--muted)'>Schematic cross-section — not to scale</text></svg>"
+    },
+    {
+      "id": "basin-map",
+      "kind": "map",
+      "title": "India's major river basins — a schematic",
+      "caption": "Notice the two families: the Himalayan basins (Indus, Ganga, Brahmaputra) in the north, fed by snow and monsoon; and the peninsular basins (Godavari, Krishna, Cauvery, Mahanadi, Narmada-Tapti) in the south, fed by rain alone. The Ganga basin is the largest — and the most populous.",
+      "alt": "Schematic map of India showing the major river basins: Indus, Ganga and Brahmaputra in the north, and Narmada-Tapti, Mahanadi, Godavari, Krishna and Cauvery in the peninsula.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 460' role='img' aria-label='Schematic map of India showing the major river basins'><path d='M300,50 L380,40 L460,55 L540,70 L600,80 L590,120 L570,170 L550,220 L520,270 L480,320 L440,365 L400,400 L365,365 L330,320 L295,275 L260,240 L220,215 L185,200 L195,165 L215,125 L245,85 Z' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='260' cy='120' rx='55' ry='40' fill='var(--accent)' opacity='0.25'/><text x='260' y='124' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--ink)'>Indus</text><ellipse cx='400' cy='140' rx='80' ry='45' fill='var(--accent)' opacity='0.35'/><text x='400' y='144' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--ink)'>Ganga</text><ellipse cx='550' cy='110' rx='40' ry='35' fill='var(--accent)' opacity='0.3'/><text x='550' y='114' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--ink)'>Brahmaputra</text><ellipse cx='300' cy='225' rx='50' ry='30' fill='var(--muted)' opacity='0.3'/><text x='300' y='229' text-anchor='middle' font-family='sans-serif' font-size='10' fill='var(--ink)'>Narmada-Tapti</text><ellipse cx='470' cy='230' rx='45' ry='30' fill='var(--muted)' opacity='0.3'/><text x='470' y='234' text-anchor='middle' font-family='sans-serif' font-size='10' fill='var(--ink)'>Mahanadi</text><ellipse cx='400' cy='270' rx='60' ry='35' fill='var(--accent)' opacity='0.3'/><text x='400' y='274' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--ink)'>Godavari</text><ellipse cx='360' cy='320' rx='55' ry='30' fill='var(--accent)' opacity='0.25'/><text x='360' y='324' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--ink)'>Krishna</text><ellipse cx='380' cy='365' rx='30' ry='25' fill='var(--muted)' opacity='0.3'/><text x='380' y='369' text-anchor='middle' font-family='sans-serif' font-size='10' fill='var(--ink)'>Cauvery</text><text x='620' y='300' font-family='sans-serif' font-size='12' font-weight='bold' fill='var(--ink)'>Major basins</text><rect x='620' y='312' width='14' height='14' fill='var(--accent)' opacity='0.35'/><text x='642' y='324' font-family='sans-serif' font-size='11' fill='var(--muted)'>Himalayan (perennial)</text><rect x='620' y='334' width='14' height='14' fill='var(--muted)' opacity='0.35'/><text x='642' y='346' font-family='sans-serif' font-size='11' fill='var(--muted)'>Peninsular (seasonal)</text><text x='400' y='440' text-anchor='middle' font-family='sans-serif' font-size='11' fill='var(--muted)'>Schematic — basin boundaries simplified, not to scale</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The village that saved its own water",
+    "body": "In the 1970s, the Sukhna lake on the edge of Chandigarh was silting up at an alarming rate. The culprit was erosion from the degraded Shivalik hills above it — and in particular from the watershed around a small village called Sukhomajri. The Forest Department, working with villagers, tried something unusual. Instead of fencing off the land, they built check dams and planted trees, and in return gave the villagers rights to the water and the grass. The village prospered; the lake's siltation slowed. Sukhomajri became the textbook example of watershed management — proof that when people have a stake in the water, they will protect the catchment that produces it."
+  },
+  "exam": {
+    "prelims": [
+      "India's water budget: precipitation ~4,000 BCM; water resource potential ~1,869 BCM; utilisable ~1,123 BCM (690 surface + 433 groundwater) — Central Water Commission estimates.",
+      "Falkenmark Water Stress Index: below 1,700 cubic metres per person per year = water stress; below 1,000 = water scarcity.",
+      "Groundwater: India is the world's largest user (~25 per cent of global extraction); CGWB classifies blocks as safe, semi-critical, critical, over-exploited.",
+      "Irrigation types: canal (gravity flow, command areas), tank (peninsular, traditional), well (dug/tube, dominant), drip/sprinkler (micro-irrigation, PMKSY).",
+      "Inter-basin transfer: National Perspective Plan (1980) — 30 links (16 peninsular + 14 Himalayan); Ken-Betwa is the first to be implemented.",
+      "Major dams: Bhakra-Nangal (Sutlej), Hirakud (Mahanadi), Nagarjuna Sagar (Krishna), Sardar Sarovar (Narmada), Tehri (Bhagirathi)."
+    ],
+    "mains": [
+      "Groundwater depletion in north-west India is a man-made crisis. Examine the causes and suggest sustainable solutions. (250 words)",
+      "Critically examine the arguments for and against the interlinking of rivers in India. Is it a solution to India's water crisis or a new set of problems? (250 words)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Aquifer",
+        "meaning": "A body of rock or sediment that can hold and transmit groundwater."
+      },
+      {
+        "term": "Over-exploited block",
+        "meaning": "A groundwater assessment unit where annual extraction exceeds annual recharge."
+      },
+      {
+        "term": "Falkenmark index",
+        "meaning": "A measure of water stress based on per capita water availability."
+      },
+      {
+        "term": "Micro-irrigation",
+        "meaning": "Drip and sprinkler systems that deliver water directly to the root zone or as a fine spray."
+      },
+      {
+        "term": "Command area",
+        "meaning": "The area served by a canal irrigation system."
+      },
+      {
+        "term": "Watershed management",
+        "meaning": "Integrated management of land and water resources within a drainage basin, from ridge to valley."
+      },
+      {
+        "term": "Rainwater harvesting",
+        "meaning": "Collection and storage of rainwater for later use."
+      },
+      {
+        "term": "Inter-basin transfer",
+        "meaning": "The diversion of water from one river basin to another."
+      }
+    ]
+  },
+  "recap": [
+    "India receives about 4,000 BCM of precipitation but only about 1,123 BCM is utilisable; per capita availability has fallen below the water-stress threshold.",
+    "The monsoon is spatially and temporally uneven — Himalayan rivers are perennial, peninsular rivers seasonal — creating a mismatch between where water falls and where it is needed.",
+    "Groundwater is India's most heavily used water source, and over-extraction is severe in the north-west due to the paddy-wheat cycle, subsidised electricity, and semi-arid climate.",
+    "Irrigation has four main types — canal, tank, well, and micro-irrigation (drip/sprinkler) — each with distinct advantages and problems.",
+    "Dams and inter-basin transfers offer benefits but also impose ecological, social, and financial costs; the debate is far from settled.",
+    "The way forward lies in rainwater harvesting, watershed management, water-use efficiency, and better institutions — not just more supply."
+  ],
+  "nextUp": "In the next lesson, we move from water to the solid earth — to the minerals and energy resources that lie beneath India's surface. We will map the mineral belts, from the iron ore of Odisha and Jharkhand to the coal of the Damodar valley, and ask how India's energy mix is changing as the world moves towards renewables. We will also meet the new vocabulary of 'critical minerals' — the cobalt, lithium, and rare earths that power the energy transition — and confront India's uncomfortable dependence on imports.",
+  "references": [
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+      "kind": "official"
+    },
+    {
+      "label": "NCERT Class XII — India: People and Economy",
+      "href": "https://ncert.nic.in/textbook.php?legy2=0-9",
+      "kind": "official"
+    },
+    {
+      "label": "Ministry of Environment, Forest and Climate Change",
+      "href": "https://moef.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Soil",
+      "href": "https://en.wikipedia.org/wiki/Soil",
+      "kind": "wiki"
+    },
+    {
+      "label": "Survey of India",
+      "href": "https://surveyofindia.gov.in/",
+      "kind": "official"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I · Mains GS-III",
+    "unitId": "geo-india-resources",
+    "unitTitle": "India's Natural Ledger: Soil, Forest, Water, Minerals",
+    "lessonId": "geo-india-res-3",
+    "lessonNumber": 3,
+    "lessonCount": 4,
+    "seriesLessonNumber": 35,
+    "syllabusNode": "Geography — Soils, vegetation, water, minerals and energy resources of India"
+  },
+  "handoff": {
+    "covered": [
+      "Water availability and demand: India's water budget (precipitation ~4,000 BCM, water resource potential ~1,869 BCM, utilisable ~1,123 BCM), per capita availability and the Falkenmark index, sectoral demand (agriculture ~78 per cent)",
+      "Precipitation and river basins: monsoon concentration (75 per cent in four months), spatial unevenness (Mawsynram vs Jaisalmer), Himalayan vs peninsular rivers, the Ganga basin's dominance",
+      "Groundwater and aquifers: alluvial vs hard-rock aquifers, India as the world's largest groundwater user, the tubewell revolution, CGWB classification (safe to over-exploited), the north-west crisis and the cone of depression",
+      "Irrigation types: canal (gravity flow, command areas, waterlogging), tank (eri/kere/cheruvu, decentralised, declining), well (dug/tube, dominant), drip and sprinkler (micro-irrigation, PMKSY)",
+      "Major irrigation projects: Bhakra-Nangal, Indira Gandhi Canal, Hirakud, Nagarjuna Sagar, Sardar Sarovar, Tehri",
+      "Inter-basin transfer debates: National Perspective Plan (1980), 30 links, Ken-Betwa, arguments for and against",
+      "Dam impacts: displacement (Narmada Bachao Andolan), siltation, delta erosion, World Commission on Dams",
+      "Water quality: sewage, industrial and agricultural pollution, Ganga and Yamuna, Namami Gange, arsenic, fluoride, salinity",
+      "Rainwater harvesting: khadin, johad, baoli, tanka, ahar-pyne, zabo; rooftop harvesting in Tamil Nadu",
+      "Watershed management: ridge-to-valley approach, Sukhomajri, Ralegan Siddhi",
+      "Water-use efficiency: micro-irrigation, crop diversification, laser levelling, canal lining",
+      "India's water crisis: NITI Aayog CWMI (2018), 600 million facing high water stress, 21 cities at risk"
+    ],
+    "next": "Minerals and Energy: The Resource Base — mineral distribution (iron ore, coal, bauxite, manganese, copper, mica, limestone); mineral belts; extraction and environmental impacts; conventional energy (coal, oil, gas, hydro, nuclear); renewable energy (solar, wind, small hydro, biomass); energy transition; critical minerals; India's import dependence.",
+    "notes": "Three new figures were built. 'water-budget' is the flow diagram from precipitation to utilisation, with a demand bar at the bottom — reuse it for any question on India's water budget, per capita availability, or sectoral demand. 'aquifer' is the cross-section showing recharge, water table, tube well and cone of depression — reuse it for groundwater, over-extraction, or recharge questions. 'basin-map' is the schematic India outline with major river basins — reuse it for river systems, basin-level planning, or inter-basin transfer questions. Callbacks paid: the monsoon's spatial and temporal unevenness from Lessons 30–31 is named as the root of the water problem, and the 'river-regimes' hydrograph from Lesson 29 is the natural companion figure — show it alongside 'basin-map' to make the perennial-versus-seasonal distinction visible. The 'soil-map' and 'forest-map' from Lessons 33–34 can be shown alongside 'basin-map' to make the soil-vegetation-water correspondence visible. Deliberately left for later: the detailed law on interstate river disputes (Inter-State River Water Disputes Act, tribunals), the economics of water pricing and subsidies, the full NITI Aayog CWMI methodology, and the climate-change projection literature on monsoon shifts and glacier melt. The 'energy-mix' figure is still unused and is the natural figure for the next lesson."
+  }
+}
