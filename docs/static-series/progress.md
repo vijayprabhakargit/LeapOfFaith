@@ -3,12 +3,12 @@
 > Generated from `config/staticSeries.ts` and `data/static-series/progress.json`.
 > The plan is the source of truth; this page is a reading aid.
 
-**Progress:** 35 / 347 lessons complete.
-**Next up:** Minerals and Energy: The Resource Base (`geo-india-res-4`) — Geography, lesson 4 of 4.
+**Progress:** 36 / 347 lessons complete.
+**Next up:** Agriculture and Cropping Patterns (`geo-india-human-1`) — Geography, lesson 1 of 4.
 
 ## Subjects
 
-- **Geography** — 35/60 lessons (15 units)
+- **Geography** — 36/60 lessons (15 units)
 - **Polity, Constitution & Governance** — 0/40 lessons (13 units)
 - **Economy & Development** — 0/38 lessons (12 units)
 - **History, Freedom Struggle & World History** — 0/35 lessons (9 units)
@@ -94,20 +94,20 @@ _Geography — Indian monsoon, climate regions and climate hazards_
 - [x] Indian Climate Regions and Rainfall Variability (`geo-india-2-monsoon`) — 2026-12-21
 - [x] Droughts, Floods and Climate Hazards (`geo-india-3-monsoon`) — 2026-12-22
 
-### India's Natural Ledger: Soil, Forest, Water, Minerals — 3/4 · in progress
+### India's Natural Ledger: Soil, Forest, Water, Minerals — 4/4 · ✓ complete
 
 _Geography — Soils, vegetation, water, minerals and energy resources of India_
 
 - [x] Soils of India: A Living Resource (`geo-india-res-1`) — 2026-12-23
 - [x] Forests and Vegetation: The Green Cover (`geo-india-res-2`) — 2026-12-24
 - [x] Water Resources and Irrigation (`geo-india-res-3`) — 2026-12-25
-- [ ] Minerals and Energy: The Resource Base (`geo-india-res-4`) — **next**
+- [x] Minerals and Energy: The Resource Base (`geo-india-res-4`) — 2026-12-26
 
 ### The Human Mosaic: Agriculture, Industry and People — 0/4 · not started
 
 _Geography — Agriculture, industry, population, settlement, transport and trade_
 
-- [ ] Agriculture and Cropping Patterns (`geo-india-human-1`)
+- [ ] Agriculture and Cropping Patterns (`geo-india-human-1`) — **next**
 - [ ] Industry and the Logic of Location (`geo-india-human-2`)
 - [ ] Population, Migration and Settlements (`geo-india-human-3`)
 - [ ] Transport, Communication and Trade (`geo-india-human-4`)

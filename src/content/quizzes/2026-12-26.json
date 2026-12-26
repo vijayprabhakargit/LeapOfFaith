@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:20:06.958Z",
+  "title": "Daily Prelims Quiz",
+  "windowStart": "2026-12-20",
+  "windowEnd": "2026-12-26",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Consider the following statements regarding the National Human Rights Commission (NHRC) and police accountability in India:\n1. The NHRC is a statutory body under the Protection of Human Rights Act, 1993, and its recommendations are binding on governments.\n2. 'Police' and 'public order' are State List subjects, so police accountability rests primarily with State governments.\n3. In PUCL v. State of Maharashtra (2014), the Supreme Court laid down guidelines for investigating deaths in police encounters.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "NHRC recommendations are not binding; it is a statutory body under the Protection of Human Rights Act, 1993. 'Police' and 'public order' are State List entries, and PUCL v. State of Maharashtra (2014) laid down encounter-investigation guidelines.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 2,
+      "question": "Consider the following statements regarding Global Capability Centres (GCCs) and the General Agreement on Trade in Services (GATS):\n1. A GCC is a captive offshore centre of a multinational, distinct from third-party IT outsourcing.\n2. Under GATS, Mode 1 (cross-border supply) covers remote delivery of services such as IT and BPO.\n3. Under GATS, Mode 4 covers cross-border supply of services through commercial presence.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Mode 4 covers movement of natural persons, while commercial presence is Mode 3. GCCs are captive offshore centres, and Mode 1 covers remote cross-border delivery of services.",
+      "topic": "Economy"
+    },
+    {
+      "id": 3,
+      "question": "Consider the following statements:\n1. El Niño is a naturally recurring warming of tropical Pacific waters.\n2. El Niño generally strengthens the Indian southwest monsoon.\n3. La Niña is the cool phase of the same ocean-atmosphere phenomenon.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "El Niño is a warming of tropical Pacific waters and La Niña is its cool phase, but El Niño typically weakens rather than strengthens the Indian monsoon. Hence only two statements are correct.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 4,
+      "question": "Petrapole, recently in the news in the context of Sheikh Hasina's planned return to Bangladesh, is located in which one of the following districts of West Bengal?",
+      "options": [
+        "North 24 Parganas",
+        "Nadia",
+        "Malda",
+        "Cooch Behar"
+      ],
+      "answer": 0,
+      "explanation": "Petrapole is in North 24 Parganas district, West Bengal, opposite Benapole in Jashore, Bangladesh. It is the largest land-port pair between India and Bangladesh.",
+      "topic": "Geography"
+    },
+    {
+      "id": 5,
+      "question": "Consider the following pairs of classical dances and their predominantly associated States:\n1. Sattriya — Assam\n2. Mohiniyattam — Kerala\n3. Kuchipudi — Andhra Pradesh\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Sattriya is associated with Assam, Mohiniyattam with Kerala, and Kuchipudi with Andhra Pradesh. All three pairs are correctly matched.",
+      "topic": "History & Culture"
+    },
+    {
+      "id": 6,
+      "question": "Statement-I: DRDO has selected a Bharat Forge-led consortium to execute the prototype phase of the Advanced Medium Combat Aircraft (AMCA) programme.\nStatement-II: The AMCA is an indigenous fifth-generation fighter aircraft programme.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+        "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+        "Statement-I is correct but Statement-II is incorrect",
+        "Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answer": 1,
+      "explanation": "Both statements are correct: DRDO selected a Bharat Forge-led consortium for the AMCA prototype, and AMCA is an indigenous fifth-generation fighter programme. Statement-II gives context but does not explain why that consortium was selected.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 7,
+      "question": "Kataeb Hezbollah, recently in the news for claiming an attack on a US base in Kuwait, is a militia based primarily in which one of the following countries?",
+      "options": [
+        "Lebanon",
+        "Yemen",
+        "Iraq",
+        "Syria"
+      ],
+      "answer": 2,
+      "explanation": "Kataeb Hezbollah is an Iran-aligned Iraqi Shia militia and a component of Iraq's Popular Mobilisation Forces. It is designated a Foreign Terrorist Organisation by the United States.",
+      "topic": "International Relations"
+    },
+    {
+      "id": 8,
+      "question": "Consider the following statements:\n1. CERT-In is the national nodal agency for cyber-incident response, notified under Section 70B of the IT Act, 2000.\n2. Mule accounts are bank accounts used by fraudsters to receive, layer and withdraw illicit money.\n3. NPCI is a statutory body established under the Reserve Bank of India Act, 1934.\nWhich of the statements given above is/are NOT correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "3 only"
+      ],
+      "answer": 3,
+      "explanation": "NPCI is a not-for-profit company incorporated under the Companies Act, not a statutory body under the RBI Act. CERT-In and the description of mule accounts are correct.",
+      "topic": "Economy"
+    },
+    {
+      "id": 9,
+      "question": "In the context of the Chinakuri mine disaster, which one of the following statements about mine safety regulation in India is correct?",
+      "options": [
+        "DGMS functions under the Ministry of Coal and enforces the Mines Act, 1952.",
+        "DGMS functions under the Ministry of Mines and enforces the Coal Mines Regulations, 2017.",
+        "DGMS functions under the Ministry of Home Affairs and enforces the Factories Act, 1948.",
+        "DGMS functions under the Ministry of Labour and Employment and enforces the Mines Act, 1952."
+      ],
+      "answer": 3,
+      "explanation": "The Directorate General of Mines Safety (DGMS) is under the Union Ministry of Labour and Employment and enforces the Mines Act, 1952 and the Coal Mines Regulations, 2017.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 10,
+      "question": "The Centre's recent consultation paper on AI regulation proposes to establish which one of the following?",
+      "options": [
+        "National AI Tribunal",
+        "AI Regulatory Authority",
+        "Digital India AI Board",
+        "AI Safety Institute"
+      ],
+      "answer": 3,
+      "explanation": "MeitY's consultation paper favours a risk-based, techno-neutral approach and proposes an AI Safety Institute to oversee foundational models and AI agents.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 11,
+      "question": "Consider the following statements regarding a Private Member's Bill in Parliament:\n1. It can be introduced by any MP who is not a minister.\n2. It becomes law only after passage by both Houses and assent of the President.\n3. It can be introduced only in the Lok Sabha.\nWhich of the statements given above is/are correct?\nSelect the correct answer using the code given below.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "A Private Member's Bill can be introduced by any MP who is not a minister and becomes law after passage by both Houses and Presidential assent. It can be introduced in either House, so statement 3 is incorrect.",
+      "topic": "Polity & Governance"
+    },
+    {
+      "id": 12,
+      "question": "Under the General Agreement on Trade in Services (GATS), the temporary movement of professionals to another country to supply a service is covered under which one of the following modes?",
+      "options": [
+        "Mode 1",
+        "Mode 2",
+        "Mode 3",
+        "Mode 4"
+      ],
+      "answer": 3,
+      "explanation": "GATS Mode 4 covers the presence of natural persons. Mode 1 is cross-border supply, Mode 2 is consumption abroad, and Mode 3 is commercial presence.",
+      "topic": "Economy"
+    },
+    {
+      "id": 13,
+      "question": "With reference to the recent US legislation tightening controls on advanced AI chips, which one of the following statements is correct?",
+      "options": [
+        "It was passed only by the US Senate and awaits House approval.",
+        "It was vetoed by the US President.",
+        "It was passed by the US House of Representatives by 331-0 and awaits the President's signature.",
+        "It applies only to exports to India."
+      ],
+      "answer": 2,
+      "explanation": "The US House of Representatives passed the AI export-control legislation by 331-0, and it now awaits the President's signature. The bill tightens controls on advanced AI chips and chipmaking equipment destined for China and other adversaries.",
+      "topic": "Science & Technology"
+    },
+    {
+      "id": 14,
+      "question": "Consider the following statements:\n1. The Paris Agreement aims to keep global warming well below 2°C and pursue efforts to limit it to 1.5°C.\n2. A temporary breach of 2°C over 12 days legally activates binding sanctions under the Paris Agreement.\n3. El Niño is the cold phase of tropical Pacific waters.\nHow many of the above statements are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Only statement 1 is correct. The Paris Agreement does not provide for binding sanctions on a temporary temperature breach, and El Niño is the warm phase, not the cold phase.",
+      "topic": "Environment & Ecology"
+    },
+    {
+      "id": 15,
+      "question": "Al-Fashaga, recently in the news in the context of Sudan–Ethiopia tensions, is a disputed border area between which two countries?",
+      "options": [
+        "Sudan and South Sudan",
+        "Ethiopia and Eritrea",
+        "Sudan and Ethiopia",
+        "Sudan and Chad"
+      ],
+      "answer": 2,
+      "explanation": "The Al-Fashaga triangle is a disputed fertile border area between Sudan and Ethiopia. Sudan and Ethiopia have traded accusations of supporting each other's rebel groups.",
+      "topic": "International Relations"
+    }
+  ]
+}

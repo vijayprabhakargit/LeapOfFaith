@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:19:33.646Z",
+  "title": "Minerals and Energy: The Resource Base",
+  "subtitle": "India's ledger has one drawer that never refills — and one that is being rewritten by the energy transition.",
+  "readMinutes": 14,
+  "hook": "Every time you switch on a light, you are drawing on a rock. Every electric vehicle, every solar panel, every railway line and every smartphone is a geological fact before it is an economic one. Last week we balanced India's water books — a flow the monsoon refills each year. Today we open the opposite drawer: a stock that will never be made again in our lifetime.",
+  "sections": [
+    {
+      "heading": "Reading the Underground Ledger",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Notice first the difference in kind. Water is a flow; minerals are a stock. The ore at Bailadila in Chhattisgarh was formed in the Archaean, more than two and a half billion years ago, and what we dig out today is gone for good. That single difference changes the whole character of the problem. Water management is about allocation and recharge. Mineral management is about depletion, substitution and recycling. When you read a question about resources, ask yourself first: is this a flow or a stock? The answer usually tells you what the sensible policy is."
+        },
+        {
+          "type": "paragraph",
+          "text": "Second, India's mineral map is not a political map. It is a geological map wearing a political costume. The richest mineral province in the country is the Peninsular Plateau — the oldest, hardest, most stable block of the subcontinent. Its Archaean crystalline rocks, the Dharwar and Bundelkhand granites, gneisses and schists, host the metallic minerals: iron, manganese, gold, copper, mica. The Gondwana sedimentary basins laid down within and around the plateau roughly 250 to 300 million years ago hold almost all of India's coal. The Tertiary sediments of Assam, Gujarat and the offshore basins hold oil, gas and lignite. And the young, folded, still-rising Himalaya is poor in metals but rich in limestone, gypsum and magnesite."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the trick examiners love. A mineral is not automatically a resource. A mineral becomes a resource only when technology can extract it and the market will pay for it. Kolar Gold Fields in Karnataka was, for a century, one of the deepest hard-rock mines on earth — and it closed in 2001 not because the gold ran out, but because the cost of going deeper outran the price of gold. We will come back to Kolar in a moment. Hold on to the idea: resources are made and unmade by economics, not only by geology."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Mineral Belts of India",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Geologists and the Indian Bureau of Mines group India's mineral occurrences into belts — long, geologically coherent zones where similar minerals occur together. Six are worth memorising, because Prelims likes to ask which mineral belongs to which belt."
+        },
+        {
+          "type": "list",
+          "items": [
+            "North-Eastern Peninsular Belt — Chhotanagpur plateau, Jharkhand, Odisha and adjoining Chhattisgarh and West Bengal. The richest belt: iron ore, coal, manganese, bauxite, copper, mica.",
+            "Central Belt — Chhattisgarh, Madhya Pradesh, Maharashtra, Telangana and Andhra Pradesh. Manganese, bauxite, limestone, coal, marble.",
+            "South-Western Belt — Karnataka, Goa and Tamil Nadu. Iron ore, manganese, gold, limestone.",
+            "North-Western Belt — Rajasthan and Gujarat. Copper, zinc-lead, limestone, gypsum, rock salt, petroleum.",
+            "Himalayan Belt — limestone, gypsum, magnesite, uranium, and now lithium.",
+            "Assam–Arakan Belt — coal, oil and gas."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "figure",
+          "figureId": "mineral-belts"
+        },
+        {
+          "type": "paragraph",
+          "text": "Put these on a map and a shape jumps out. The single richest cluster is a rough triangle whose corners are Jharia in Jharkhand (coal), Bailadila in Chhattisgarh (iron ore) and Koderma in Jharkhand (mica), with Odisha's iron ore and bauxite sitting inside it. This is the Ruhr of India, and it is no accident that the country's first steel plants — Jamshedpur, Bokaro, Rourkela, Bhilai, Durgapur — were planted on its edges. Industry followed the ore, not the market."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now notice the mismatch. The minerals sit in the east and centre; the biggest consuming markets sit in the west and north. That mismatch is written into Indian Railways' freight statistics, where coal and iron ore are the two largest commodities carried and the average lead — the distance a tonne travels — is long. It also explains why mineral-bearing states argue so hard about royalty and why the 2015 amendment to the MMDR Act created District Mineral Foundations to channel a share of mining revenue back into affected districts."
+        }
+      ],
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "heading": "Mineral by Mineral: Iron Ore, Coal and the Rest",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Iron ore comes in two forms. Haematite, the bulk of Indian production, is found in Odisha (Barbil–Joda, Sundargarh, Keonjhar), Jharkhand (Noamundi in Singhbhum), Chhattisgarh (Bailadila, Dalli–Rajhara) and Karnataka (Bellary–Hospet). Magnetite, of higher grade, occurs in Karnataka, Andhra Pradesh and Tamil Nadu. Odisha is the largest producer. Iron ore is one of the few minerals in which India is comfortably self-sufficient, and it exports to Japan, China and Korea. Kudremukh in Karnataka — a magnetite deposit inside a national park — was closed to mining in 2006 on the orders of the Supreme Court, a reminder that a mineral in the ground is not automatically a mineral you may dig."
+        },
+        {
+          "type": "paragraph",
+          "text": "Coal is the giant. About 98 per cent of India's coal reserves are Gondwana coal, found in the Damodar valley (Jharia, Raniganj, Bokaro, Karanpura), the Mahanadi valley (Korba, Talcher, Ib valley), the Son valley (Singrauli) and the Godavari valley (Singareni). The remaining two per cent is Tertiary coal — Neyveli lignite in Tamil Nadu, and the Assam, Meghalaya and Jammu coalfields. Indian coal is mostly high-ash, low-sulphur bituminous: excellent for thermal power, poor for metallurgy. That is why India, despite being the world's second-largest coal producer, still imports coking coal for its steel plants."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bauxite, the ore of aluminium, is concentrated in Odisha (Panchpatmali in Koraput, Kalahandi), with Jharkhand, Gujarat, Maharashtra and the Amarkantak plateau of Chhattisgarh following. Manganese, essential for steel, comes from Odisha, Karnataka, Madhya Pradesh (Balaghat) and Maharashtra (Nagpur). Copper is mined at Khetri in Rajasthan, Malanjkhand in Madhya Pradesh and in Singhbhum, Jharkhand — but India imports most of its copper concentrate. Mica, once an Indian near-monopoly, comes from Koderma in Jharkhand, Nellore in Andhra Pradesh and Bhilwara in Rajasthan. Limestone, the raw material of cement, is widespread across Rajasthan, Madhya Pradesh, Chhattisgarh, Andhra Pradesh, Tamil Nadu and Gujarat. Add gold (Kolar, Hutti), diamonds (Panna) and zinc-lead (Zawar, Rampura–Agucha) and the picture is complete."
+        }
+      ],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "heading": "The Price of Digging",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mining is the most physically violent thing an economy does to its land. Open-cast pits strip away soil and vegetation above the ore, and the overburden is dumped as spoil heaps that erode into streams. Underground mines subside. Ore processing produces tailings — fine, chemically active slurry held behind dams that can, and occasionally do, fail. Mines must be dewatered, which lowers the local water table. Sulphide-bearing waste oxidises to produce acid mine drainage, which can sterilise a stream for kilometres. Add blasting, noise, and dust that settles on fields and lungs alike."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Jharia coalfield in Jharkhand has been burning underground since 1916 — a fire that has consumed millions of tonnes of the country's best coking coal, opened cracks in the ground, and forced the gradual relocation of families living above it. It is the most vivid single image of what unregulated extraction costs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The social cost is just as real. India's minerals lie disproportionately under its forests and its tribal districts — the Fifth Schedule areas of central and eastern India. Mining there means displacement, and displacement in India has historically fallen hardest on Adivasi communities. The law has responded in layers: the Samatha judgment of 1997 restricted mining leases in Scheduled Areas; the Panchayats (Extension to Scheduled Areas) Act, 1996 gave gram sabhas a voice; the Forest Rights Act, 2006 requires gram sabha consent before forest land is diverted. Alongside sits the MMDR Act, 1957, amended in 2015 to move leases to auction and to create District Mineral Foundations."
+        },
+        {
+          "type": "callout",
+          "title": "The overlap to remember",
+          "text": "India's mineral belts and India's forest belts are drawn on top of each other. The same Chhotanagpur and Bastar landscapes that hold iron ore, coal and bauxite also hold sal forests and Fifth Schedule villages. Almost every hard question about Indian mining is really a question about this overlap.",
+          "tone": "warning"
+        }
+      ],
+      "refs": [
+        3,
+        2
+      ]
+    },
+    {
+      "heading": "Conventional Energy and the Import Bill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Coal still supplies roughly half of India's primary commercial energy and about three-quarters of its electricity. Coal India Limited is the world's largest coal-mining company by output, and Singareni Collieries covers Telangana. Since 2020, commercial mining by private players has been allowed through auctions, ending Coal India's near-monopoly on sale. But coal has two problems: it is the largest single source of India's greenhouse-gas emissions and of local air pollution, and Indian coal is not the coking coal that steel needs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oil and gas tell a different story. India has 26 sedimentary basins; only a handful produce. Assam's Digboi field is among the oldest oilfields in the world, with Naharkatiya and Moran following. Gujarat's Cambay basin gave Ankleshwar and Kalol. In 1974, Bombay High was discovered offshore, and it remains the country's most productive field. The Krishna–Godavari basin, the Cauvery basin and Rajasthan's Barmer basin, where the Mangala field was discovered in 2004, complete the list. Exploration policy has moved from nomination to the New Exploration Licensing Policy of the late 1990s, then to the Hydrocarbon Exploration and Licensing Policy of 2016 and the Open Acreage Licensing Programme."
+        },
+        {
+          "type": "paragraph",
+          "text": "So why is India dependent on imported crude? Four reasons, and you should be able to give all four. First, reserves are small relative to demand: India holds less than one per cent of the world's oil reserves but is the third-largest consumer. Second, demand grew far faster than domestic production — cars, trucks, aviation, petrochemicals. Third, much of the remaining domestic resource lies in geologically difficult or environmentally sensitive terrain. Fourth, and this is the nuance most students miss, India's refining capacity is larger than its crude production, so it is economically sensible to import crude and export refined products. India is a net exporter of petroleum products and a massive net importer of crude. That is why the oil import bill is the single biggest swing factor in the current account deficit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hydroelectricity: India's assessed potential is about 148 GW at 60 per cent load factor, concentrated in Himachal Pradesh, Uttarakhand, Arunachal Pradesh, Sikkim and the Western Ghats. Only a fraction is developed, held back by displacement, seismic risk, silting and, increasingly, the risk of glacial lake outburst floods. Nuclear: India follows Homi Bhabha's three-stage programme — pressurised heavy-water reactors on natural uranium, then fast breeders on plutonium, then thorium. Uranium comes from Jaduguda in Jharkhand and Tummalapalle in Andhra Pradesh; thorium sits in the monazite sands of Kerala, Odisha and Tamil Nadu. Nuclear supplies a little over two per cent of India's electricity."
+        }
+      ],
+      "refs": [
+        2,
+        1
+      ]
+    },
+    {
+      "heading": "Renewables, Critical Minerals and the Transition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now the turn. Solar is India's most abundant renewable resource: Rajasthan, Gujarat and Ladakh have the highest irradiation, and installed solar capacity has grown from a few gigawatts in 2014 to well over 100 GW. Wind is concentrated in Tamil Nadu (Muppandal), Gujarat, Karnataka and Maharashtra, with potential reassessed upward to several hundred gigawatts at higher hub heights. Small hydro, under 25 MW, suits Himalayan and Western Ghats streams. Biomass uses bagasse, rice husk and crop residue, and has the advantage of being dispatchable. India's targets are 500 GW of non-fossil capacity by 2030 and 50 per cent of installed capacity from non-fossil sources; in 2025 the government announced it had crossed that 50 per cent mark ahead of schedule."
+        },
+        {
+          "type": "figure",
+          "figureId": "energy-mix"
+        },
+        {
+          "type": "paragraph",
+          "text": "Look carefully at the energy-mix figure, though, and you will see the transition's central difficulty. Renewables have captured a large share of installed electricity capacity but a much smaller share of primary commercial energy, because electricity is only part of the story. Steel, cement, fertiliser and long-haul transport need heat and liquid fuel, not electrons. And solar and wind are variable: they need storage, transmission and a balancing fleet. That is why the transition is not a switch but a stack — coal and gas holding the base while renewables, storage and eventually green hydrogen are layered on top."
+        },
+        {
+          "type": "paragraph",
+          "text": "Which brings us to the newest entry in India's ledger: critical minerals. These are minerals essential to modern technology, whose supply is concentrated in a few countries, and for which substitution is difficult. The Ministry of Mines published a list of 30 critical minerals in 2023 — lithium, cobalt, nickel, graphite, rare earths, tungsten, vanadium and platinum-group metals among them. They matter because an energy transition is also a materials transition: an electric vehicle needs lithium, cobalt, nickel and graphite; a solar module needs silicon, silver and indium; a wind turbine needs rare-earth magnets; a transmission grid needs copper."
+        },
+        {
+          "type": "figure",
+          "figureId": "critical-chain"
+        },
+        {
+          "type": "paragraph",
+          "text": "India's problem is not only that it lacks many of these minerals, but that it lacks the processing. Even where ore exists, the refining and separation steps — turning spodumene into lithium carbonate, or rare-earth concentrate into separated oxides — are dominated by China. In February 2023, the Geological Survey of India reported an inferred resource of about 5.9 million tonnes of lithium in Reasi district, Jammu and Kashmir. It was a genuine find, but 'inferred' is a geological category, not a mining licence: proving it economically mineable will take years. Meanwhile India has set up Khanij Bidesh India Limited to acquire overseas assets, signed agreements for lithium blocks in Argentina, and announced a National Critical Mineral Mission. The strategy has four legs: explore at home, acquire abroad, process here, and recycle."
+        }
+      ],
+      "refs": [
+        2,
+        3
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "mineral-belts",
+      "kind": "map",
+      "title": "India's six mineral belts",
+      "caption": "Notice how the richest belt (1) sits in the east, while the biggest markets sit in the west and north. That mismatch is the reason coal and iron ore dominate Indian Railways' freight. Schematic — not to scale.",
+      "alt": "Schematic outline of India with six numbered mineral belts marked and a legend listing the minerals found in each.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' role='img' aria-label='Schematic map of India with six numbered mineral belts and a legend'><path d='M300 55 L340 70 L380 78 L420 92 L450 100 L470 118 L500 128 L530 122 L560 118 L600 132 L625 158 L618 180 L580 186 L548 196 L530 210 L522 240 L505 285 L480 330 L455 375 L425 415 L400 440 L380 415 L360 375 L340 330 L318 285 L295 245 L268 225 L235 218 L205 205 L185 180 L190 150 L215 118 L245 92 L272 70 Z' fill='var(--paper-2)' stroke='var(--ink)' stroke-width='2'/><path d='M312 74 Q400 80 492 124' fill='none' stroke='var(--accent)' stroke-width='14' stroke-linecap='round' opacity='0.3'/><ellipse cx='405' cy='200' rx='70' ry='45' fill='var(--accent)' opacity='0.3' stroke='var(--accent)' stroke-width='1.5'/><ellipse cx='358' cy='258' rx='34' ry='32' fill='var(--accent)' opacity='0.3' stroke='var(--accent)' stroke-width='1.5'/><ellipse cx='400' cy='330' rx='40' ry='42' fill='var(--accent)' opacity='0.3' stroke='var(--accent)' stroke-width='1.5'/><ellipse cx='265' cy='180' rx='42' ry='30' fill='var(--accent)' opacity='0.3' stroke='var(--accent)' stroke-width='1.5'/><ellipse cx='576' cy='150' rx='32' ry='22' fill='var(--accent)' opacity='0.3' stroke='var(--accent)' stroke-width='1.5'/><circle cx='405' cy='200' r='13' fill='var(--ink)'/><text x='405' y='205' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>1</text><circle cx='358' cy='258' r='13' fill='var(--ink)'/><text x='358' y='263' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>2</text><circle cx='400' cy='330' r='13' fill='var(--ink)'/><text x='400' y='335' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>3</text><circle cx='265' cy='180' r='13' fill='var(--ink)'/><text x='265' y='185' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>4</text><circle cx='400' cy='110' r='13' fill='var(--ink)'/><text x='400' y='115' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>5</text><circle cx='576' cy='150' r='13' fill='var(--ink)'/><text x='576' y='155' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>6</text><text x='790' y='40' font-size='11' text-anchor='end' fill='var(--muted)' font-family='sans-serif'>Schematic — not to scale</text><text x='50' y='486' font-size='12' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>1 · North-Eastern Peninsular Belt</text><text x='50' y='502' font-size='11' fill='var(--muted)' font-family='sans-serif'>iron ore, coal, manganese, bauxite, copper, mica</text><text x='50' y='522' font-size='12' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>2 · Central Belt</text><text x='50' y='538' font-size='11' fill='var(--muted)' font-family='sans-serif'>manganese, bauxite, limestone, coal, marble</text><text x='50' y='558' font-size='12' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>3 · South-Western Belt</text><text x='50' y='574' font-size='11' fill='var(--muted)' font-family='sans-serif'>iron ore, manganese, gold, limestone</text><text x='420' y='486' font-size='12' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>4 · North-Western Belt</text><text x='420' y='502' font-size='11' fill='var(--muted)' font-family='sans-serif'>copper, zinc-lead, gypsum, rock salt, oil and gas</text><text x='420' y='522' font-size='12' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>5 · Himalayan Belt</text><text x='420' y='538' font-size='11' fill='var(--muted)' font-family='sans-serif'>limestone, gypsum, magnesite, uranium, lithium</text><text x='420' y='558' font-size='12' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>6 · Assam–Arakan Belt</text><text x='420' y='574' font-size='11' fill='var(--muted)' font-family='sans-serif'>coal, oil, gas</text></svg>"
+    },
+    {
+      "id": "energy-mix",
+      "kind": "chart",
+      "title": "Two ways of looking at India's energy mix",
+      "caption": "The top bar shows installed electricity capacity; the bottom bar shows primary commercial energy. Renewables have reshaped the first but barely dented the second — that gap is the transition's real challenge. Indicative shares, mid-2020s.",
+      "alt": "Two stacked horizontal bars comparing India's installed electricity capacity mix with its primary commercial energy mix.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' role='img' aria-label='Stacked bars comparing installed electricity capacity with primary commercial energy in India'><text x='140' y='78' font-size='13' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>Installed electricity capacity</text><rect x='140' y='90' width='282' height='54' fill='var(--ink)'/><rect x='422' y='90' width='30' height='54' fill='var(--ink)' opacity='0.7'/><rect x='452' y='90' width='12' height='54' fill='var(--muted)'/><rect x='464' y='90' width='60' height='54' fill='var(--accent)' opacity='0.45'/><rect x='524' y='90' width='126' height='54' fill='var(--accent)'/><rect x='650' y='90' width='60' height='54' fill='var(--accent)' opacity='0.8'/><rect x='710' y='90' width='30' height='54' fill='var(--accent)' opacity='0.5'/><text x='281' y='123' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>47%</text><text x='494' y='123' font-size='13' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>10%</text><text x='587' y='123' font-size='13' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>21%</text><text x='680' y='123' font-size='13' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>10%</text><text x='140' y='238' font-size='13' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>Primary commercial energy</text><rect x='140' y='250' width='330' height='54' fill='var(--ink)'/><rect x='470' y='250' width='168' height='54' fill='var(--ink)' opacity='0.7'/><rect x='638' y='250' width='36' height='54' fill='var(--muted)'/><rect x='674' y='250' width='60' height='54' fill='var(--accent)' opacity='0.7'/><rect x='734' y='250' width='6' height='54' fill='var(--accent)' opacity='0.45'/><text x='305' y='283' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>55%</text><text x='554' y='283' font-size='13' text-anchor='middle' fill='var(--paper-2)' font-family='sans-serif'>28%</text><text x='704' y='283' font-size='13' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>10%</text><rect x='140' y='332' width='16' height='16' fill='var(--ink)'/><text x='164' y='345' font-size='12' fill='var(--ink)' font-family='sans-serif'>Coal and lignite</text><rect x='300' y='332' width='16' height='16' fill='var(--ink)' opacity='0.7'/><text x='324' y='345' font-size='12' fill='var(--ink)' font-family='sans-serif'>Oil</text><rect x='440' y='332' width='16' height='16' fill='var(--muted)'/><text x='464' y='345' font-size='12' fill='var(--ink)' font-family='sans-serif'>Gas</text><rect x='580' y='332' width='16' height='16' fill='var(--accent)' opacity='0.45'/><text x='604' y='345' font-size='12' fill='var(--ink)' font-family='sans-serif'>Nuclear</text><rect x='140' y='362' width='16' height='16' fill='var(--accent)' opacity='0.65'/><text x='164' y='375' font-size='12' fill='var(--ink)' font-family='sans-serif'>Hydro</text><rect x='300' y='362' width='16' height='16' fill='var(--accent)'/><text x='324' y='375' font-size='12' fill='var(--ink)' font-family='sans-serif'>Solar</text><rect x='440' y='362' width='16' height='16' fill='var(--accent)' opacity='0.8'/><text x='464' y='375' font-size='12' fill='var(--ink)' font-family='sans-serif'>Wind</text><rect x='580' y='362' width='16' height='16' fill='var(--accent)' opacity='0.5'/><text x='604' y='375' font-size='12' fill='var(--ink)' font-family='sans-serif'>Biomass and small hydro</text><text x='140' y='402' font-size='11' fill='var(--muted)' font-family='sans-serif'>Indicative shares, mid-2020s. Shares change monthly — check CEA and MoPNG data.</text></svg>"
+    },
+    {
+      "id": "critical-chain",
+      "kind": "diagram",
+      "title": "Where India stands on the critical-mineral value chain",
+      "caption": "India has some ore, some processing and growing component manufacturing — but the refining and separation step, where most of the value sits, is dominated by China. That is the gap the National Critical Mineral Mission is aimed at.",
+      "alt": "Five-step flow diagram from ore to end use, with a note under each step on India's position.",
+      "credit": "Original diagram for The Daily Brief",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 340' role='img' aria-label='Flow diagram of the critical mineral value chain showing India's position at each step'><text x='36' y='70' font-size='13' font-weight='bold' fill='var(--ink)' font-family='sans-serif'>The critical-mineral value chain</text><rect x='36' y='110' width='128' height='80' rx='6' fill='var(--paper-2)' stroke='var(--rule)' stroke-width='2'/><rect x='186' y='110' width='128' height='80' rx='6' fill='var(--paper-2)' stroke='var(--rule)' stroke-width='2'/><rect x='336' y='110' width='128' height='80' rx='6' fill='var(--paper-2)' stroke='var(--accent)' stroke-width='2.5'/><rect x='486' y='110' width='128' height='80' rx='6' fill='var(--paper-2)' stroke='var(--rule)' stroke-width='2'/><rect x='636' y='110' width='128' height='80' rx='6' fill='var(--paper-2)' stroke='var(--rule)' stroke-width='2'/><text x='100' y='145' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>Ore /</text><text x='100' y='163' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>deposit</text><text x='250' y='145' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>Ore</text><text x='250' y='163' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>processing</text><text x='400' y='145' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>Refining and</text><text x='400' y='163' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>separation</text><text x='550' y='145' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>Components</text><text x='550' y='163' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>cells, magnets</text><text x='700' y='145' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>End use</text><text x='700' y='163' font-size='12' text-anchor='middle' fill='var(--ink)' font-family='sans-serif'>EV, grid, solar</text><line x1='166' y1='150' x2='180' y2='150' stroke='var(--muted)' stroke-width='2'/><polygon points='178,145 186,150 178,155' fill='var(--muted)'/><line x1='316' y1='150' x2='330' y2='150' stroke='var(--muted)' stroke-width='2'/><polygon points='328,145 336,150 328,155' fill='var(--muted)'/><line x1='466' y1='150' x2='480' y2='150' stroke='var(--muted)' stroke-width='2'/><polygon points='478,145 486,150 478,155' fill='var(--muted)'/><line x1='616' y1='150' x2='630' y2='150' stroke='var(--muted)' stroke-width='2'/><polygon points='628,145 636,150 628,155' fill='var(--muted)'/><text x='100' y='212' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>India: some</text><text x='100' y='228' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>reserves</text><text x='250' y='212' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>India: partial</text><text x='250' y='228' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>capacity</text><text x='400' y='212' font-size='11' text-anchor='middle' fill='var(--accent)' font-family='sans-serif'>India: very weak</text><text x='400' y='228' font-size='11' text-anchor='middle' fill='var(--accent)' font-family='sans-serif'>China dominates</text><text x='550' y='212' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>India: growing</text><text x='550' y='228' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>cells, modules</text><text x='700' y='212' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>India: huge</text><text x='700' y='228' font-size='11' text-anchor='middle' fill='var(--muted)' font-family='sans-serif'>demand</text><text x='36' y='290' font-size='12' font-style='italic' fill='var(--ink)' font-family='sans-serif'>The value is not in the rock. It is in the refining.</text></svg>"
+    }
+  ],
+  "anecdote": {
+    "title": "The mine that ran out of economics",
+    "body": "Kolar Gold Fields in Karnataka was opened in the 1880s and grew into one of the deepest hard-rock mines in the world, with shafts reaching more than three kilometres below the surface. Generations of families built their lives around it; the town had its own clubs, schools and railway. Gold did not disappear from the rock — it simply became too thin and too deep to extract at a price the market would pay. In 2001, mining stopped. Kolar is the cleanest illustration of the lesson that runs through this whole chapter: a mineral is a geological fact, but a resource is an economic decision. Change the price, the technology or the law, and the resource base itself changes."
+  },
+  "exam": {
+    "prelims": [
+      "Match mineral to state: Khetri (copper, Rajasthan), Koderma (mica, Jharkhand), Bailadila (iron ore, Chhattisgarh), Panchpatmali (bauxite, Odisha), Neyveli (lignite, Tamil Nadu), Jaduguda (uranium, Jharkhand), Zawar (zinc-lead, Rajasthan).",
+      "Gondwana versus Tertiary coal: Jharia, Raniganj, Bokaro, Korba, Talcher and Singrauli are Gondwana; Neyveli and the Assam coalfields are Tertiary. About 98 per cent of India's coal reserves are Gondwana.",
+      "India imports more than 85 per cent of its crude oil and roughly half its natural gas, but is a net exporter of refined petroleum products — a distinction examiners test repeatedly.",
+      "The Ministry of Mines released a list of 30 critical minerals in 2023; the Geological Survey of India reported an inferred lithium resource of about 5.9 million tonnes at Reasi, Jammu and Kashmir, in February 2023.",
+      "Kudremukh mining was stopped in 2006 on Supreme Court orders; the Samatha judgment of 1997 restricted mining leases in Fifth Schedule areas; the MMDR amendment of 2015 created District Mineral Foundations."
+    ],
+    "mains": [
+      "India's mineral wealth lies disproportionately under its forests and Fifth Schedule areas. Examine the tension between mineral extraction and forest and community rights, and evaluate the legal instruments — PESA, the Forest Rights Act, the Samatha judgment and the District Mineral Foundations — designed to manage it. (GS-I, GS-III)",
+      "The energy transition is as much a materials transition as a fuel transition. Discuss India's import dependence in crude oil and critical minerals, and assess the four-part strategy of domestic exploration, overseas acquisition, domestic processing and recycling. (GS-III)"
+    ],
+    "keyTerms": [
+      {
+        "term": "Mineral belt",
+        "meaning": "A long, geologically coherent zone in which similar minerals occur together, such as the North-Eastern Peninsular Belt."
+      },
+      {
+        "term": "Gondwana coal",
+        "meaning": "Coal formed in Carboniferous–Permian sedimentary basins within the Peninsula; about 98 per cent of India's coal reserves."
+      },
+      {
+        "term": "Critical minerals",
+        "meaning": "Minerals essential to modern technology whose supply is concentrated in a few countries and for which substitution is difficult; India listed 30 in 2023."
+      },
+      {
+        "term": "Inferred resource",
+        "meaning": "A geological estimate of mineral quantity based on limited sampling, not yet proven economically mineable — the status of the Reasi lithium find."
+      },
+      {
+        "term": "District Mineral Foundation",
+        "meaning": "A body created by the 2015 MMDR amendment in every mining-affected district, funded by a share of royalty and spent on local development."
+      },
+      {
+        "term": "Three-stage nuclear programme",
+        "meaning": "Homi Bhabha's plan: pressurised heavy-water reactors on natural uranium, then fast breeders on plutonium, then thorium-based reactors."
+      },
+      {
+        "term": "Open Acreage Licensing Programme",
+        "meaning": "A component of the 2016 Hydrocarbon Exploration and Licensing Policy allowing companies to bid for any unlicensed sedimentary block at any time."
+      },
+      {
+        "term": "Energy transition",
+        "meaning": "The shift from fossil fuels to low-carbon sources — in India, a stack of coal plus renewables, storage and green hydrogen rather than a single switch."
+      }
+    ]
+  },
+  "recap": [
+    "Minerals are a stock, not a flow. Their distribution follows geology: the Archaean Peninsula holds metals, the Gondwana basins hold coal, the Tertiary sediments hold oil, gas and lignite, and the Himalaya holds limestone and gypsum.",
+    "Six mineral belts matter, and the richest — the North-Eastern Peninsular Belt around Jharia, Bailadila and Koderma — sits in the east, far from the main markets. That mismatch shapes India's freight and royalty politics.",
+    "Extraction carries heavy environmental and social costs: spoil heaps, acid mine drainage, subsidence, the Jharia fire burning since 1916, and displacement in Fifth Schedule areas, met by PESA, the Forest Rights Act and the Samatha judgment.",
+    "Coal still supplies about half of primary commercial energy and three-quarters of electricity. India imports over 85 per cent of its crude oil and about half its gas, but exports refined products — the nuance behind the import bill.",
+    "Renewables have transformed installed electricity capacity but not yet primary energy, because industry needs heat and transport needs liquid fuel. The transition is a stack, not a switch.",
+    "Critical minerals are the new scarcity: India has some ore but weak refining, so the strategy is to explore at home, acquire abroad, process here and recycle."
+  ],
+  "nextUp": "Next time we climb out of the ground and stand in the field. Having mapped India's soil, forest, water and minerals, we now ask what farmers actually grow on that base — how agro-climatic zones shape cropping, why kharif and rabi are different worlds, how the Green Revolution rewrote the wheat map of Punjab and Haryana, and where horticulture, animal husbandry and fisheries now fit in a sector that still employs the largest share of Indians.",
+  "references": [
+    {
+      "label": "NCERT Class XI — India: Physical Environment",
+      "href": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+      "kind": "official"
+    },
+    {
+      "label": "NCERT Class XII — India: People and Economy",
+      "href": "https://ncert.nic.in/textbook.php?legy2=0-9",
+      "kind": "official"
+    },
+    {
+      "label": "Ministry of Environment, Forest and Climate Change",
+      "href": "https://moef.gov.in/",
+      "kind": "official"
+    },
+    {
+      "label": "Soil",
+      "href": "https://en.wikipedia.org/wiki/Soil",
+      "kind": "wiki"
+    },
+    {
+      "label": "Survey of India",
+      "href": "https://surveyofindia.gov.in/",
+      "kind": "official"
+    }
+  ],
+  "series": {
+    "subject": "Geography",
+    "subjectKey": "geography",
+    "paper": "Prelims GS-I · Mains GS-I · Mains GS-III",
+    "unitId": "geo-india-resources",
+    "unitTitle": "India's Natural Ledger: Soil, Forest, Water, Minerals",
+    "lessonId": "geo-india-res-4",
+    "lessonNumber": 4,
+    "lessonCount": 4,
+    "seriesLessonNumber": 36,
+    "syllabusNode": "Geography — Soils, vegetation, water, minerals and energy resources of India"
+  },
+  "handoff": {
+    "covered": [
+      "Minerals as a stock versus water as a flow; the geological basis of mineral distribution (Archaean crystalline rocks, Gondwana basins, Tertiary sediments, Himalayan fold belt)",
+      "The six mineral belts of India and the Jharia–Bailadila–Koderma triangle; the location-versus-market mismatch",
+      "Mineral-by-mineral distribution: iron ore (haematite and magnetite), coal (Gondwana and Tertiary), bauxite, manganese, copper, mica, limestone, plus gold, diamonds and zinc-lead",
+      "Environmental impacts of extraction: spoil heaps, tailings, acid mine drainage, dewatering, subsidence, the Jharia fire since 1916",
+      "Social and legal framework: Fifth Schedule areas, PESA 1996, Forest Rights Act 2006, Samatha judgment 1997, MMDR Act 1957 and its 2015 amendment, District Mineral Foundations",
+      "Conventional energy: coal (CIL, Singareni, commercial auctions since 2020), oil and gas (Assam, Cambay, Bombay High 1974, KG, Barmer; NELP, HELP, OALP), hydro potential of about 148 GW, the three-stage nuclear programme",
+      "Import dependence: over 85 per cent of crude, about half of gas, coking coal imports, and the crucial point that India is a net exporter of refined products",
+      "Renewables: solar (Rajasthan, Gujarat, Ladakh), wind (Muppandal, Gujarat), small hydro, biomass; 500 GW non-fossil by 2030 and the 50 per cent installed-capacity milestone crossed in 2025",
+      "Critical minerals: the 2023 list of 30, the Reasi lithium inferred resource, KABIL, Argentina lithium blocks, the National Critical Mineral Mission, and the processing gap"
+    ],
+    "next": "Agriculture and Cropping Patterns — agro-climatic zones; cropping seasons (kharif, rabi, zaid); major crops (rice, wheat, maize, pulses, oilseeds, cotton, sugarcane, tea, coffee); crop regions; irrigation and cropping intensity; the Green Revolution; cropping patterns and government policy; horticulture; animal husbandry; fisheries.",
+    "notes": "Three new figures were built. 'mineral-belts' is the schematic India outline with six numbered belts and a two-column legend — reuse it for any question on mineral distribution, mineral belts, or the location-versus-market mismatch. 'energy-mix' is the paired stacked-bar chart contrasting installed electricity capacity with primary commercial energy — this is the figure promised at the end of Lesson 35 and it is the single best visual for the energy-transition question; reuse it for renewables, energy security, or the 'stack not switch' argument. 'critical-chain' is the five-step value chain from ore to end use with India's position tagged under each step — reuse it for critical minerals, import dependence, or value-addition questions. Callbacks paid: the soil map from Lesson 33 and the forest map from Lesson 34 sit directly under the mineral belts, and the overlap of mineral and forest belts was made explicit in the Section 4 callout. The 'basin-map' and 'river-regimes' figures from Lessons 29 and 35 were not needed here but remain the natural companions for hydro-power questions. Deliberately left for later: the full legal detail of the MMDR Act and its successive amendments, the economics of coal pricing and royalty sharing, the complete list of 30 critical minerals, the National Green Hydrogen Mission in depth, and the climate-change literature on hydro-glacial risk. The next lesson moves to agriculture — the 'soil-map' from Lesson 33 should be shown again there, since agro-climatic zoning is built on soil and climate together."
+  }
+}

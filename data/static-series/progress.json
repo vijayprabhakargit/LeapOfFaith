@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-21",
-  "updatedAt": "2026-12-25T03:17:40.463Z",
+  "updatedAt": "2026-12-26T02:19:33.647Z",
   "completed": [
     {
       "lessonId": "geo-foundations-1",
@@ -177,30 +177,32 @@
       "lessonId": "geo-india-res-3",
       "unitId": "geo-india-resources",
       "date": "2026-12-25"
+    },
+    {
+      "lessonId": "geo-india-res-4",
+      "unitId": "geo-india-resources",
+      "date": "2026-12-26"
     }
   ],
   "current": {
-    "unitId": "geo-india-resources",
-    "lessonId": "geo-india-res-4"
+    "unitId": "geo-india-human",
+    "lessonId": "geo-india-human-1"
   },
   "lastHandoff": {
-    "date": "2026-12-25",
-    "lessonId": "geo-india-res-3",
+    "date": "2026-12-26",
+    "lessonId": "geo-india-res-4",
     "covered": [
-      "Water availability and demand: India's water budget (precipitation ~4,000 BCM, water resource potential ~1,869 BCM, utilisable ~1,123 BCM), per capita availability and the Falkenmark index, sectoral demand (agriculture ~78 per cent)",
-      "Precipitation and river basins: monsoon concentration (75 per cent in four months), spatial unevenness (Mawsynram vs Jaisalmer), Himalayan vs peninsular rivers, the Ganga basin's dominance",
-      "Groundwater and aquifers: alluvial vs hard-rock aquifers, India as the world's largest groundwater user, the tubewell revolution, CGWB classification (safe to over-exploited), the north-west crisis and the cone of depression",
-      "Irrigation types: canal (gravity flow, command areas, waterlogging), tank (eri/kere/cheruvu, decentralised, declining), well (dug/tube, dominant), drip and sprinkler (micro-irrigation, PMKSY)",
-      "Major irrigation projects: Bhakra-Nangal, Indira Gandhi Canal, Hirakud, Nagarjuna Sagar, Sardar Sarovar, Tehri",
-      "Inter-basin transfer debates: National Perspective Plan (1980), 30 links, Ken-Betwa, arguments for and against",
-      "Dam impacts: displacement (Narmada Bachao Andolan), siltation, delta erosion, World Commission on Dams",
-      "Water quality: sewage, industrial and agricultural pollution, Ganga and Yamuna, Namami Gange, arsenic, fluoride, salinity",
-      "Rainwater harvesting: khadin, johad, baoli, tanka, ahar-pyne, zabo; rooftop harvesting in Tamil Nadu",
-      "Watershed management: ridge-to-valley approach, Sukhomajri, Ralegan Siddhi",
-      "Water-use efficiency: micro-irrigation, crop diversification, laser levelling, canal lining",
-      "India's water crisis: NITI Aayog CWMI (2018), 600 million facing high water stress, 21 cities at risk"
+      "Minerals as a stock versus water as a flow; the geological basis of mineral distribution (Archaean crystalline rocks, Gondwana basins, Tertiary sediments, Himalayan fold belt)",
+      "The six mineral belts of India and the Jharia–Bailadila–Koderma triangle; the location-versus-market mismatch",
+      "Mineral-by-mineral distribution: iron ore (haematite and magnetite), coal (Gondwana and Tertiary), bauxite, manganese, copper, mica, limestone, plus gold, diamonds and zinc-lead",
+      "Environmental impacts of extraction: spoil heaps, tailings, acid mine drainage, dewatering, subsidence, the Jharia fire since 1916",
+      "Social and legal framework: Fifth Schedule areas, PESA 1996, Forest Rights Act 2006, Samatha judgment 1997, MMDR Act 1957 and its 2015 amendment, District Mineral Foundations",
+      "Conventional energy: coal (CIL, Singareni, commercial auctions since 2020), oil and gas (Assam, Cambay, Bombay High 1974, KG, Barmer; NELP, HELP, OALP), hydro potential of about 148 GW, the three-stage nuclear programme",
+      "Import dependence: over 85 per cent of crude, about half of gas, coking coal imports, and the crucial point that India is a net exporter of refined products",
+      "Renewables: solar (Rajasthan, Gujarat, Ladakh), wind (Muppandal, Gujarat), small hydro, biomass; 500 GW non-fossil by 2030 and the 50 per cent installed-capacity milestone crossed in 2025",
+      "Critical minerals: the 2023 list of 30, the Reasi lithium inferred resource, KABIL, Argentina lithium blocks, the National Critical Mineral Mission, and the processing gap"
     ],
-    "next": "Minerals and Energy: The Resource Base — mineral distribution (iron ore, coal, bauxite, manganese, copper, mica, limestone); mineral belts; extraction and environmental impacts; conventional energy (coal, oil, gas, hydro, nuclear); renewable energy (solar, wind, small hydro, biomass); energy transition; critical minerals; India's import dependence.",
-    "notes": "Three new figures were built. 'water-budget' is the flow diagram from precipitation to utilisation, with a demand bar at the bottom — reuse it for any question on India's water budget, per capita availability, or sectoral demand. 'aquifer' is the cross-section showing recharge, water table, tube well and cone of depression — reuse it for groundwater, over-extraction, or recharge questions. 'basin-map' is the schematic India outline with major river basins — reuse it for river systems, basin-level planning, or inter-basin transfer questions. Callbacks paid: the monsoon's spatial and temporal unevenness from Lessons 30–31 is named as the root of the water problem, and the 'river-regimes' hydrograph from Lesson 29 is the natural companion figure — show it alongside 'basin-map' to make the perennial-versus-seasonal distinction visible. The 'soil-map' and 'forest-map' from Lessons 33–34 can be shown alongside 'basin-map' to make the soil-vegetation-water correspondence visible. Deliberately left for later: the detailed law on interstate river disputes (Inter-State River Water Disputes Act, tribunals), the economics of water pricing and subsidies, the full NITI Aayog CWMI methodology, and the climate-change projection literature on monsoon shifts and glacier melt. The 'energy-mix' figure is still unused and is the natural figure for the next lesson."
+    "next": "Agriculture and Cropping Patterns — agro-climatic zones; cropping seasons (kharif, rabi, zaid); major crops (rice, wheat, maize, pulses, oilseeds, cotton, sugarcane, tea, coffee); crop regions; irrigation and cropping intensity; the Green Revolution; cropping patterns and government policy; horticulture; animal husbandry; fisheries.",
+    "notes": "Three new figures were built. 'mineral-belts' is the schematic India outline with six numbered belts and a two-column legend — reuse it for any question on mineral distribution, mineral belts, or the location-versus-market mismatch. 'energy-mix' is the paired stacked-bar chart contrasting installed electricity capacity with primary commercial energy — this is the figure promised at the end of Lesson 35 and it is the single best visual for the energy-transition question; reuse it for renewables, energy security, or the 'stack not switch' argument. 'critical-chain' is the five-step value chain from ore to end use with India's position tagged under each step — reuse it for critical minerals, import dependence, or value-addition questions. Callbacks paid: the soil map from Lesson 33 and the forest map from Lesson 34 sit directly under the mineral belts, and the overlap of mineral and forest belts was made explicit in the Section 4 callout. The 'basin-map' and 'river-regimes' figures from Lessons 29 and 35 were not needed here but remain the natural companions for hydro-power questions. Deliberately left for later: the full legal detail of the MMDR Act and its successive amendments, the economics of coal pricing and royalty sharing, the complete list of 30 critical minerals, the National Green Hydrogen Mission in depth, and the climate-change literature on hydro-glacial risk. The next lesson moves to agriculture — the 'soil-map' from Lesson 33 should be shown again there, since agro-climatic zoning is built on soil and climate together."
   }
 }
